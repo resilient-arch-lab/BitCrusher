@@ -72,21 +72,27 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
    double  CS    = data[1].d; // input
    double  VS    = data[2].d; // input
    bool    CLK   = data[3].b; // input
-   double &DRIVE = data[4].d; // output
+   double  VD    = data[4].d; // input
+   double &DRIVE = data[5].d; // output
 
    double i_pri_max = 2;
    double i_pri_set = 0;
-   const double err_i_pri_max_scaler = 0.01;
+   const double err_i_pri_max_scaler = 0.004;
+   const double tblank = 5e-7;  // blanking period
+   
+   const double N = 10;  // Ns / Np
+   const double v_diode = 0;  // secondary diode forward voltage drop
+   const double v_trans = 22;  // transformer primary voltage
 
    if(!*opaque)
    {
       *opaque = (struct sFLYBACK_X1 *) malloc(sizeof(struct sFLYBACK_X1));
-      // bzero(*opaque, sizeof(struct sFLYBACK_X1));
       init_sFLYBACK_X1(*opaque, 1.0, 0.0, 0.0);
    }
    struct sFLYBACK_X1 *inst = *opaque;
 
    double i_pri = 2*CS;
+   bool dcm = VD < ((v_trans) + (v_diode + VS)/N);  // DCM detection wont work like this due to ringing at VD at turn off
 
    if (CLK && !inst->stepped) {
       // evaluate PID step
@@ -99,20 +105,20 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
       inst->pid.I += (inst->pid.err[1] * dt) * inst->pid.KI;
       double D = ((inst->pid.err[1] - inst->pid.err[0]) / dt) * inst->pid.KD;
       
-      double out = P + inst->pid.I + D;
+      double out = P + inst->pid.I + D;  // hopefully |out| <= 500
 
       i_pri_max = (err_i_pri_max_scaler * out);
 
       inst->stepped = true;
       inst->t_prev = t;
 
-      DRIVE = 1;
+      if (i_pri_max > 0) DRIVE = 1; else DRIVE=0;
    } else if (!CLK && inst->stepped) {
       inst->stepped = false;
       DRIVE = 0;
    }
 
-   if (i_pri > i_pri_max) {DRIVE = 0;}
+   if (i_pri > i_pri_max && t > (inst->t_prev + tblank)) {DRIVE = 0;}
    // else {DRIVE = 1;}
 
 }
