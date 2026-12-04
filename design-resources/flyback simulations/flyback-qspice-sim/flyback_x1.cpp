@@ -6,7 +6,27 @@
 
 #include <malloc.h>
 
+extern "C" __declspec(dllexport) void (*Display)(const char *format, ...)       = 0; // works like printf()
+extern "C" __declspec(dllexport) void (*EXIT)(const char *format, ...)          = 0; // print message like printf() but exit(0) afterward
+extern "C" __declspec(dllexport) const double *DegreesC                         = 0; // pointer to current circuit temperature
+extern "C" __declspec(dllexport) const int *StepNumber                          = 0; // pointer to current step number
+extern "C" __declspec(dllexport) const int *NumberSteps                         = 0; // pointer to estimated number of steps
+extern "C" __declspec(dllexport) const char* const *InstanceName                = 0; // pointer to address of instance name
+extern "C" __declspec(dllexport) const char *QUX                                = 0; // path to QUX.exe
+extern "C" __declspec(dllexport) const bool *ForKeeps                           = 0; // pointer to whether being evaluated non-hypothetically
+extern "C" __declspec(dllexport) const bool *HoldICs                            = 0; // pointer to whether instance initial conditions are being held
+extern "C" __declspec(dllexport) const void *GUI_HWND                           = 0; // pointer to Window handle of QUX.exe
+extern "C" __declspec(dllexport) const double *CKTtime                          = 0;
+extern "C" __declspec(dllexport) const double *CKTdelta                         = 0;
+extern "C" __declspec(dllexport) const int *IntegrationOrder                    = 0;
+extern "C" __declspec(dllexport) const char *InstallDirectory                   = 0;
+extern "C" __declspec(dllexport) double (*EngAtof)(const char **string)         = 0;
+extern "C" __declspec(dllexport) const char *(*BinaryFormat)(unsigned int data)                          = 0; // BinaryFormat(0x1C) returns "0b00011100"
+extern "C" __declspec(dllexport) const char *(*EngFormat   )(double x, const char *units, int numDgts)   = 0; // EngFormat(1e-6, "s", 6) returns "1�s"
+extern "C" __declspec(dllexport) int (*DFFT)(struct sComplex *u, bool inv, unsigned int N, double scale) = 0; // Discrete Fast Fourier Transform
 extern "C" __declspec(dllexport) void (*bzero)(void *ptr, unsigned int count)   = 0;
+
+// #define DEBUG_MSG
 
 union uData
 {
@@ -36,34 +56,22 @@ int __stdcall DllMain(void *module, unsigned int reason, void *reserved) { retur
 #undef VS
 #undef CLK
 
-struct sPID {
-   double KP, KI, KD;
-   double err[2];
-   double I;
-   double dt;
-};
-
 struct sFLYBACK_X1
 {
-  bool stepped;
-  double t_prev;
-  sPID pid;
+  double tblank;
+  bool stepped, killed;
+  double t_prev_step;  // start of previous control time step 
+  double t_prev_pulse;  // previous pulse width
+  int skip_next;  // number of future pulses to skip (for startup)
 };
 
-void init_pid(struct sPID *pid, double KP, double KI, double KD) {
-   pid->KP = KP;
-   pid->KI = KI;
-   pid->KD = KD;
-   pid->err[0] = 0;
-   pid->err[1] = 0;
-   pid->I = 0;
-   pid->dt = 0;
-}
-
-void init_sFLYBACK_X1(struct sFLYBACK_X1 *s, double KP, double KI, double KD) {
+void init_sFLYBACK_X1(struct sFLYBACK_X1 *s) {
+   s->tblank = 5e-7;
    s->stepped = false;
-   s->t_prev = 0;
-   init_pid(&(s->pid), KP, KI, KD);
+   s->killed = false;
+   s->t_prev_step = 0;
+   s->t_prev_pulse = 0;
+   s->skip_next = 0;
 }
 
 extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, double t, union uData *data)
@@ -72,55 +80,68 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
    double  CS    = data[1].d; // input
    double  VS    = data[2].d; // input
    bool    CLK   = data[3].b; // input
-   double  VD    = data[4].d; // input
-   double &DRIVE = data[5].d; // output
+   double &DRIVE = data[4].d; // output
 
    double i_pri_max = 2;
-   double i_pri_set = 0;
    const double err_i_pri_max_scaler = 0.004;
-   const double tblank = 5e-7;  // blanking period
    
    const double N = 10;  // Ns / Np
    const double v_diode = 0;  // secondary diode forward voltage drop
    const double v_trans = 22;  // transformer primary voltage
+   const double R_CS = 0.5;  // current sense shunt resistor value
 
    if(!*opaque)
    {
       *opaque = (struct sFLYBACK_X1 *) malloc(sizeof(struct sFLYBACK_X1));
-      init_sFLYBACK_X1(*opaque, 1.0, 0.0, 0.0);
+      init_sFLYBACK_X1(*opaque);
    }
    struct sFLYBACK_X1 *inst = *opaque;
 
-   double i_pri = 2*CS;
-   bool dcm = VD < ((v_trans) + (v_diode + VS)/N);  // DCM detection wont work like this due to ringing at VD at turn off
+   double i_pri = CS / R_CS;
 
+   // SYNCHRONOUS control step
    if (CLK && !inst->stepped) {
-      // evaluate PID step
-      double dt = t - inst->t_prev;
-
-      inst->pid.err[0] = inst->pid.err[1];
-      inst->pid.err[1] = SET - VS;
-
-      double P = inst->pid.err[1] * inst->pid.KP;
-      inst->pid.I += (inst->pid.err[1] * dt) * inst->pid.KI;
-      double D = ((inst->pid.err[1] - inst->pid.err[0]) / dt) * inst->pid.KD;
-      
-      double out = P + inst->pid.I + D;  // hopefully |out| <= 500
-
-      i_pri_max = (err_i_pri_max_scaler * out);
-
       inst->stepped = true;
-      inst->t_prev = t;
+      // skip cycles if necessary, or evaluate control step.
+      if (inst->skip_next > 0) {
+         inst->skip_next--;
+      } else {
+         inst->killed = false;
 
-      if (i_pri_max > 0) DRIVE = 1; else DRIVE=0;
+         // enable pulse if target voltage has not yet been reached
+         double err = SET - VS;
+         if (err > 0) DRIVE = 1; else DRIVE=0;
+         
+         inst->t_prev_step = t;
+      }
    } else if (!CLK && inst->stepped) {
       inst->stepped = false;
       DRIVE = 0;
    }
 
-   if (i_pri > i_pri_max && t > (inst->t_prev + tblank)) {DRIVE = 0;}
-   // else {DRIVE = 1;}
+   // ASYNCHRONOUS peak current regulation
+   if (i_pri > i_pri_max && ((t - inst->t_prev_step) > inst->tblank) && !inst->killed) {
+      DRIVE = 0;
+      inst->killed = true;
+      inst->t_prev_pulse = t - inst->t_prev_step;
 
+      // If the previous pulse was killed immedietly after blanking period, skip the next few pulses
+      if (inst->t_prev_pulse <= 1.05 * inst->tblank) {
+         inst->skip_next = 3;
+         #ifdef DEBUG_MSG
+         Display("t=%e, t_pulse: %e ", t, inst->t_prev_pulse);
+         Display("(skipping next %d)", inst->skip_next);
+         Display(",\t");
+         #endif
+      }
+   }
+
+}
+
+// set max step size to 1/20 of blanking period
+extern "C" __declspec(dllexport) double MaxExtStepSize(struct sFLYBACK_X1 *inst, double t)
+{
+   return inst->tblank / 20; // implement a good choice of max timestep size that depends on struct sFLYBACK_X1
 }
 
 extern "C" __declspec(dllexport) void Destroy(struct sFLYBACK_X1 *inst)
