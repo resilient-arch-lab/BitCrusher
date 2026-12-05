@@ -5467,16 +5467,8 @@
 		(uuid "af1242b2-701b-489e-9fab-326d8d30fa3d")
 	)
 	(no_connect
-		(at 214.63 118.11)
-		(uuid "b05ab549-a97b-4db3-85bf-084c9cafd328")
-	)
-	(no_connect
 		(at 214.63 125.73)
 		(uuid "b0bdcadf-af24-4610-abb5-30b4e8f0884b")
-	)
-	(no_connect
-		(at 179.07 92.71)
-		(uuid "b272e58b-1e75-4b35-92fc-4aae850974da")
 	)
 	(no_connect
 		(at 179.07 59.69)
@@ -5755,6 +5747,16 @@
 			(type default)
 		)
 		(uuid "2ffdbbfe-8127-4a0a-85fd-e862c2c4de04")
+	)
+	(wire
+		(pts
+			(xy 214.63 118.11) (xy 219.71 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "325d7471-7db5-4301-bb0c-808d73925a1e")
 	)
 	(wire
 		(pts
@@ -6145,6 +6147,16 @@
 			(type default)
 		)
 		(uuid "72619512-6ba1-4a03-a40f-6cf05dbd913c")
+	)
+	(wire
+		(pts
+			(xy 173.99 92.71) (xy 179.07 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74098e09-3afa-4c38-bd89-43ea2ad8a2d9")
 	)
 	(wire
 		(pts
@@ -7076,6 +7088,30 @@
 			)
 		)
 	)
+	(global_label "HVCS_TRIP"
+		(shape input)
+		(at 219.71 118.11 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f3c2609-891f-4d5f-bdad-6af7ffd6ba50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.6738 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Debug4"
 		(shape bidirectional)
 		(at 219.71 107.95 0)
@@ -7216,6 +7252,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "HVCS_TRIP"
+		(shape output)
+		(at 173.99 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cb2c271-181e-4692-b929-6c818f32afb8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.0262 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
