@@ -16,19 +16,25 @@ It might make more sense to place a dedicated resistive divider network in front
 
 #### Next Steps / Progress
 - [x] Create simulation environment of `PulseCS` and `PulseVS` attenuators with ideal components.
-- [ ] Design and simulate actively buffered measurement ports with ideal components. 
-- [ ] Create similar simulation considering non-ideal properties of components (e.g. TCR and VCR of resistors).
+- [x] Design and simulate actively buffered measurement ports with ideal components. 
 - [ ] Passive component selection for measurement ports.
-- [ ] Simulate impact of temperature variation, bias, loading.
-- [ ] Simulate or calculate impact of component variation.
+- [ ] Create similar simulation considering non-ideal properties of components (e.g. TCR and VCR of resistors, bias / loading, etc.).
 - [?] If necessary, optimize PCB layout to minimize temperature gradients and parasitic effects.
-- [ ] Determine some kind of calibration procedure compensate for component / temperature variations on real device.
+- [ ] Determine some kind of calibration procedure compensate for component variations on real device.
 
 **(11-09-26)** A simulation of both measurement ports was implemented in QSPICE using ideal components. QSPICE was selected after experiencing many convergence issues attempting to simulate the same circuit in ngspice. A transient simulation of a 500V pulse with 5ns rise / fall time and 30ns pulse width was performed, and the results showed acceptable response observed at the oscilloscope inputs.
 
 However, these ports require connection to the oscilloscope inputs using a specialized lossy coax cable, which is only found in passive oscilloscope probes. This cable (to my knowledge) cannot be purchased outright. This means that custom cables need to be fabricated using passive probes, SMA connectors, and crimping tools, to effectively use these measurement ports. While the fabrication process for these cables is not complex, it would likely be more cost and time effective to buffer these ports to enable the use of standard $50\Omega$ SMA to BNC cables. 
 
-For example, the [TI BUF602](https://www.ti.com/lit/ds/symlink/buf602.pdf?ts=1793563315318&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBUF602) could be added at the output of the attenuator circuit for each port. This could drive a $50\Omega$ line without adding more than a few components per port to the BOM.  
+For example, the [TI BUF602](https://www.ti.com/lit/ds/symlink/buf602.pdf?ts=1793563315318&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBUF602) could be added at the output of the attenuator circuit for each port. This could drive a $50\Omega$ line without adding more than a few components per port to the BOM.
+
+**(12-07-26)** A buffered pulse measurement design using the [TI LMH6559](https://www.ti.com/lit/ds/symlink/lmh6559.pdf?ts=1796632311404) closed loop buffer is now being designed. This component is convenient for the design due to its high bandwidth, low supporting component requirements, lack of bipolar power supply requirement, and relatively low cost. The QSpice simulation environment for this design can be found in `design-resources/pulse-measurement/active-sim-LMH6559`. This simulation currently uses ideal components, excluding the coupling capacitors and the LMH6559 itself.
+
+The most significant practical limitation of this design is the requirement of a relatively low (no more than $50\text{k}\Omega$ source impedance) for the LMH6559. This requirement forces the voltage divider on the `Probe+` line to burn a peak of $5\text{W}$ during the on period of switching at maximum voltage ($500\text{V}$). To avoid using an expensive, exotic resistor for this voltage divider, the decision was made to use 5x $1\text{W}$ $10\text{k}\Omega$ 2512 SMD resistors in series. The layout of this may lead to some inductance, which I have modeled in the simulation as a $50\text{nH}$ series inductance of the $50\text{k}\Omega$ resistor (where $50\text{nH}$ is a slightly educated worst case guess of the stray inductance).
+
+A preliminary layout of the design is in the PCB design now.
+
+The remaining steps for this design include selecting reasonably well characterized filter components for the design, adding those to the simulation, and figuring out how to correctly compensate for component variation in the physical prototype. Perhaps the inputs to the buffers can be connected to their respective sources over a solder-jumper, and a calibration signal could be injected directly to the buffer inputs to create a compensation profile before eventually closing the jumpers.
 
 ### High Voltage Control Feedback
 The `HVVS+` line measures the voltage across the capacitor bank, and is sampled by one of the MCU's integrated ADCs for control system feedback. In revision 0.2, the design used a 1000:1 resistor divider network followed by a 45MHz RC low pass filter, which then fed the MCU's ADC. 
