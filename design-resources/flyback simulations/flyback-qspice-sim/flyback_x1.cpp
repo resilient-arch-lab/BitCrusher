@@ -83,12 +83,13 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
    double &DRIVE = data[4].d; // output
 
    double i_pri_max = 2;
-   const double err_i_pri_max_scaler = 0.004;
    
    const double N = 10;  // Ns / Np
    const double v_diode = 0;  // secondary diode forward voltage drop
    const double v_trans = 22;  // transformer primary voltage
    const double R_CS = 0.5;  // current sense shunt resistor value
+   const double DRIVE_HIGH = 3.3;
+   const double DRIVE_LOW = 0.0;
 
    if(!*opaque)
    {
@@ -110,18 +111,18 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
 
          // enable pulse if target voltage has not yet been reached
          double err = SET - VS;
-         if (err > 0) DRIVE = 1; else DRIVE=0;
+         if (err > 0) DRIVE = DRIVE_HIGH; else DRIVE=DRIVE_LOW;
          
          inst->t_prev_step = t;
       }
    } else if (!CLK && inst->stepped) {
       inst->stepped = false;
-      DRIVE = 0;
+      DRIVE = DRIVE_LOW;
    }
 
    // ASYNCHRONOUS peak current regulation
    if (i_pri > i_pri_max && ((t - inst->t_prev_step) > inst->tblank) && !inst->killed) {
-      DRIVE = 0;
+      DRIVE = DRIVE_LOW;
       inst->killed = true;
       inst->t_prev_pulse = t - inst->t_prev_step;
 
