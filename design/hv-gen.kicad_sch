@@ -3642,7 +3642,7 @@
 		)
 		(uuid "068ef471-e12b-4428-a9f8-e3a1b2b9a9d5")
 	)
-	(text "510kHz low-pass filter"
+	(text "9MHz low-pass filter"
 		(exclude_from_sim no)
 		(at 101.6 161.798 0)
 		(effects
@@ -6912,7 +6912,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2SA1213"
+		(property "Value" "MMBT4403LT1"
 			(at 111.76 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8379,7 +8379,7 @@
 				)
 			)
 		)
-		(property "Value" "3.8k"
+		(property "Value" "800"
 			(at 114.3 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8891,7 +8891,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "82p"
+		(property "Value" "22p"
 			(at 110.49 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
