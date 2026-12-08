@@ -6319,7 +6319,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "100"
 			(at 44.45 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
