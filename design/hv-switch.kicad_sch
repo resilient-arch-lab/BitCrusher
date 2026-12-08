@@ -4074,7 +4074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0603b453-7143-429e-a851-9f7544345df0")
-		(property "Reference" "RP_B1"
+		(property "Reference" "RP_CS1"
 			(at 62.23 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4158,7 +4158,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "RP_B1")
+					(reference "RP_CS1")
 					(unit 1)
 				)
 			)
