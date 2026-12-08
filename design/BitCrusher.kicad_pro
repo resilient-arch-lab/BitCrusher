@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 5.8,
-          "width": 6.4
+          "height": 3.35,
+          "width": 1.225
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -767,7 +767,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-11,#PWR1-57,C1-36,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-11,FB1,H1-4,J1-10,L1-2,NT1,Q1-3,R1-37,RCS1,RFBB1-2,RFBT1-2,RPG1-2,RP_B1-2,RP_LIM1,R_ADJ1-2,R_CSF1,T1,TP1-2,U1-11",
+    "used_designators": "#FLG1-2,#GND1-11,#PWR1-56,C1-35,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-11,FB1,H1-4,J1-10,L1-2,NT1,Q1-3,R1-34,RCS1,RFBB1-2,RFBT1-2,RPG1-2,RP_B2,RP_CS1,RP_LIM1,R_ADJ1-2,R_CSF1,T1,TP1-2,U1-11",
     "variants": []
   },
   "sheets": [
