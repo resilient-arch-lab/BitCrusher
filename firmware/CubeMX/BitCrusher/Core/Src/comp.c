@@ -121,13 +121,22 @@ void HAL_COMP_MspInit(COMP_HandleTypeDef* compHandle)
   /* USER CODE END COMP3_MspInit 0 */
 
     __HAL_RCC_GPIOB_CLK_ENABLE();
+    __HAL_RCC_GPIOC_CLK_ENABLE();
     /**COMP3 GPIO Configuration
     PB14     ------> COMP3_INP
+    PC8     ------> COMP3_OUT
     */
     GPIO_InitStruct.Pin = HVCS_Pin;
     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
     GPIO_InitStruct.Pull = GPIO_NOPULL;
     HAL_GPIO_Init(HVCS_GPIO_Port, &GPIO_InitStruct);
+
+    GPIO_InitStruct.Pin = HVCS_TRIP_Pin;
+    GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+    GPIO_InitStruct.Pull = GPIO_NOPULL;
+    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+    GPIO_InitStruct.Alternate = GPIO_AF7_COMP3;
+    HAL_GPIO_Init(HVCS_TRIP_GPIO_Port, &GPIO_InitStruct);
 
   /* USER CODE BEGIN COMP3_MspInit 1 */
 
@@ -164,8 +173,11 @@ void HAL_COMP_MspDeInit(COMP_HandleTypeDef* compHandle)
 
     /**COMP3 GPIO Configuration
     PB14     ------> COMP3_INP
+    PC8     ------> COMP3_OUT
     */
     HAL_GPIO_DeInit(HVCS_GPIO_Port, HVCS_Pin);
+
+    HAL_GPIO_DeInit(HVCS_TRIP_GPIO_Port, HVCS_TRIP_Pin);
 
   /* USER CODE BEGIN COMP3_MspDeInit 1 */
 

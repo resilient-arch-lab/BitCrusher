@@ -40,8 +40,8 @@ constexpr uint16_t adc_meas_max = 0x0fff;
 #define VHV_OFFSET 0.85
 #define V_TO_VHV(x) ((float )HV_MAX/(float )(HVVS_MAX - HVVS_MIN))*(x - VHV_OFFSET)
 constexpr uint16_t adc_meas_test = adc_meas_max-3000;
-constexpr float adc_to_v_test = ADC_TO_V(adc_meas_test);
-constexpr float v_to_vhv_test = V_TO_VHV(adc_meas_test);
+// constexpr float adc_to_v_test = ADC_TO_V(adc_meas_test);
+// constexpr float v_to_vhv_test = V_TO_VHV(adc_meas_test);
 
 typedef struct {
     float Kp;       // proportional gain

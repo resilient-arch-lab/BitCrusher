@@ -68,6 +68,8 @@ void Error_Handler(void);
 #define HWTrig__GPIO_Port GPIOA
 #define HVCS_Pin GPIO_PIN_14
 #define HVCS_GPIO_Port GPIOB
+#define HVCS_TRIP_Pin GPIO_PIN_8
+#define HVCS_TRIP_GPIO_Port GPIOC
 #define PulseEN_Pin GPIO_PIN_11
 #define PulseEN_GPIO_Port GPIOA
 #define IntTrig__Pin GPIO_PIN_9

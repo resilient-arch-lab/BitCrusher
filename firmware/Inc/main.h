@@ -57,7 +57,6 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define TIM2_PWM_Period 100000
 #define HVSense__Pin GPIO_PIN_0
 #define HVSense__GPIO_Port GPIOA
 #define HVSense_A1_Pin GPIO_PIN_1
@@ -68,12 +67,17 @@ void Error_Handler(void);
 #define HWTrig__GPIO_Port GPIOA
 #define HVCS_Pin GPIO_PIN_14
 #define HVCS_GPIO_Port GPIOB
+#define HVCS_TRIP_Pin GPIO_PIN_8
+#define HVCS_TRIP_GPIO_Port GPIOC
 #define PulseEN_Pin GPIO_PIN_11
 #define PulseEN_GPIO_Port GPIOA
 #define IntTrig__Pin GPIO_PIN_9
 #define IntTrig__GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
+
+// #define DISABLE_HANDSHAKE_MESSAGES
+
 
 /* USER CODE END Private defines */
 

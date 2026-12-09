@@ -18,8 +18,6 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
-// #include "interfaces_conf.h"
-// #include "app_openbootloader.h"
 #include "adc.h"
 #include "comp.h"
 #include "dac.h"
@@ -44,7 +42,6 @@
 #include <stdint.h>
 #include <stdio.h>
 #include <string.h>
-// #include <sys/_pthreadtypes.h>
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -373,17 +370,19 @@ int flyback_comp_step(void) {
   return 0;
 }
 
-int armed_loop(void) {
+int armed_loop_step(void) {
   if (armed != FLAG_ARMED) {
     disarm_device();
     return 1;
   }
 
-  // check for fault conditions
   // check if the handshake timer period has expired
   if (HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_6) != GPIO_PIN_SET) {
     // period expired, check for host handshake msg
-    if (get_message() != HAL_OK) {
+
+    HAL_StatusTypeDef msg_res = get_message();
+
+    if (msg_res != HAL_OK) {
       return 1;
     }
 
@@ -398,7 +397,7 @@ int armed_loop(void) {
       return 1;
     }
 
-    // if received valid handshake, reset timer and remain armed
+    // received valid handshake, so reset timer and remain armed
     HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_SET);
     HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_RESET);
   } else {
@@ -420,7 +419,6 @@ int armed_loop(void) {
 int process_command(void) {
   // Each valid message header has a function to process it
   switch (msg_hdr) {
-
     case HDR_GET_STATE: {
       return 1;
       break;
@@ -468,7 +466,7 @@ int process_command(void) {
       int res = 0;
       while (!res && armed == FLAG_ARMED) {
         // armed_loop returns 0 when disarmed intentionally, which could allow this to keep running maybe
-        res = armed_loop();
+        res = armed_loop_step();
         if (res) {
           disarm_device();
           msg_hdr = HDR_ERROR;
