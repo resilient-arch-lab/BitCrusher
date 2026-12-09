@@ -79,6 +79,7 @@ Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc_ex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_comp.c \
+Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_opamp.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_cortex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_dac.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_dac_ex.c \
@@ -105,6 +106,7 @@ Src/dma.c \
 Src/flyback_control.c \
 Src/gpio.c \
 Src/main.c \
+Src/opamp.c \
 Src/protocol.c \
 Src/stm32f3xx_hal_msp.c \
 Src/stm32f3xx_it.c \
