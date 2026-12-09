@@ -23,6 +23,7 @@
 #include "dac.h"
 #include "flyback_control.h"
 #include "stm32f303xe.h"
+#include "stm32f3xx.h"
 #include "stm32f3xx_hal.h"
 #include "stm32f3xx_hal_adc.h"
 #include "stm32f3xx_hal_comp.h"
@@ -63,6 +64,8 @@
 #define FLAG_ARMED (uint8_t )0xff
 #define FLAG_DISARMED (uint8_t )0x00
 #define STATE_INIT (uint8_t )0x01
+#define STATE_DISARMED (uint8_t )0x02
+#define STATE_ARMED (uint8_t )0x03
 
 // #define PULSE_EN_ALWAYS
 /* USER CODE END PM */
@@ -104,6 +107,8 @@ void SystemClock_Config(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+
+
 // Get message from UART, decode into msg_hdr, msg_len, and msg_body vars
 // Also checks header validity
 // returns HAL error code from receiving UART message
@@ -124,6 +129,11 @@ HAL_StatusTypeDef get_message(void) {
     if (res != HAL_OK) return HAL_ERROR;
   }
   return HAL_OK;
+}
+
+int message_waiting(void) {
+  FlagStatus uart_not_empty = __HAL_UART_GET_FLAG(&huart1, UART_FLAG_RXNE);
+  return uart_not_empty == SET;
 }
 
 // Encode message from msg_hdr, msg_len, and msg_body, and send over UART
@@ -284,6 +294,9 @@ int arm_device(void) {
   // start HVPWM
   HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
   HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_4);
+
+  // start timer to measure pulse width
+  HAL_TIM_IC_Start(&htim2, TIM_CHANNEL_3);
   
   // set armed flag
   armed = FLAG_ARMED;  // device is now armed
@@ -306,10 +319,11 @@ int disarm_device(void) {
   // nothing needs to happen with TIM3 since it generates no interrupts and is in
   // one pulse mode
 
-  // disable PWM output
+  // disable PWM output and pulse width measurement
   htim2.Instance->CCR1 = 0;
   HAL_TIM_PWM_Stop(&htim2, TIM_CHANNEL_1);
   HAL_TIM_PWM_Stop(&htim2, TIM_CHANNEL_4);
+  HAL_TIM_IC_Stop(&htim2, TIM_CHANNEL_3);
 
   HAL_DAC_Stop(&hdac1, DAC_CHANNEL_1);
 
@@ -321,24 +335,62 @@ int disarm_device(void) {
   return 0;
 }
 
+int flyback_comp_step_new(void) {
+  // wait in loop until PWM output goes low
+  while (htim2.Instance->SR & TIM_SR_CC1IF) { }
+  htim2.Instance->SR &= ~TIM_SR_CC1IF;  // clear capture / compare flag
+
+  // measure pulse width
+  while (__HAL_TIM_GET_FLAG(&htim2, TIM_FLAG_CC3) == RESET) {}  // wait for input capture
+  __HAL_TIM_CLEAR_FLAG(&htim2, TIM_FLAG_CC3);
+  uint32_t last_pulse_width = HAL_TIM_ReadCapturedValue(&htim2, TIM_CHANNEL_3);
+
+  if (last_pulse_width <= 20 + 2) {
+    // last pulse was was killed within 10% of blanking window, so skip the next few pulses
+    htim2.Instance->ARR = PWM_P * 4;
+  } else {
+    htim2.Instance->ARR = PWM_P;
+  }
+
+  // Get feedback voltage from bank
+  HAL_StatusTypeDef res = HAL_ADC_PollForConversion(&hadc1, 10);
+  if (res != HAL_OK) return 1;
+  uint32_t adc_reading = HAL_ADC_GetValue(&hadc1) & 0x0fff;
+  float V_HV_fb = ADC_TO_V(adc_reading);  // voltage measured at HVVS
+  float V_HV = V_TO_VHV(V_HV_fb);  // real voltage at HV bank
+
+  if (V_HV >= (float )arming_config.voltage) {
+    // target output voltage has been reached, stop pulsing (set PWM DC to 0)
+    htim2.Instance->CCR1 = 0;
+  } else {
+    // continue pulsing
+    htim2.Instance->CCR1 = (uint32_t )(D_MAX * PWM_P);
+  }
+
+  memcpy(msg_body, &V_HV_fb, sizeof(float));  // write ADC reading to UART
+  memcpy(msg_body+sizeof(float), &V_HV, sizeof(float));  // write inferred output voltage to UART
+  msg_len = 2*sizeof(float);
+
+  return 0;
+}
+
 int flyback_comp_step(void) {
   // Convert ADC reading to float in [0, 500]
   HAL_StatusTypeDef res = HAL_ADC_PollForConversion(&hadc1, 10);
   if (res != HAL_OK) return 1;
   uint32_t adc_reading = HAL_ADC_GetValue(&hadc1) & 0x0fff;
   float V_HV_fb = ADC_TO_V(adc_reading);  // voltage measured at HVVS
-  float HV_fb = V_TO_VHV(V_HV_fb);  // real voltage at HV bank
+  float V_HV = V_TO_VHV(V_HV_fb);  // real voltage at HV bank
   float setpoint = (float )arming_config.voltage;
 
   // Run PI on normalized input
-  PI_step(&flyback_PWM_PI_cfg, &flyback_PWM_PI_hdl, HV_fb/HV_MAX, setpoint/HV_MAX);
-  // flyback_PWM_PI_hdl.out *= 1;
+  PI_control_step(&flyback_PWM_PI_cfg, &flyback_PWM_PI_hdl, V_HV/HV_MAX, setpoint/HV_MAX);
   flyback_PWM_PI_hdl.out *= (1 + RAMP(setpoint));
   float CS_ctrl = flyback_PWM_PI_hdl.out;
 
-  memcpy(msg_body, &V_HV_fb, sizeof(float));  // wrtie ADC reading to UART
-  memcpy(msg_body+sizeof(float), &HV_fb, sizeof(float));  // wrtie ADC reading to UART
-  memcpy(msg_body+(2*sizeof(float)), &flyback_PWM_PI_hdl.err, sizeof(float));  // wrtie ADC reading to UART
+  memcpy(msg_body, &V_HV_fb, sizeof(float));  // write ADC reading to UART
+  memcpy(msg_body+sizeof(float), &V_HV, sizeof(float));  // write ADC reading to UART
+  memcpy(msg_body+(2*sizeof(float)), &flyback_PWM_PI_hdl.err, sizeof(float));  // write ADC reading to UART
   msg_len = 3*sizeof(float);
   
   // Force control signal inbounds
@@ -545,16 +597,14 @@ int main(void)
       res = process_command();
       send_message();
     } else if (msg_res == HAL_TIMEOUT) {
-      // timed out waiting for message, so carry on
+      // timed out waiting for message, continue
     } else {
-      // There was an error and an error response is in
-      // the message buffer, so send it
+      // There was an error and an error response is in the message buffer, send it
       send_message();
     }
 
     // HAL_Delay(100);
   }
-}
 
 
 

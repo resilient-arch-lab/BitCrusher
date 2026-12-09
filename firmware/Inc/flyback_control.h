@@ -64,7 +64,7 @@ constexpr PI_config_t flyback_PWM_PI_cfg = {
     1.0
 };
 
-void PI_step(const PI_config_t *cfg, PI_handle_t *pi, float fb, float set);
+void PI_control_step(const PI_config_t *cfg, PI_handle_t *pi, float fb, float set);
 
 #ifdef __cplusplus
 }
