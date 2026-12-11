@@ -1,6 +1,26 @@
 {
   "board": {
-    "3dviewports": [],
+    "3dviewports": [
+      {
+        "name": "Top (display)",
+        "ww": 1.0,
+        "wx": -10.372007369995117,
+        "wy": 6.600368499755859,
+        "wz": -10.928214073181152,
+        "xw": 0.0,
+        "xx": 1.0,
+        "xy": 0.0,
+        "xz": 0.0,
+        "yw": 0.0,
+        "yx": 0.0,
+        "yy": 1.0,
+        "yz": 0.0,
+        "zw": 0.0,
+        "zx": 0.0,
+        "zy": 0.0,
+        "zz": 1.0
+      }
+    ],
     "design_settings": {
       "defaults": {
         "apply_defaults_to_fp_barcodes": false,
@@ -40,8 +60,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 3.35,
-          "width": 1.225
+          "height": 1.89,
+          "width": 1.57
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -767,7 +787,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-11,#PWR1-56,C1-35,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-11,FB1,H1-4,J1-10,L1-2,NT1,Q1-3,R1-34,RCS1,RFBB1-2,RFBT1-2,RPG1-2,RP_B2,RP_CS1,RP_LIM1,R_ADJ1-2,R_CSF1,T1,TP1-2,U1-11",
+    "used_designators": "#FLG1-2,#GND1-13,#PWR1-58,C1-39,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-11,FB1,H1-4,J1-10,L1-3,NT1,Q1-3,R1-37,RCS1,RFBB1-2,RFBT1-2,RPG1-2,RP_B2,RP_CS1,RP_LIM1,R_ADJ1-2,R_CSF1,T1,TP1-2,U1-12",
     "variants": []
   },
   "sheets": [

@@ -5145,7 +5145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03d7325a-de78-45ea-9cb2-9c73b6a2c23c")
-		(property "Reference" "C22"
+		(property "Reference" "C23"
 			(at 99.06 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5231,7 +5231,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "C22")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -5450,7 +5450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f40afd8-5712-430e-85c0-448b8663bfcf")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 162.814 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5536,7 +5536,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5669,7 +5669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3106fec7-dc24-43a9-8498-60ff66ce4d85")
-		(property "Reference" "C20"
+		(property "Reference" "C21"
 			(at 81.28 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5755,7 +5755,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "C20")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -6012,7 +6012,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4657a246-79c2-426d-8d1e-067477f5105a")
-		(property "Reference" "R16"
+		(property "Reference" "R17"
 			(at 247.65 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6109,7 +6109,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R16")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -6127,7 +6127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "478b3778-fd39-44f2-bb45-f6a5cd7f0ab6")
-		(property "Reference" "C24"
+		(property "Reference" "C25"
 			(at 189.23 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6213,7 +6213,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "C24")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -6309,7 +6309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c9cc714-c666-4aa4-9061-0607763bbd43")
-		(property "Reference" "R7"
+		(property "Reference" "R8"
 			(at 44.45 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6371,7 +6371,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -6784,7 +6784,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7156189c-1e02-4947-a87c-88ab56958a0e")
-		(property "Reference" "C23"
+		(property "Reference" "C24"
 			(at 111.76 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6870,7 +6870,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "C23")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -6887,7 +6887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75f7c8e2-388b-4eca-89c1-ce135bb13f56")
-		(property "Reference" "R14"
+		(property "Reference" "R15"
 			(at 165.354 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6973,7 +6973,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -7282,7 +7282,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94e52ccd-59c9-4a74-a90b-71b7f8328196")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 160.274 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7368,7 +7368,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7468,7 +7468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a28ba77a-cdcc-4805-bf3d-879be4e30e73")
-		(property "Reference" "C21"
+		(property "Reference" "C22"
 			(at 86.36 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7554,7 +7554,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "C21")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -7572,7 +7572,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2e81704-9e1c-4ec7-8eb5-543eb293b2b3")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 168.91 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7658,7 +7658,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -7935,7 +7935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be89305f-af24-4cec-8077-c3b7f100d168")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 155.194 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8021,7 +8021,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -8357,7 +8357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dabc19a6-2824-4c25-9ffc-112e04e63130")
-		(property "Reference" "R8"
+		(property "Reference" "R9"
 			(at 93.98 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,7 +8441,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R8")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -8866,7 +8866,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f62a6c97-2aba-42af-80c2-789a204d62f5")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 157.734 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8952,7 +8952,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9073,7 +9073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa33b68a-57b7-4c2f-9846-e296560fc312")
-		(property "Reference" "R15"
+		(property "Reference" "R16"
 			(at 177.8 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9157,7 +9157,7 @@
 		(instances
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R15")
+					(reference "R16")
 					(unit 1)
 				)
 			)
