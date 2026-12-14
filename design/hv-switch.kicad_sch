@@ -2105,17 +2105,6 @@
 		)
 		(uuid "53958c70-21e3-44e8-abbe-17bc36eb899b")
 	)
-	(text "V_{ADJ} = (V_{DDB} - GND_DRV) * (R_{ADJ1}/R_{ADJ1}+R_{ADJ2})\nUVLO = 5V = 2 * (1 + R_{ADJ1}/R_{ADJ2})\nR_{ADJ1} = 20k\nR_{ADJ2} = (5/2 - 1) * 20k = 30k"
-		(exclude_from_sim no)
-		(at 86.36 85.598 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "94c93b35-db94-4d39-853d-3a07e18a16bc")
-	)
 	(text "Place C27, 29, 30 Near VSSB\nPlace C28 across VDDB and VSSB"
 		(exclude_from_sim no)
 		(at 123.444 30.226 0)
@@ -2405,7 +2394,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 74.93) (xy 120.65 74.93)
+			(xy 115.57 74.93) (xy 120.65 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2755,7 +2744,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 74.93) (xy 102.87 74.93)
+			(xy 107.95 74.93) (xy 102.87 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5437,7 +5426,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 74.93 90)
+		(at 111.76 74.93 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5448,7 +5437,7 @@
 		(dnp no)
 		(uuid "39e53bff-70d6-4aa7-aa15-f49751bd2dd2")
 		(property "Reference" "R_ADJ2"
-			(at 114.3 81.28 90)
+			(at 111.76 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5458,7 +5447,7 @@
 			)
 		)
 		(property "Value" "35k"
-			(at 114.3 78.74 90)
+			(at 111.76 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5468,7 +5457,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 114.3 73.152 90)
+			(at 111.76 73.152 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5479,7 +5468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 74.93 0)
+			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +5479,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 74.93 0)
+			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,7 +5490,7 @@
 			)
 		)
 		(property "KLC_S4.2_3V3OUT" ""
-			(at 114.3 74.93 90)
+			(at 111.76 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5512,7 +5501,7 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
-			(at 114.3 74.93 90)
+			(at 111.76 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
