@@ -79,7 +79,6 @@ Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc_ex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_comp.c \
-Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_opamp.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_cortex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_dac.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_dac_ex.c \
@@ -90,6 +89,7 @@ Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_flash_ex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_gpio.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_i2c.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_i2c_ex.c \
+Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_opamp.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_pwr.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_pwr_ex.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_rcc.c \

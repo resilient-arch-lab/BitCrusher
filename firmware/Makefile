@@ -41,6 +41,7 @@ Src/stm32f3xx_it.c \
 Src/stm32f3xx_hal_msp.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_adc_ex.c \
+Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_opamp.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_rcc.c \
 Inc/STM32F3xx_HAL_Driver/Src/stm32f3xx_hal_rcc_ex.c \

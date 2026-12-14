@@ -57,10 +57,7 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define HVSense__Pin GPIO_PIN_0
-#define HVSense__GPIO_Port GPIOA
-#define HVSense_A1_Pin GPIO_PIN_1
-#define HVSense_A1_GPIO_Port GPIOA
+#define TIM2_PWM_Period 100000
 #define HVPWM_Pin GPIO_PIN_5
 #define HVPWM_GPIO_Port GPIOA
 #define HWTrig__Pin GPIO_PIN_7
@@ -77,6 +74,9 @@ void Error_Handler(void);
 /* USER CODE BEGIN Private defines */
 
 // #define DISABLE_HANDSHAKE_MESSAGES
+// #define DISABLE_FLYBACK_PWM_OUTPUT
+
+#define FIRMWARE_VERSION "0.3.1"
 
 
 /* USER CODE END Private defines */

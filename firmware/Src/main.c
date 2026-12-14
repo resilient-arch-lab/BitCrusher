@@ -33,6 +33,7 @@
 #include "stm32f3xx_hal_gpio.h"
 #include "stm32f3xx_hal_tim.h"
 #include "stm32f3xx_hal_uart.h"
+#include "stm32f3xx_hal_opamp.h"
 #include "tim.h"
 #include "usart.h"
 #include "gpio.h"
@@ -285,7 +286,11 @@ int arm_device(void) {
   HAL_TIM_OnePulse_Start(&htim3, TIM_CHANNEL_1);
   // tim3 output goes high here
 
-  HAL_ADC_Start(&hadc1);
+  // enable HV sense opamp and ADC, after calibrating each
+  if (HAL_OPAMP_SelfCalibrate(&hopamp1) != HAL_OK) { return 1; }
+  if (HAL_OPAMP_Start(&hopamp1) != HAL_OK) { return 1; }
+  if (HAL_ADCEx_Calibration_Start(&hadc1, ADC_SINGLE_ENDED) != HAL_OK) { return 1; }
+  if (HAL_ADC_Start(&hadc1) != HAL_OK) { return 1; }
   
   // set flyback PSR Ilim (DAC)
   HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_1, DAC_ALIGN_12B_R, (uint32_t )V_to_DAC(V_ILIM));
@@ -328,6 +333,7 @@ int disarm_device(void) {
   HAL_DAC_Stop(&hdac1, DAC_CHANNEL_1);
 
   // htim2.Instance->CR1 &= ~TIM_CR1_CEN;  // disable counting
+  HAL_OPAMP_Stop(&hopamp1);
   HAL_ADC_Stop(&hadc1);
 
   // reset armed flag
@@ -337,13 +343,16 @@ int disarm_device(void) {
 
 int flyback_comp_step_new(void) {
   // wait in loop until PWM output goes low
-  while (htim2.Instance->SR & TIM_SR_CC1IF) { }
+  // while (htim2.Instance->SR & TIM_SR_CC1IF) { }
+  while (HAL_GPIO_ReadPin(HVPWM_GPIO_Port, HVPWM_Pin) != GPIO_PIN_RESET) { }
   htim2.Instance->SR &= ~TIM_SR_CC1IF;  // clear capture / compare flag
 
   // measure pulse width
-  while (__HAL_TIM_GET_FLAG(&htim2, TIM_FLAG_CC3) == RESET) {}  // wait for input capture
-  __HAL_TIM_CLEAR_FLAG(&htim2, TIM_FLAG_CC3);
-  uint32_t last_pulse_width = HAL_TIM_ReadCapturedValue(&htim2, TIM_CHANNEL_3);
+  // TODO: this loop will never exit on the first loop, BAD AND DANGEROUS!!!
+  // while (__HAL_TIM_GET_FLAG(&htim2, TIM_FLAG_CC3) == RESET) {}  // wait for input capture
+  // __HAL_TIM_CLEAR_FLAG(&htim2, TIM_FLAG_CC3);
+  // uint32_t last_pulse_width = HAL_TIM_ReadCapturedValue(&htim2, TIM_CHANNEL_3);
+  uint32_t last_pulse_width = 23;
 
   if (last_pulse_width <= 20 + 2) {
     // last pulse was was killed within 10% of blanking window, so skip the next few pulses
@@ -369,8 +378,10 @@ int flyback_comp_step_new(void) {
 
   memcpy(msg_body, &V_HV_fb, sizeof(float));  // write ADC reading to UART
   memcpy(msg_body+sizeof(float), &V_HV, sizeof(float));  // write inferred output voltage to UART
-  msg_len = 2*sizeof(float);
-
+  memcpy(msg_body+(2*sizeof(float)), &last_pulse_width, sizeof(uint32_t));
+  msg_len = 2*sizeof(float) + sizeof(uint32_t);
+  // msg_len = 0;
+  
   return 0;
 }
 
@@ -413,7 +424,11 @@ int flyback_comp_step(void) {
 
   // update PWM duty cycle
   uint32_t duty_cycle = (uint32_t )(flyback_PWM_PI_hdl.out * PWM_P);
+  #ifndef DISABLE_FLYBACK_PWM_OUTPUT
   htim2.Instance->CCR1 = duty_cycle;
+  #else 
+  htim2.Instance->CCR1 = 0;
+  #endif
 
   // update primary current limit
   HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_1, DAC_ALIGN_12B_R, (uint32_t )V_to_DAC(D_TO_ILIM(CS_ctrl)));
@@ -459,7 +474,7 @@ int armed_loop_step(void) {
   // if the program reaches here, the device should still be armed.
   // run the compensation loop (just once per armed_loop call i guess)
   // and adjust the flyback converter PWM
-  if (flyback_comp_step()) {
+  if (flyback_comp_step_new()) {
     // disarm_device();
     return 1;
   }
@@ -552,6 +567,18 @@ int process_command(void) {
       msg_len = 0;
       return 1;
     }
+
+    case HDR_VERSION: {
+      #ifndef FIRMWARE_VERSION
+      msg_hdr = HDR_ERROR;
+      msg_len = 0;
+      return 0;
+      #else 
+      msg_hdr = HDR_SUCCESS;
+      msg_len = sizeof(FIRMWARE_VERSION);
+      return 0;
+      #endif
+    }
   }
 
   msg_hdr = HDR_ERROR;
@@ -589,6 +616,17 @@ int main(void)
   MX_TIM3_Init();
   MX_OPAMP1_Init();
 
+  #ifdef DISABLE_FLYBACK_PWM_OUTPUT
+  // Disable TIM2_CH1 (pwm) output pin without disabling the timer functionality
+  GPIO_InitTypeDef gpio_init = {0};
+  gpio_init.Pin   = HVPWM_Pin;
+  gpio_init.Mode  = GPIO_MODE_OUTPUT_PP; // Push-pull output
+  gpio_init.Pull  = GPIO_NOPULL;
+  gpio_init.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(HVPWM_GPIO_Port, &gpio_init);
+  HAL_GPIO_WritePin(HVPWM_GPIO_Port, HVPWM_Pin, GPIO_PIN_RESET);
+  #endif
+
   // Basic command loop
   while (1) {
     int res;
@@ -605,6 +643,7 @@ int main(void)
 
     // HAL_Delay(100);
   }
+}
 
 
 

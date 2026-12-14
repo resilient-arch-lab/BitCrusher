@@ -58,10 +58,6 @@ void Error_Handler(void);
 
 /* Private defines -----------------------------------------------------------*/
 #define TIM2_PWM_Period 100000
-#define HVSense__Pin GPIO_PIN_0
-#define HVSense__GPIO_Port GPIOA
-#define HVSense_A1_Pin GPIO_PIN_1
-#define HVSense_A1_GPIO_Port GPIOA
 #define HVPWM_Pin GPIO_PIN_5
 #define HVPWM_GPIO_Port GPIOA
 #define HWTrig__Pin GPIO_PIN_7

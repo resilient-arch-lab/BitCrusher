@@ -10,17 +10,18 @@ extern "C" {
 
 // voltage feedback conversion macros
 // #define HVVS_MAX 3
-#define HVVS_MAX 1.5
+#define HVVS_MAX 0.5
 #define HVVS_MIN 0
 #define VDDA (float )3.3
 #define HV_MIN 150
 #define HV_MAX 500
 #define HV_COMP_WINDOW 0.1
 #define RAMP(setpoint) 0 * (setpoint / HV_MAX)
+#define HVVS_OPAMP_GAIN 4
 
 // PWM duty cycle macros
 #define D_MIN 0.08
-#define D_MAX 0.29
+#define D_MAX 0.20
 #define PWM_P 720
 
 // current limit trip level
@@ -36,8 +37,9 @@ extern "C" {
 //  the scaling is right and nothing is getting truncated 
 constexpr uint16_t adc_meas_min = 0;
 constexpr uint16_t adc_meas_max = 0x0fff;
-#define ADC_TO_V(x) ((x * 3.3f) / (float) adc_meas_max)
-#define VHV_OFFSET 0.85
+#define ADC_TO_V(x) (((x * 3.3f) / (float) adc_meas_max) / HVVS_OPAMP_GAIN)
+// #define VHV_OFFSET 0.85
+#define VHV_OFFSET 0
 #define V_TO_VHV(x) ((float )HV_MAX/(float )(HVVS_MAX - HVVS_MIN))*(x - VHV_OFFSET)
 constexpr uint16_t adc_meas_test = adc_meas_max-3000;
 // constexpr float adc_to_v_test = ADC_TO_V(adc_meas_test);

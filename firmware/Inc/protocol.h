@@ -24,6 +24,7 @@ typedef uint8_t msg_hdr_t;
 #define HDR_GET_ARM_PARAM (uint8_t )0xa2
 #define HDR_DISARM (uint8_t )0xaf
 #define HDR_DEBUG (uint8_t )0xd0
+#define HDR_VERSION (uint8_t )0xd1
 
 int is_valid_header(uint8_t hdr);
 
