@@ -97,6 +97,17 @@ arming_config_t arming_config = {
   0
 };
 
+// TODO: Fix the fact that `steps_since_armed` can overflow in a couple of hours 
+typedef struct {
+  uint32_t steps_since_handshake;
+  uint32_t steps_since_armed;
+} control_system_state_t;
+
+control_system_state_t control_system_state = {
+  0,
+  0
+};
+
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -282,8 +293,14 @@ int arm_device(void) {
   // htim3.Instance->CR1 &= TIM_CR1_CEN;  // enable counting
   HAL_COMP_Start(&hcomp3);
   HAL_COMP_Start(&hcomp2);
+  
+  htim3.Instance->CNT = 0;
+  htim3.Instance->SR &= ~TIM_SR_UIF;
+  htim3.Instance->ARR = 18000;
+  HAL_TIM_Base_Start(&htim3);
+  // HAL_TIM_OnePulse_Start(&htim3, TIM_CHANNEL_1);
+  HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_SET);
   HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_RESET);
-  HAL_TIM_OnePulse_Start(&htim3, TIM_CHANNEL_1);
   // tim3 output goes high here
 
   // enable HV sense opamp and ADC, after calibrating each
@@ -297,11 +314,15 @@ int arm_device(void) {
   HAL_DAC_Start(&hdac1, DAC_CHANNEL_1);
   
   // start HVPWM
-  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
-  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_4);
+  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);  // PWM timer
+  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_4);  // Blanking period timer
 
   // start timer to measure pulse width
   HAL_TIM_IC_Start(&htim2, TIM_CHANNEL_3);
+
+  // set control system state
+  control_system_state.steps_since_armed = 0;
+  control_system_state.steps_since_handshake = 0;
   
   // set armed flag
   armed = FLAG_ARMED;  // device is now armed
@@ -311,6 +332,11 @@ int arm_device(void) {
 int disarm_device(void) {
   // reset PulseEN GPIO pin
   HAL_GPIO_WritePin(GPIOA, PulseEN_Pin, GPIO_PIN_SET);
+
+  HAL_TIM_Base_Stop(&htim3);
+  htim3.Instance->CNT = 0;
+  htim3.Instance->SR &= ~TIM_SR_UIF;
+  // HAL_TIM_OnePulse_Stop(&htim3, TIM_CHANNEL_1);
   
   // disable trigger comparator
   // HAL_COMP_DeInit(&hcomptrig);
@@ -344,7 +370,7 @@ int disarm_device(void) {
 int flyback_comp_step_new(void) {
   // wait in loop until PWM output goes low
   // while (htim2.Instance->SR & TIM_SR_CC1IF) { }
-  while (HAL_GPIO_ReadPin(HVPWM_GPIO_Port, HVPWM_Pin) != GPIO_PIN_RESET) { }
+  while (HAL_GPIO_ReadPin(HVPWM_GPIO_Port, HVPWM_Pin) == GPIO_PIN_SET) { }
   htim2.Instance->SR &= ~TIM_SR_CC1IF;  // clear capture / compare flag
 
   // measure pulse width
@@ -362,7 +388,7 @@ int flyback_comp_step_new(void) {
   }
 
   // Get feedback voltage from bank
-  HAL_StatusTypeDef res = HAL_ADC_PollForConversion(&hadc1, 10);
+  HAL_StatusTypeDef res = HAL_ADC_PollForConversion(&hadc1, 1);
   if (res != HAL_OK) return 1;
   uint32_t adc_reading = HAL_ADC_GetValue(&hadc1) & 0x0fff;
   float V_HV_fb = ADC_TO_V(adc_reading);  // voltage measured at HVVS
@@ -378,78 +404,28 @@ int flyback_comp_step_new(void) {
 
   memcpy(msg_body, &V_HV_fb, sizeof(float));  // write ADC reading to UART
   memcpy(msg_body+sizeof(float), &V_HV, sizeof(float));  // write inferred output voltage to UART
-  memcpy(msg_body+(2*sizeof(float)), &last_pulse_width, sizeof(uint32_t));
+  // memcpy(msg_body+(2*sizeof(float)), &last_pulse_width, sizeof(uint32_t));
+  memcpy(msg_body+(2*sizeof(float)), &(control_system_state.steps_since_armed), sizeof(uint32_t));
   msg_len = 2*sizeof(float) + sizeof(uint32_t);
   // msg_len = 0;
-  
-  return 0;
-}
-
-int flyback_comp_step(void) {
-  // Convert ADC reading to float in [0, 500]
-  HAL_StatusTypeDef res = HAL_ADC_PollForConversion(&hadc1, 10);
-  if (res != HAL_OK) return 1;
-  uint32_t adc_reading = HAL_ADC_GetValue(&hadc1) & 0x0fff;
-  float V_HV_fb = ADC_TO_V(adc_reading);  // voltage measured at HVVS
-  float V_HV = V_TO_VHV(V_HV_fb);  // real voltage at HV bank
-  float setpoint = (float )arming_config.voltage;
-
-  // Run PI on normalized input
-  PI_control_step(&flyback_PWM_PI_cfg, &flyback_PWM_PI_hdl, V_HV/HV_MAX, setpoint/HV_MAX);
-  flyback_PWM_PI_hdl.out *= (1 + RAMP(setpoint));
-  float CS_ctrl = flyback_PWM_PI_hdl.out;
-
-  memcpy(msg_body, &V_HV_fb, sizeof(float));  // write ADC reading to UART
-  memcpy(msg_body+sizeof(float), &V_HV, sizeof(float));  // write ADC reading to UART
-  memcpy(msg_body+(2*sizeof(float)), &flyback_PWM_PI_hdl.err, sizeof(float));  // write ADC reading to UART
-  msg_len = 3*sizeof(float);
-  
-  // Force control signal inbounds
-  if (flyback_PWM_PI_hdl.out < 0){
-    flyback_PWM_PI_hdl.out = 0;
-    // CS_ctrl = 0.0;
-  } else if (flyback_PWM_PI_hdl.out < D_MIN) {
-    // prevent shorter pulses than gate driver is rated for
-    __HAL_TIM_SET_AUTORELOAD(&htim2, PWM_P*6);
-    flyback_PWM_PI_hdl.out = D_MIN;
-    // CS_ctrl = 0.0;
-  } else {
-    __HAL_TIM_SET_AUTORELOAD(&htim2, PWM_P);
-    // If the bank isn't even close to the setpoint yet, just run at max duty cycle
-    if (flyback_PWM_PI_hdl.err > HV_COMP_WINDOW || flyback_PWM_PI_hdl.out > D_MAX) {
-      flyback_PWM_PI_hdl.out = D_MAX;
-      CS_ctrl = 1.0;
-    }
-  }
-
-  // update PWM duty cycle
-  uint32_t duty_cycle = (uint32_t )(flyback_PWM_PI_hdl.out * PWM_P);
-  #ifndef DISABLE_FLYBACK_PWM_OUTPUT
-  htim2.Instance->CCR1 = duty_cycle;
-  #else 
-  htim2.Instance->CCR1 = 0;
-  #endif
-
-  // update primary current limit
-  HAL_DAC_SetValue(&hdac1, DAC_CHANNEL_1, DAC_ALIGN_12B_R, (uint32_t )V_to_DAC(D_TO_ILIM(CS_ctrl)));
-
-
   return 0;
 }
 
 int armed_loop_step(void) {
   if (armed != FLAG_ARMED) {
     disarm_device();
+    msg_len = 0;
     return 1;
   }
 
   // check if the handshake timer period has expired
-  if (HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_6) != GPIO_PIN_SET) {
+  if (htim3.Instance->SR & TIM_SR_UIF) {
     // period expired, check for host handshake msg
 
     HAL_StatusTypeDef msg_res = get_message();
 
     if (msg_res != HAL_OK) {
+      msg_len = sprintf((char *)msg_body, "get_message failed: (HAL err %d) %d, %d", msg_res, control_system_state.steps_since_handshake, control_system_state.steps_since_armed);
       return 1;
     }
 
@@ -461,22 +437,35 @@ int armed_loop_step(void) {
       }
 
       // If header is something else, return error
+      msg_len = sprintf((char *)msg_body, "Bad header in armed loop step");
       return 1;
     }
 
     // received valid handshake, so reset timer and remain armed
-    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_SET);
-    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_RESET);
+    htim3.Instance->CNT = 0;
+    htim3.Instance->SR &= ~TIM_SR_UIF;
+
+    control_system_state.steps_since_handshake = 0;
+
+    if (flyback_comp_step_new()) {
+      msg_len = sprintf((char *)msg_body, "flyback comp step failed");
+      return 1;
+    } else {
+      control_system_state.steps_since_handshake++;
+      control_system_state.steps_since_armed++;
+
+      msg_hdr = HDR_SUCCESS;
+      send_message();
+    }
+    
   } else {
-    // period not expired, remain armed
-  }
-  
-  // if the program reaches here, the device should still be armed.
-  // run the compensation loop (just once per armed_loop call i guess)
-  // and adjust the flyback converter PWM
-  if (flyback_comp_step_new()) {
-    // disarm_device();
-    return 1;
+    // period not expired, keep running
+    if (flyback_comp_step_new()) {
+      msg_len = sprintf((char *)msg_body, "flyback comp step failed");
+      return 1;
+    }
+    control_system_state.steps_since_handshake++;
+    control_system_state.steps_since_armed++;
   }
 
   return 0;
@@ -521,7 +510,7 @@ int process_command(void) {
       if (arm_device()) {
         disarm_device();
         msg_hdr = HDR_ERROR;
-        msg_len = 0;
+        msg_len = sprintf((char *)msg_body, "failed to arm device");
         return 1;
       }
       // tell host the device armed successfully
@@ -532,24 +521,23 @@ int process_command(void) {
       // start host handshake loop
       int res = 0;
       while (!res && armed == FLAG_ARMED) {
-        // armed_loop returns 0 when disarmed intentionally, which could allow this to keep running maybe
         res = armed_loop_step();
         if (res) {
           disarm_device();
           msg_hdr = HDR_ERROR;
-          msg_len = 0;
+          // msg_len = 0;
           return 1;
         } else {
-          msg_hdr = HDR_SUCCESS;
+          // msg_hdr = HDR_SUCCESS;
           // msg_len = 0; // msg buffer holds current feedback value
-          send_message();
+          // send_message();
         }
       }
       
       if (armed != FLAG_DISARMED) {
         disarm_device();
         msg_hdr = HDR_ERROR;
-        msg_len = 0;
+        // msg_len = 0;
         return 1;
       } else {
         msg_hdr = HDR_SUCCESS;
@@ -566,23 +554,27 @@ int process_command(void) {
       msg_hdr = HDR_ERROR;
       msg_len = 0;
       return 1;
+
+      break;
     }
 
     case HDR_VERSION: {
       #ifndef FIRMWARE_VERSION
       msg_hdr = HDR_ERROR;
-      msg_len = 0;
+      msg_len = sprintf((char *)msg_body, "No firmware version defined");
       return 0;
       #else 
       msg_hdr = HDR_SUCCESS;
-      msg_len = sizeof(FIRMWARE_VERSION);
+      msg_len = sprintf((char *)msg_body, FIRMWARE_VERSION);
       return 0;
       #endif
+
+      break;
     }
   }
 
+  msg_len = sprintf((char *)msg_body, "unknown header: %x", msg_hdr);
   msg_hdr = HDR_ERROR;
-  msg_len = 0;
   return 1;
 }
 

@@ -13,6 +13,7 @@ int is_valid_header(uint8_t hdr) {
         case HDR_ARM:
         case HDR_SET_ARM_PARAM:
         case HDR_GET_ARM_PARAM:
+        case HDR_VERSION:
         case HDR_DISARM: {
             return 1;
             break;
