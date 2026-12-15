@@ -367,7 +367,7 @@ int disarm_device(void) {
   return 0;
 }
 
-int flyback_comp_step_new(void) {
+int flyback_comp_step(void) {
   // wait in loop until PWM output goes low
   // while (htim2.Instance->SR & TIM_SR_CC1IF) { }
   while (HAL_GPIO_ReadPin(HVPWM_GPIO_Port, HVPWM_Pin) == GPIO_PIN_SET) { }
@@ -447,7 +447,7 @@ int armed_loop_step(void) {
 
     control_system_state.steps_since_handshake = 0;
 
-    if (flyback_comp_step_new()) {
+    if (flyback_comp_step()) {
       msg_len = sprintf((char *)msg_body, "flyback comp step failed");
       return 1;
     } else {
@@ -460,7 +460,7 @@ int armed_loop_step(void) {
     
   } else {
     // period not expired, keep running
-    if (flyback_comp_step_new()) {
+    if (flyback_comp_step()) {
       msg_len = sprintf((char *)msg_body, "flyback comp step failed");
       return 1;
     }
