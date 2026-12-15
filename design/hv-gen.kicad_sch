@@ -3722,7 +3722,7 @@
 		)
 		(uuid "fa2746cb-d22e-45b8-834d-f1a94a25f2f6")
 	)
-	(text "45MHz low-pass filter"
+	(text "7.3kHz low pass filter\n"
 		(exclude_from_sim no)
 		(at 226.822 38.354 0)
 		(effects
@@ -4046,16 +4046,6 @@
 			(type default)
 		)
 		(uuid "1d78af07-f57e-47d5-8d80-efd38bb3718f")
-	)
-	(wire
-		(pts
-			(xy 177.8 48.26) (xy 181.61 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1de86f28-7e05-4088-b9b7-56be79d31af3")
 	)
 	(wire
 		(pts
@@ -4889,7 +4879,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 48.26) (xy 170.18 48.26)
+			(xy 162.56 48.26) (xy 181.61 48.26)
 		)
 		(stroke
 			(width 0)
@@ -9047,107 +9037,6 @@
 			(project "BitCrusher"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C_CSF1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 173.99 48.26 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa33b68a-57b7-4c2f-9846-e296560fc312")
-		(property "Reference" "R16"
-			(at 173.99 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.6"
-			(at 173.99 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 173.99 50.038 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 173.99 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 173.99 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f4069f3-fe9e-4e27-afd6-b7d1d5366bcc")
-		)
-		(pin "2"
-			(uuid "c34f04ae-805a-4aae-bab9-703803a6948f")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
-					(reference "R16")
 					(unit 1)
 				)
 			)
