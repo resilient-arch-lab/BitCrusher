@@ -182,6 +182,8 @@ class Device:
             )
         except subprocess.CalledProcessError:
             raise DeviceError("Firmware flash failed")
+        
+        sleep(0.1)
 
         self._ft230x_handle.open()
         self._ft230x_handle.baudrate = baud
@@ -216,7 +218,7 @@ class Device:
             raise DeviceResponseError(f"Failed to parse device response {hdr}, {msg_len}, {body}")
 
         if expects is not None and msg.hdr != expects:
-            raise DeviceResponseError(f"Expected response with header \"{expects}\", got \"{msg.hdr}\"")
+            raise DeviceResponseError(f"Expected response with header \"{expects}\", got message \"{msg}\"")
         return msg
 
     def _send_msg(self, msg: Protocol.Message, expects: Protocol.Headers | None = None) -> Protocol.Message:
@@ -285,34 +287,59 @@ class Device:
         for k in self.arming_config_params.keys():
             self._read_arming_param(k)
 
+    def _get_firmware_version(self) -> str:
+        msg = Protocol.Message(
+            Protocol.Headers.version,
+            b""
+        )
+
+        resp = self._send_msg(
+            msg,
+            expects=Protocol.Headers.success
+        )
+
+        version = resp.body.decode()
+        return version
+        
     def _armed_handshake(self, period: float | None = None, print_feedback: bool = False) -> None:
         t0 = perf_counter()
-        while ((perf_counter() - t0 < period) if period != None else True):
+        while (period == None or (perf_counter() - t0 < period)):
+            sleep(self.arm_handshake_period)
+
             # make sure we should still be running
             if (not self.armed) or (self.armed and self._armed_context.kill):
                 print(f"disarmed: {not self.armed}, ArmedContext: {self._armed_context}")
                 break
             
-            sleep(self.arm_handshake_period)
-            res = self._send_msg(
-                Protocol.Message(Protocol.Headers.arm, b""),
-                expects=Protocol.Headers.success
-            )
-
-            tmp = np.frombuffer(res.body, dtype=np.float32)
-            if print_feedback:
-                print(
-                    f"HVVS: {tmp[0]:.4f}  HV: {tmp[1]:.4f}  PID: {tmp[2]:.4f}"
+            try:
+                # print("sending arm handshake message")
+                res = self._send_msg(
+                    Protocol.Message(Protocol.Headers.arm, b""),
+                    expects=Protocol.Headers.success
                 )
-        
+            except DeviceResponseError as e:
+                self.disarm()
+                raise e
+
+            if print_feedback:
+                tmp1 = np.frombuffer(res.body[0:-4], dtype=np.float32)
+                tmp2 = np.frombuffer(res.body[-4::], dtype=np.uint32)
+                print(
+                    f"HVVS: {tmp1[0]:.4f}  HV: {tmp1[1]:.4f}  control steps since armed: {tmp2[0]}"
+                )
+            
         sleep(self.arm_handshake_period)
 
-        _ = self._send_msg(
-            Protocol.Message(Protocol.Headers.disarm, b""),
-            expects=Protocol.Headers.success
-        )
-
-        _ = self._read_msg(expects=Protocol.Headers.success)
+        try:
+            _ = self._send_msg(
+                Protocol.Message(Protocol.Headers.disarm, b""),
+                expects=Protocol.Headers.success
+            )
+            # _ = self._read_msg(expects=Protocol.Headers.success)
+        except DeviceResponseError as e:
+            raise e
+        finally:
+            self.disarm()
 
         self.disarm()  # a thread can't `join` itself.
 

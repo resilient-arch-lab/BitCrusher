@@ -27,6 +27,7 @@ class Headers(Enum):
 
     # debugging headers
     debug = b"\xd0"
+    version = b"\xd1"
 
 # The BitCrusher UART protocol
 class Protocol:
