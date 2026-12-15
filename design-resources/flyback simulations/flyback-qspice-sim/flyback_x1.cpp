@@ -110,7 +110,7 @@ extern "C" __declspec(dllexport) void flyback_x1(struct sFLYBACK_X1 **opaque, do
          inst->killed = false;
 
          // enable pulse if target voltage has not yet been reached
-         double err = SET - VS;
+         double err = SET - (VS * 1000);
          if (err > 0) DRIVE = DRIVE_HIGH; else DRIVE=DRIVE_LOW;
          
          inst->t_prev_step = t;
