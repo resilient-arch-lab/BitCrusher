@@ -44,20 +44,30 @@ The main issue with the design as of revision 0.2 is that the resistor divider n
 Conveniently, the obvious solution to both of these issues is to buffer the feedback signal with an opamp. This would allow a differential measurement of the divided capacitor bank voltage to be shifted to a `GND` referenced signal, and allow the ADC to sample the signal at whatever rate and sample hold time is optimal for the control design.
 
 **Next Steps**
-- [ ] Basic design of the buffering circuit with ideal components
-- [ ] Research other considerations for good buffer design (e.g. temperature, parasitics, ...)
-- [ ] Opamp component selection
-- [ ] Layout
+- [x] Basic design of the buffering circuit with ideal components
+- [x] Opamp component selection (using STM32 internal opamp)
+- [x] Layout
+
+**(12-16-26)**
+The circuit changes, including the new high voltage feedback divider circuit and the opamp buffer, were implemented by modifying a rev-0.2 prototype. Additionally, significant (but very simple) changes were made to the control firmware. The new control design is a simple on-off system with some additional logic to protect against primary side over-current during start up.
+
+The modified prototype has been tested between and produces stable output (within a couple volts) from $150\text{V}-350\text{V}$ (our scope only goes up to $400\text{V}$, so I can't test much higher). The image below shows the voltage over the capacitor bank with the device configured to generate $350\text{V}$ for 2 seconds.
+
+![new control system stability (configured for 350V output for 2 seconds)](assets/new-control-sys-stability.jpg)
+
+One issue that has been observed is that if the handshake timer expires when the control system is in an on state (charging), it will continue to charge regardless of the voltage until the handshake messages have been exchanged. This has led to occasional spikes between $10\text{V}-20\text{V}$ depending on the configured resting voltage. This issue could be addressed in a number of ways, but the most obvious method would be forcing the control system into an off state during the handshake process. What would be really cool would be designing the control system to function completely asynchronously using only hardware peripherals, but this may not be possible. 
+
 
 ### High Voltage Switching
 The diode `D6` between the bootstrap capacitors and the `+6V` line was selected poorly in revision 0.2.
 
 **Next Steps**
-- [x] Select appropriate diode for `D6` (SMC ES1K: 35ns 800V rectifier diode, 1.7Vf @ 1A)
-- [ ] Change buck converter design so that the voltage at the bootstrap capacitors is 6V with low current through `D6` (check Vf vs. If in ES1K datasheet).
-    - Would it make more sense to do something like changing `+6V` to `+10V` and add an adjustable LDO before the gate driver?
-- [ ] Recalculate gate driver adjustable UVLO resistors
-    - If there were an adjustable LDO powering the gate driver, the UVLO adjust circuit would have to be set to the minimum expected voltage or be adjustable itself.
+- [x] Select appropriate diode for `D6` (SMC ES1M: 75ns 1000V rectifier diode, 1.7Vf @ 1A)
+- [x] Change buck converter design so that the voltage at the bootstrap capacitors is 6V with low current through `D6` (check Vf vs. If in ES1K datasheet).
+- [x] Recalculate gate driver adjustable UVLO resistors
+
+**(12-16-26)**
+The power stage has been redesigned so that the second buck converter generates $7.7\text{V}$, so that the secondary side of the gate driver gets $6\text{V}$. This also required changing the $5\text{V}$ LDO to a component supporting the higher input voltage. Finally, the UVLO resistor divider network was recalculated for a minimum voltage of $5.5\text{V}$.  
 
 ## Firmware
 ### Voltage Generation Control System
