@@ -12,7 +12,7 @@ extern "C" {
 #define HVVS_MAX 0.5
 #define HVVS_MIN 0
 #define VDDA (float )3.3
-#define HV_SET_MIN 150
+#define HV_SET_MIN 50
 #define HV_SET_MAX 500
 #define HVVS_OPAMP_GAIN 4
 
