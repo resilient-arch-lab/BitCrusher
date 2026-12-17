@@ -4,7 +4,7 @@
 
 // Validate voltage value. Returns 0 if valid or 1 if invalid
 int is_valid_voltage(uint16_t voltage){
-    if (voltage < HV_MIN || voltage > HV_MAX) {
+    if (voltage < HV_SET_MIN || voltage > HV_SET_MAX) {
         return 1;
     }
     return 0;

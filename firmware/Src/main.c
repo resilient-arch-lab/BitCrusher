@@ -86,10 +86,7 @@ uint8_t armed = 0;
 // device state variable
 uint8_t dev_state = STATE_INIT;
 
-// flyback PI control config and handle
-PI_handle_t flyback_PWM_PI_hdl = {0.0, 0.0, 0.0, 0.0};
-
-
+// device arming config variable (qurried and configured through `get_arm_param` and `set_arm_param`)
 arming_config_t arming_config = {
   0,
   1,
@@ -97,12 +94,7 @@ arming_config_t arming_config = {
   0
 };
 
-// TODO: Fix the fact that `steps_since_armed` can overflow in a couple of hours 
-typedef struct {
-  uint32_t steps_since_handshake;
-  uint32_t steps_since_armed;
-} control_system_state_t;
-
+// control system state variable. 
 control_system_state_t control_system_state = {
   0,
   0
@@ -119,7 +111,24 @@ void SystemClock_Config(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+int configure_trigger_comparator(arming_config_t *config) {
+  hcomp2.Instance = COMP2;
+  hcomp2.Init.InvertingInput = COMP_INVERTINGINPUT_VREFINT;
+  hcomp2.Init.NonInvertingInput = COMP_NONINVERTINGINPUT_IO1;
+  hcomp2.Init.Output = COMP_OUTPUT_NONE;
+  if (config->trigger_polarity == 1) {
+    hcomp2.Init.OutputPol = COMP_OUTPUTPOL_NONINVERTED;
+  } else {
+    hcomp2.Init.OutputPol = COMP_OUTPUTPOL_INVERTED;
+  }
+  hcomp2.Init.BlankingSrce = COMP_BLANKINGSRCE_NONE;
+  hcomp2.Init.TriggerMode = COMP_TRIGGERMODE_NONE;
+  if (HAL_COMP_Init(&hcomp2) != HAL_OK) {
+    return 1;
+  }
 
+  return 0;
+}
 
 // Get message from UART, decode into msg_hdr, msg_len, and msg_body vars
 // Also checks header validity
@@ -228,6 +237,7 @@ int set_arm_param(void) {
 
   switch (field) {
     case 0: {
+      // voltage setpoint 
       uint16_t val = *(uint16_t *)val_ptr;
       if (val < 150 || val > 500) {
         return 1;
@@ -237,15 +247,20 @@ int set_arm_param(void) {
       break;
     }
     case 1: {
+      // trigger polarity
       uint8_t val = *(uint8_t *)val_ptr;
       if (val != 0 && val != 1) {
         return 1;
       }
       arming_config.trigger_polarity = val;
+
+      configure_trigger_comparator(&arming_config);
+
       return 0;
       break;
     }
     case 2: {
+      // trigger mode (not used)
       uint8_t val = *(uint8_t *)val_ptr;
       if (val != 0 && val != 1) {
         return 1;
@@ -255,6 +270,7 @@ int set_arm_param(void) {
       break;
     }
     case 3: {
+      // trigger source (not used)
       uint8_t val = *(uint8_t *)val_ptr;
       if (val != 0 && val != 1) {
         return 1;
@@ -268,8 +284,6 @@ int set_arm_param(void) {
       msg_hdr = HDR_ERROR;
       return 1;
       break;
-      // TODO: decide if the error response should come from here
-      // or the calling function checking the error code of this call...
     }
   }
 }
@@ -282,28 +296,18 @@ int arm_device(void) {
   if (armed == FLAG_ARMED) return 0;
 
   // set the "PulseEN" GPIO (gate driver EN pin is low active)
-  HAL_GPIO_WritePin(GPIOA, PulseEN_Pin, GPIO_PIN_RESET);
-
-  // change the trigger comparator output back from being GPIO forced low
-  // HAL_GPIO_DeInit(PulseEN_GPIO_Port, PulseEN_Pin);
-  // MX_COMP2_Init();
-
-  // reset the `TIM3` WDT counter value and make sure it's not stopped (it's on one-pulse mode)
-  // htim3.Instance->EGR &= TIM_EGR_UG;  // generate update event, clearing CNT
-  // htim3.Instance->CR1 &= TIM_CR1_CEN;  // enable counting
-  HAL_COMP_Start(&hcomp3);
-  HAL_COMP_Start(&hcomp2);
+  HAL_GPIO_WritePin(PulseEN_GPIO_Port, PulseEN_Pin, GPIO_PIN_RESET);
   
+  HAL_COMP_Start(&hcomp3);  // start flyback converter primary current sense comparator
+  HAL_COMP_Start(&hcomp2);  // start trigger input comparator
+  
+  // start host handshake timer
   htim3.Instance->CNT = 0;
   htim3.Instance->SR &= ~TIM_SR_UIF;
   htim3.Instance->ARR = 18000;
   HAL_TIM_Base_Start(&htim3);
-  // HAL_TIM_OnePulse_Start(&htim3, TIM_CHANNEL_1);
-  HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_RESET);
-  // tim3 output goes high here
 
-  // enable HV sense opamp and ADC, after calibrating each
+  // calibrate and enable HV sense opamp and ADC
   if (HAL_OPAMP_SelfCalibrate(&hopamp1) != HAL_OK) { return 1; }
   if (HAL_OPAMP_Start(&hopamp1) != HAL_OK) { return 1; }
   if (HAL_ADCEx_Calibration_Start(&hadc1, ADC_SINGLE_ENDED) != HAL_OK) { return 1; }
