@@ -127,6 +127,18 @@ int configure_trigger_comparator(arming_config_t *config) {
     return 1;
   }
 
+  GPIO_InitTypeDef GPIO_InitStruct = {0};
+
+  __HAL_RCC_GPIOA_CLK_ENABLE();
+  GPIO_InitStruct.Pin = HWTrig__Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+  if (config->trigger_polarity == 1) {
+    GPIO_InitStruct.Pull = GPIO_NOPULL;
+  } else {
+    GPIO_InitStruct.Pull = GPIO_PULLUP;
+  }
+  HAL_GPIO_Init(HWTrig__GPIO_Port, &GPIO_InitStruct);
+
   return 0;
 }
 
