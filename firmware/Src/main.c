@@ -239,7 +239,7 @@ int set_arm_param(void) {
     case 0: {
       // voltage setpoint 
       uint16_t val = *(uint16_t *)val_ptr;
-      if (!is_valid_voltage(val)) {
+      if (is_valid_voltage(val) != 0) {
         return 1;
       }
       arming_config.voltage = val;
