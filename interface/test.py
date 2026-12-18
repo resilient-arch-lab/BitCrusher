@@ -1,6 +1,5 @@
 from src.device.device import Device, DeviceResponseError
-from src import device
-import unittest
+import chipwhisperer as cw
 import numpy as np
 
 def InterfaceListing():
@@ -14,14 +13,43 @@ def InterfaceListing():
 
     device.reset()
 
-def arm_test(dev: Device):
+def arm_test():
+    dev = Device()
     dev.arming_config.voltage = 150
     dev._write_arming_config()
     dev.arm(1, print_feedback=True)
 
+def setup_husky():
+    scope = cw.scope(name="Husky")
+
+    # enable glitching
+    scope.clock.clkgen_src = 'system'
+    scope.clock.clkgen_freq = 10e6
+    scope.glitch.enabled = True
+    scope.glitch.clk_src = 'pll'
+    scope.clock.fpga_vco_freq = 1e9  # 1GHz
+    scope.glitch.trigger_src = 'manual'  # call `manual_trigger()` to trigger
+    scope.glitch.repeat = 1
+
+    # Set trigger/glitch out pin on husky to the glitch signal
+    scope.glitch.output = "glitch_only"
+    scope.io.glitch_lp = True
+    scope.io.glitch_trig_mcx = "glitch"
+
+    scope.glitch.offset = 0
+    scope.glitch.width = 2000
+
+    return scope
+
+def cw_husky_test():
+    dev = Device()
+    scope = setup_husky()
+
+    dev.arming_config.voltage = 150
+    dev._write_arming_config()
+
+
 
 if __name__ == "__main__":
-    dev = Device()
-    arm_test(dev)
     raise SystemExit()
 

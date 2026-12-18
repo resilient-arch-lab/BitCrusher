@@ -34,7 +34,7 @@ class Device:
         are synchronized between the connected device and the `Device` object
         """
         voltage: np.uint16 = np.uint16(0)
-        trigger_polarity: np.uint8 = np.uint8(0)
+        trigger_polarity: np.uint8 = np.uint8(1)
         trigger_mode: np.uint8 = np.uint8(0)
         trigger_src: np.uint8 = np.uint8(0)
     
