@@ -127,18 +127,6 @@ int configure_trigger_comparator(arming_config_t *config) {
     return 1;
   }
 
-  GPIO_InitTypeDef GPIO_InitStruct = {0};
-
-  __HAL_RCC_GPIOA_CLK_ENABLE();
-  GPIO_InitStruct.Pin = HWTrig__Pin;
-  GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
-  if (config->trigger_polarity == 1) {
-    GPIO_InitStruct.Pull = GPIO_NOPULL;
-  } else {
-    GPIO_InitStruct.Pull = GPIO_PULLUP;
-  }
-  HAL_GPIO_Init(HWTrig__GPIO_Port, &GPIO_InitStruct);
-
   return 0;
 }
 
@@ -251,7 +239,7 @@ int set_arm_param(void) {
     case 0: {
       // voltage setpoint 
       uint16_t val = *(uint16_t *)val_ptr;
-      if (val < 150 || val > 500) {
+      if (!is_valid_voltage(val)) {
         return 1;
       }
       arming_config.voltage = val;
@@ -347,12 +335,11 @@ int arm_device(void) {
 
 int disarm_device(void) {
   // reset PulseEN GPIO pin
-  HAL_GPIO_WritePin(GPIOA, PulseEN_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(PulseEN_GPIO_Port, PulseEN_Pin, GPIO_PIN_SET);
 
   HAL_TIM_Base_Stop(&htim3);
   htim3.Instance->CNT = 0;
   htim3.Instance->SR &= ~TIM_SR_UIF;
-  // HAL_TIM_OnePulse_Stop(&htim3, TIM_CHANNEL_1);
   
   // disable trigger comparator
   // HAL_COMP_DeInit(&hcomptrig);
