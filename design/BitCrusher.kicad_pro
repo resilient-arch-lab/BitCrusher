@@ -4,8 +4,8 @@
       {
         "name": "Top (display)",
         "ww": 1.0,
-        "wx": -10.372007369995117,
-        "wy": 6.600368499755859,
+        "wx": -9.988801956176758,
+        "wy": 6.5481133460998535,
         "wz": -10.928214073181152,
         "xw": 0.0,
         "xx": 1.0,
@@ -60,8 +60,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.89,
-          "width": 1.57
+          "height": 2.0,
+          "width": 2.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
