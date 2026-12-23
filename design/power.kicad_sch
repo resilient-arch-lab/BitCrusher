@@ -2903,16 +2903,6 @@
 		)
 		(uuid "02e4a71f-76f1-4ca0-b2a4-80bf152afbdc")
 	)
-	(text "Capacitor Bank Constraints:\nCout_ESR <= 0.0991657145320887\n7.02833e-5 <= Cout <= 0.001"
-		(exclude_from_sim no)
-		(at 117.602 102.362 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4ec76150-41dd-42c5-974e-35dc326edd8b")
-	)
 	(text "LDO regulators for 3V3 and 5V rails"
 		(exclude_from_sim no)
 		(at 158.75 39.37 0)
@@ -2925,16 +2915,6 @@
 			(justify left bottom)
 		)
 		(uuid "55c9e1a1-283f-40d5-8287-ceda65060eeb")
-	)
-	(text "Capacitor Bank Constraints:\nCout_ESR <= 0.0935111400227679\n8.54028e-6 <= Cout <= 0.001"
-		(exclude_from_sim no)
-		(at 117.602 49.022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "5d6896b7-8bec-4e49-bbaa-f5e22413b68b")
 	)
 	(text "Ground Plane Connection"
 		(exclude_from_sim no)
