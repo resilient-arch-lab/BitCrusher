@@ -1,0 +1,170 @@
+(footprint "CT3151V1-2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7b935f2a-f265-4a7c-9be4-83788a8032cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 4.68 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f49dde15-fa58-4940-ab14-f301a0ae9cce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://ctemedia.s3-us-west-1.amazonaws.com/public/attachments/P315100rH_drawing.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84e46859-7549-4779-877e-585df79104c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab50082d-ff2a-4ce1-94c0-f93077f7ebfd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 6.75 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a59684e6-2943-4fd4-853d-333af5d8d9a3")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 7 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e05cd24e-2e9b-40c0-8df2-13c7f4d3f829")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a7e3d9c8-b176-4b7f-83e0-2c2ae95c66a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(point
+		(at -2.38 0)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "b189b007-54d7-4e33-af43-14b3ff21bb09")
+	)
+	(point
+		(at 0 -2.38)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "46f0daca-d032-438a-81c4-d55f62a82b0f")
+	)
+	(point
+		(at 0 0)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "3b531580-190b-463d-8e3e-4d72d9347c6b")
+	)
+	(point
+		(at 0 2.38)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "f49e164a-5e60-4902-929a-de690119f2eb")
+	)
+	(point
+		(at 2.38 0)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "495f7e54-b79f-4de3-a98c-7efa2f74ad09")
+	)
+	(pad "1" thru_hole circle
+		(at -2.38 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "b372af96-3447-413f-9047-a80b2c2e2762")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.38)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "5f0975d0-1605-4ee6-b0f4-1e6b5e0beff6")
+	)
+	(pad "1" thru_hole circle
+		(at 0 2.38)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "e7f1e2c4-3c8b-4bdf-80f7-be08fe7882cc")
+	)
+	(pad "1" thru_hole circle
+		(at 2.38 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "482b7dd8-b8c1-465d-a22e-a517a024623d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d-models/CT3151V1-2.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

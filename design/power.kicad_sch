@@ -3244,7 +3244,7 @@
 		(uuid "ce02b70f-fe40-412f-afd1-0cf01d55851c")
 	)
 	(junction
-		(at 212.09 102.87)
+		(at 213.36 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf26b6bc-0ec7-4e8a-8d70-470122053d9f")
@@ -3419,7 +3419,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 19.05) (xy 74.93 19.05)
+			(xy 64.77 19.05) (xy 83.82 19.05)
 		)
 		(stroke
 			(width 0)
@@ -3569,7 +3569,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 107.95) (xy 212.09 107.95)
+			(xy 208.28 107.95) (xy 213.36 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3789,7 +3789,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 102.87) (xy 201.93 102.87)
+			(xy 194.31 102.87) (xy 200.66 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3889,7 +3889,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 102.87) (xy 212.09 102.87)
+			(xy 208.28 102.87) (xy 213.36 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3956,16 +3956,6 @@
 			(type default)
 		)
 		(uuid "5a0982a2-962d-4e80-ad1e-4a3783a72449")
-	)
-	(wire
-		(pts
-			(xy 74.93 19.05) (xy 74.93 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a3c9c9f-b72b-4e10-a1af-f0424ab0ce8d")
 	)
 	(wire
 		(pts
@@ -4049,7 +4039,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 107.95) (xy 201.93 107.95)
+			(xy 194.31 107.95) (xy 200.66 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4059,7 +4049,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 97.79) (xy 212.09 97.79)
+			(xy 208.28 97.79) (xy 213.36 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4109,7 +4099,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 97.79) (xy 212.09 102.87)
+			(xy 213.36 97.79) (xy 213.36 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4419,7 +4409,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 215.9 102.87)
+			(xy 213.36 102.87) (xy 217.17 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4429,7 +4419,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 212.09 107.95)
+			(xy 213.36 102.87) (xy 213.36 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4599,7 +4589,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 102.87) (xy 215.9 105.41)
+			(xy 217.17 102.87) (xy 217.17 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4619,7 +4609,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 97.79) (xy 194.31 97.79)
+			(xy 200.66 97.79) (xy 194.31 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4736,16 +4726,6 @@
 			(type default)
 		)
 		(uuid "bc8a1916-ac76-4770-996b-9e68bba33bc7")
-	)
-	(wire
-		(pts
-			(xy 74.93 21.59) (xy 90.17 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcd88a5d-059c-4c98-9d69-d7a52dc15a92")
 	)
 	(wire
 		(pts
@@ -5089,7 +5069,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 21.59) (xy 44.45 19.05)
+			(xy 44.45 19.05) (xy 44.45 21.59)
 		)
 		(stroke
 			(width 0)
@@ -5193,7 +5173,7 @@
 	)
 	(global_label "+24V"
 		(shape input)
-		(at 90.17 21.59 0)
+		(at 83.82 19.05 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5203,7 +5183,7 @@
 		)
 		(uuid "c5958914-64db-4c1d-81b0-ea2f34e0a0ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.2352 21.59 0)
+			(at 91.8852 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6045,7 +6025,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 205.74 107.95 270)
+		(at 204.47 107.95 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6055,7 +6035,7 @@
 		(dnp no)
 		(uuid "277590ee-b01f-48bf-8804-2a4ecb29c3ff")
 		(property "Reference" "C19"
-			(at 202.946 104.394 90)
+			(at 201.676 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6066,7 +6046,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 202.946 106.934 90)
+			(at 201.676 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6077,7 +6057,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 201.93 108.9152 0)
+			(at 200.66 108.9152 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6088,7 +6068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 107.95 0)
+			(at 204.47 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,7 +6079,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 205.74 107.95 0)
+			(at 204.47 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7696,7 +7676,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 215.9 105.41 0)
+		(at 217.17 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7707,7 +7687,7 @@
 		(fields_autoplaced yes)
 		(uuid "4dfbf730-32a8-4996-b66a-1777c7757a3d")
 		(property "Reference" "#PWR030"
-			(at 215.9 110.49 0)
+			(at 217.17 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7698,7 @@
 			)
 		)
 		(property "Value" "GNDHV"
-			(at 215.773 109.22 0)
+			(at 217.043 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7728,7 +7708,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 106.68 0)
+			(at 217.17 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7739,7 +7719,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 106.68 0)
+			(at 217.17 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7750,7 +7730,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 215.9 105.41 0)
+			(at 217.17 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10524,7 +10504,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 205.74 102.87 90)
+		(at 204.47 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10534,7 +10514,7 @@
 		(dnp no)
 		(uuid "bf327f0a-be5e-4c13-9f7d-13b9a4341970")
 		(property "Reference" "L3"
-			(at 202.946 99.314 90)
+			(at 201.676 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10545,7 +10525,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 202.946 101.854 90)
+			(at 201.676 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10556,7 +10536,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 205.74 102.87 0)
+			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +10547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 102.87 0)
+			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10578,7 +10558,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 205.74 102.87 0)
+			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11959,7 +11939,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 97.79 90)
+		(at 204.47 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11969,7 +11949,7 @@
 		(dnp no)
 		(uuid "efa6bb44-b284-4167-8147-0106a14441df")
 		(property "Reference" "R7"
-			(at 202.946 94.234 90)
+			(at 201.676 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11980,7 +11960,7 @@
 			)
 		)
 		(property "Value" "100m"
-			(at 202.946 96.774 90)
+			(at 201.676 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11991,7 +11971,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 205.74 99.568 90)
+			(at 204.47 99.568 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12002,7 +11982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 97.79 0)
+			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12013,7 +11993,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 205.74 97.79 0)
+			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
