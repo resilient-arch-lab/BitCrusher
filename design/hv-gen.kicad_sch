@@ -5913,7 +5913,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "CT3151V1-0"
 			(at 213.36 90.8049 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,7 +7208,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "CT3151V1-2"
 			(at 213.36 71.7549 90)
 			(show_name no)
 			(do_not_autoplace no)
