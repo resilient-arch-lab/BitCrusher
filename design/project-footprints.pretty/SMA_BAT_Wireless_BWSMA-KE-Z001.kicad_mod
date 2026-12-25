@@ -1,14 +1,14 @@
 (footprint "SMA_BAT_Wireless_BWSMA-KE-Z001"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "BAT Wireless BWSMA-KWE-Z00 https://www.lcsc.com/datasheet/lcsc_datasheet_2310171703_BAT-WIRELESS-BWSMA-KWE-Z001_C496551.pdf")
 	(tags "SMA THT Female Jack Horizontal")
 	(property "Reference" "REF**"
 		(at -5.19 0.01 90)
 		(layer "F.SilkS")
-		(uuid "dedaf6a8-95eb-45b6-95d1-4b7f7fc5edc0")
+		(uuid "ef8a8515-79a6-4c27-8509-1a660478b2c2")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "SMA_BAT_Wireless_BWSMA-KE-Z001"
 		(at 0.01 5.01 0)
 		(layer "F.Fab")
-		(uuid "1cdf1a9c-3d39-4c7c-b673-453103ca4a89")
+		(uuid "61c8628b-b709-4d6d-859e-448cec1379da")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e8cfe294-db94-42c5-b09c-625081c57f6e")
+		(uuid "137181db-ba70-4186-bd48-d426c16e0096")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2383977e-f7ac-4df4-b20f-f361606762fc")
+		(uuid "65abca44-ce4e-4e93-973e-3d608e28c454")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,6 +54,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.875 0.51)
 		(end -3.375 0.01)
@@ -62,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d27fe338-4c40-4b26-aff4-e0544006abce")
+		(uuid "5b6929d8-d66d-4049-84ad-200905276743")
 	)
 	(fp_line
 		(start -3.375 0.01)
@@ -72,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "eaef902d-ce65-4cf9-a901-2470d98db241")
+		(uuid "89fb5617-69d9-4ae8-86b1-36893581b0cb")
 	)
 	(fp_rect
 		(start -3.91 -3.9)
@@ -83,7 +84,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "117cdf28-4fa2-46a1-9c4e-680830fdc626")
+		(uuid "1e8d9520-9b71-4fcb-9b33-a50d0bae292d")
 	)
 	(fp_circle
 		(center 0.01 0)
@@ -94,7 +95,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "3be356b5-4313-4748-9483-b6775edc6abc")
+		(uuid "6edd7d9f-72b4-4f2a-888c-fcff290fe642")
 	)
 	(fp_rect
 		(start -4.15 -4.24)
@@ -105,7 +106,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "440d14a9-ef5c-4b94-94bf-42564e4c7f7d")
+		(uuid "a6f1c6e4-2ab2-444c-bc77-164d431e1b63")
 	)
 	(fp_line
 		(start -2.99 -2.99)
@@ -115,7 +116,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e3e8599f-55ea-4f6a-9989-c440896d2f7c")
+		(uuid "33f628dc-77f6-4754-87f9-acc3ec21f519")
 	)
 	(fp_line
 		(start -2.99 -2.99)
@@ -125,7 +126,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9151e6f4-687f-4aaf-a803-5e281e9082b3")
+		(uuid "fd2b1e8f-ca44-4c74-8371-148c788510ba")
 	)
 	(fp_line
 		(start -2.99 -0.99)
@@ -135,7 +136,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "060f67a5-5c1e-4572-98e0-76647aa42465")
+		(uuid "65b1abe9-b72d-41dd-a932-2170b2857bb0")
 	)
 	(fp_line
 		(start -2.99 3.01)
@@ -145,7 +146,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "f9fb1f1b-f6c6-4769-8fab-99eecf169860")
+		(uuid "856cb69a-361a-4fce-84d4-67ffc3450212")
 	)
 	(fp_line
 		(start -1.99 0.01)
@@ -155,7 +156,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "133ecbe0-cae9-4f5e-87c2-e1518d9c0b9b")
+		(uuid "e2a3c628-f0db-4bdc-9471-269cf7ed2bdd")
 	)
 	(fp_line
 		(start 3.01 -2.99)
@@ -165,12 +166,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "24038d72-9abe-4b1f-ac4a-2e93acb3de5b")
+		(uuid "96f7ec31-7e88-46d2-84b7-3e7c547ad29e")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0.01 0.01 0)
 		(layer "F.Fab")
-		(uuid "c78caa10-c630-48c2-96bc-0bfee84441c5")
+		(uuid "b36f3488-9b31-4ea4-a6e0-aa8a4515ac86")
 		(effects
 			(font
 				(size 1 1)
@@ -186,7 +187,7 @@
 		(remove_unused_layers yes)
 		(keep_end_layers yes)
 		(roundrect_rratio 0.087)
-		(uuid "5ba303b1-f1ef-47f1-b8c6-00556a16167a")
+		(uuid "d39daee7-eeab-40cd-962c-b77b47eec869")
 	)
 	(pad "2" thru_hole circle
 		(at -2.54 -2.54)
@@ -195,7 +196,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers yes)
 		(keep_end_layers yes)
-		(uuid "0eac634c-922d-4a77-9d58-375af155e13e")
+		(uuid "c5ef1002-0a52-44d5-aaf5-6be42aa80071")
 	)
 	(pad "2" thru_hole circle
 		(at -2.54 2.54)
@@ -204,7 +205,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers yes)
 		(keep_end_layers yes)
-		(uuid "0432e9f9-dc63-4f77-af17-f6fa16bf853f")
+		(uuid "9b313065-6c91-465f-a4b2-8f3678c4833c")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 -2.54)
@@ -213,7 +214,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers yes)
 		(keep_end_layers yes)
-		(uuid "337e6b68-a99f-4cd9-9d5e-87942f39cfb3")
+		(uuid "87ba2f91-7f20-498b-bc6a-e8c199bd6f88")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 2.54)
@@ -222,10 +223,11 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers yes)
 		(keep_end_layers yes)
-		(uuid "5fbddc79-89f4-4da2-b086-94f26b96e588")
+		(uuid "095551de-c4e3-49c5-ad0f-4638941bd0c2")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_BAT_Wireless_BWSMA-KWE-Z001.step"
+		(hide yes)
 		(offset
 			(xyz 0.01 -0.01 0)
 		)
@@ -236,7 +238,7 @@
 			(xyz 0 0 0)
 		)
 	)
-	(model "${KIPRJMOD}/3d-models/SMA-TH_BWSMA-KE-Z001.step"
+	(model "${KIPRJMOD}/../3d-models/SMA-TH_BWSMA-KE-Z001.step"
 		(offset
 			(xyz 0 0 0)
 		)

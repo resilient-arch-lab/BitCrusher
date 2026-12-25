@@ -12,161 +12,6 @@
 		(comment 2 "Author: George Crane")
 	)
 	(lib_symbols
-		(symbol "C_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_1_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Barrel_Jack"
 			(pin_names
 				(offset 1.016)
@@ -2595,7 +2440,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DGN8_1P89X1P57"
+			(property "Footprint" "project-footprints:DGN8_1P89X1P57"
 				(at -17.78 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5332,7 +5177,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 127 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5303,7 @@
 				)
 			)
 		)
-		(property "Description" "-65℃~+150℃ 14.3A 1uA 26V 31.9V 42.1V 600W@10/1000us TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS"
+		(property "Description" "Schottky diode"
 			(at 49.53 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -5537,7 +5382,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5616,7 +5461,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project-footprints:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 			(at 46.99 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5818,7 +5663,7 @@
 				)
 			)
 		)
-		(property "Description" "ECF1KM151G20OTPO"
+		(property "Description" "Unpolarized capacitor"
 			(at 64.77 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -5898,7 +5743,7 @@
 				)
 			)
 		)
-		(property "Description" "5.5x2.5mm"
+		(property "Description" "DC Barrel Jack"
 			(at 21.59 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -6158,7 +6003,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 67.31 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6307,7 +6152,6 @@
 		)
 	)
 	(symbol
-		(lib_name "C_1")
 		(lib_id "Device:C")
 		(at 71.12 64.77 180)
 		(unit 1)
@@ -6362,7 +6206,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 71.12 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6643,7 +6487,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 140.97 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6844,7 +6688,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 45.72 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6989,7 +6833,7 @@
 				)
 			)
 		)
-		(property "Description" "0402WGF9091TCE -55℃~+155℃ 50V 62.5mW 9.09kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 85.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7192,7 +7036,6 @@
 		)
 	)
 	(symbol
-		(lib_name "C_1")
 		(lib_id "Device:C")
 		(at 71.12 118.11 180)
 		(unit 1)
@@ -7247,7 +7090,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7450,7 +7293,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 113.03 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7805,7 +7648,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8064,7 +7907,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 99.06 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8367,7 +8210,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8468,7 +8311,7 @@
 				)
 			)
 		)
-		(property "Description" "SL0630-150M"
+		(property "Description" "Inductor"
 			(at 80.01 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8615,7 +8458,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 30.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -8760,7 +8603,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 45.72 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9413,7 +9256,7 @@
 				)
 			)
 		)
-		(property "Description" "CL21B224KBFNNNE 220nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9516,7 +9359,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 99.06 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9717,7 +9560,7 @@
 				)
 			)
 		)
-		(property "Description" "CL21B224KBFNNNE 220nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9873,7 +9716,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DGN8_1P89X1P57"
+		(property "Footprint" "project-footprints:DGN8_1P89X1P57"
 			(at 187.96 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10152,7 +9995,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10330,7 +10173,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 85.09 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10432,7 +10275,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 67.31 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10879,7 +10722,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 113.03 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11002,7 +10845,7 @@
 				)
 			)
 		)
-		(property "Description" "SL0630-100M 10uH 5.5A 5A ±20% SMD,7.1x6.6mm Inductors (SMD) ROHS"
+		(property "Description" "Inductor"
 			(at 80.01 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11149,7 +10992,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 140.97 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -11272,7 +11115,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 85.09 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11586,7 +11429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project-footprints:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 			(at 46.99 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11889,7 +11732,7 @@
 				)
 			)
 		)
-		(property "Description" "0402WGF9091TCE -55℃~+155℃ 50V 62.5mW 9.09kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 85.09 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12073,7 +11916,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 30.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -12220,7 +12063,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 127 67.31 0)
 			(hide yes)
 			(show_name no)

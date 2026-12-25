@@ -1,14 +1,14 @@
 (footprint "GAN080650EBEZ"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "GAN080-650EBEZ-4")
 	(tags "Integrated Circuit")
 	(property "Reference" "IC**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "e27c3a66-0406-444f-b9d2-e223b5c188dd")
+		(uuid "2fef6254-9bdf-4894-9693-41d776cd4add")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "b5a18bcf-0a07-497e-8c22-017f6ad0be16")
+		(uuid "4d68d706-3655-452c-8d80-b7ad58945d06")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "249d5844-79c5-4a14-82b5-8f215e82403d")
+		(uuid "d111b9c5-ee63-417b-bccb-940b6b53d992")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "90e990be-82f4-4af7-b2bf-27307d9189eb")
+		(uuid "55248f15-f068-421a-9108-655f044ef602")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -4 -3)
 		(end -4 3)
@@ -61,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "68df0802-3043-4c36-822c-44e4cfc22049")
+		(uuid "ed06aa0e-90e5-433d-ad36-6fa219621fa8")
 	)
 	(fp_line
 		(start -3 4.9)
@@ -71,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ce552a11-53bc-41ab-b8c3-f8a0748fc372")
+		(uuid "897113f1-34be-4c90-b2ce-a07816ed0bd0")
 	)
 	(fp_line
 		(start -3 5)
@@ -81,7 +82,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d612bed7-5e90-489e-a39f-abe1f903e75e")
+		(uuid "dff42942-be64-4049-a175-c84fc2f184b3")
 	)
 	(fp_line
 		(start 4 3)
@@ -91,7 +92,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "bf61f117-aba0-49b0-b244-700821ba1a20")
+		(uuid "0ebd1a58-7489-4009-afb3-e9e5307540e6")
 	)
 	(fp_arc
 		(start -3 4.9)
@@ -102,7 +103,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c2a64bb4-85bf-4f08-acc6-cb3dc6882792")
+		(uuid "fd17fcaf-3316-48c7-9e5c-71393d9f7271")
 	)
 	(fp_arc
 		(start -3 5)
@@ -113,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d032c353-03c0-4570-a71a-d0274503b152")
+		(uuid "b0610d0c-ee44-44c3-9a4e-31ad3522029b")
 	)
 	(fp_line
 		(start -5 -5.525)
@@ -123,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "021e9fd3-8e7c-4499-840a-a34ec2740ee0")
+		(uuid "784cafb8-1904-40ac-8356-def43a2a7702")
 	)
 	(fp_line
 		(start -5 5.525)
@@ -133,7 +134,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "9aa58e19-3fb8-4e4d-808a-2043ee765442")
+		(uuid "37700ff4-67f4-4c5e-ad96-7e781297c23f")
 	)
 	(fp_line
 		(start 5 -5.525)
@@ -143,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "62b11fa2-2c51-401d-8913-65826cd6b649")
+		(uuid "d818623e-5b88-49b3-bcd1-af4ab27587d7")
 	)
 	(fp_line
 		(start 5 5.525)
@@ -153,7 +154,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5924bfb1-5e41-48c5-8a86-5c12c7d885da")
+		(uuid "b98385ac-d594-4706-b506-ccd1a0867f14")
 	)
 	(fp_line
 		(start -4 -4)
@@ -163,7 +164,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "0985ad26-ed44-4da0-a299-9f208c53cc37")
+		(uuid "bfad77af-5dae-43e9-a059-98b82b9086c1")
 	)
 	(fp_line
 		(start -4 4)
@@ -173,7 +174,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "79206d9d-a0de-4429-ba8e-378a103c5ed0")
+		(uuid "7f7ef352-fcc5-4775-973d-f5e8e88c59e7")
 	)
 	(fp_line
 		(start 4 -4)
@@ -183,7 +184,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e09b340c-b920-44a1-8f72-4295cedc8636")
+		(uuid "748ba08b-ea16-42bb-b19f-f290640aa01e")
 	)
 	(fp_line
 		(start 4 4)
@@ -193,12 +194,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "1e818f2b-ce23-41b0-ab3e-ac40f44bb2fd")
+		(uuid "1d06ed1e-18da-4a62-9857-3b047e701f10")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d211c926-2e8f-4517-85c2-732b0baf811a")
+		(uuid "f04e8e16-6387-4925-8b8a-327d1118cd07")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,69 +211,70 @@
 		(at -3 3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0e5bd969-c0c0-4f3e-affa-3b78cffc727e")
+		(uuid "11e7f9f1-2f8b-45c4-974d-f0ead77c6fe6")
 	)
 	(pad "1" smd rect
 		(at -1 3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "7b3d729e-9a38-45a8-bf45-7d6058e5f5cf")
+		(uuid "3647736c-a79e-4ace-93e0-b238007385ac")
 	)
 	(pad "1" smd rect
 		(at 1 3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a4c72a63-f3fe-4bf1-95b8-3d42fded09c5")
+		(uuid "b12cdc40-81ee-4af8-9d38-9acd7539f5da")
 	)
 	(pad "1" smd rect
 		(at 3 3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a3ba9903-cb66-4d48-8cdb-ca63641a48d1")
+		(uuid "8fd26091-7b57-4b5a-9bb4-95b6705007d2")
 	)
 	(pad "2" smd rect
 		(at 1 -3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "9df23aa6-e515-4d80-957b-a7e96c0de3fe")
+		(uuid "48caa3d4-e857-4f51-9888-bbdce9ad3702")
 	)
 	(pad "2" smd rect
 		(at 3 -3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "392010fb-f1b4-48ae-920d-3b1ec8967ad7")
+		(uuid "79c93ada-f27e-47f1-85d8-accc4bcc3a26")
 	)
 	(pad "3" smd rect
 		(at -3 -3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6bc239aa-8c5f-4190-b7fa-86f99c13edf9")
+		(uuid "e419f083-2892-424f-a2b1-573fb47a3510")
 	)
 	(pad "4" smd rect
 		(at -1 -3.925 90)
 		(size 1.2 1.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "393a6a52-ac0e-4310-9463-5a9f68392f62")
+		(uuid "b697d24b-c570-4db4-b4a4-0c51c9240ee5")
 	)
 	(pad "9" smd rect
 		(at 0 -0.9 90)
 		(size 3.55 7.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c21d8efc-83df-477c-b4c4-f56a3a5d6c7f")
+		(uuid "403c9607-ce15-4cd8-961c-7af34f4edd83")
 	)
 	(embedded_fonts no)
-	(model "GAN080-650EBEZ.stp"
+	(model "/home/george/research-local/BitCrusher/design/3d-models/SOT8074-1.step"
 		(offset
-			(xyz 0 0.04999999999 0.8099999902)
+			(xyz 0 0.05 -0.19)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 90 0 0)
+			(xyz 90 -0 -180)
 		)
 	)
-	(model "${KIPRJMOD}/3d-models/SOT8074-1.step"
+	(model "${KIPRJMOD}/../3d-models/SOT8074-1.step"
+		(hide yes)
 		(offset
 			(xyz 0 0 0)
 		)

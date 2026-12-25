@@ -1,14 +1,14 @@
 (footprint "WSHP2818R0200FEA"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "WSHP2818_ffw")
 	(tags "Resistor")
 	(property "Reference" "R**"
 		(at -0.173 0 0)
 		(layer "F.SilkS")
-		(uuid "eab1e0de-b577-4aec-874d-5ae08cb8068f")
+		(uuid "fa9afe2f-bce3-42cc-9dbb-e8ad148e5737")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(at -0.173 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d3cfddb2-7d07-4b06-b70d-9c3d2abd43a3")
+		(uuid "e8f35654-99de-445d-bb40-5a806741c5cf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "93deb458-5613-422c-bdc9-ed1597c3a893")
+		(uuid "45636e4b-ed44-424e-806b-85efcfa08ae6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b73634c3-702a-41d7-8b9c-deb4f1ce1b19")
+		(uuid "09923c10-611d-4ee6-8094-8d1dc1473d87")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -4.1 0)
 		(end -4.1 0)
@@ -61,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "21914d1a-7b63-455e-80df-7dda64a8cc4f")
+		(uuid "3263371c-8302-4abc-a11e-9bdc326c0006")
 	)
 	(fp_line
 		(start -4.1 0.1)
@@ -71,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a6e9a394-f009-4a4e-b509-bca9c82c0ded")
+		(uuid "04096675-9e7e-4115-83cf-06d370b6e8af")
 	)
 	(fp_arc
 		(start -4.1 0)
@@ -82,7 +83,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "50d5fd99-7f41-4be3-9743-fe0f5af4d732")
+		(uuid "d5451169-3743-4940-aeb3-242f043ada5f")
 	)
 	(fp_arc
 		(start -4.1 0.1)
@@ -93,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d426dd39-97a6-4dd9-9a42-6c04c453c102")
+		(uuid "ac97d87f-3bb5-4d7f-a8e8-b4afbdd29f30")
 	)
 	(fp_line
 		(start -5.15 -3.55)
@@ -103,7 +104,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c9bd3ca2-32b1-4d81-8b3f-1436a777b419")
+		(uuid "f5b740b4-b5c9-44f9-bbe3-7c35d6c30490")
 	)
 	(fp_line
 		(start -5.15 3.55)
@@ -113,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b706e090-11f7-4c61-8375-db11d2a0709c")
+		(uuid "6312aa0e-28ac-43f6-b929-3b8352c26cec")
 	)
 	(fp_line
 		(start 4.805 -3.55)
@@ -123,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c5dfc982-c9f2-4970-aacd-a7da0a8f5725")
+		(uuid "ad61ef9a-26df-449b-97a4-efc33373e788")
 	)
 	(fp_line
 		(start 4.805 3.55)
@@ -133,7 +134,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "395425f9-0a2f-4727-b8bc-24d1d714659d")
+		(uuid "cdcd7fa0-9230-428b-9fbc-c1bad48c44f8")
 	)
 	(fp_line
 		(start -3.55 -2.3)
@@ -143,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b120780a-7bd6-4885-90f4-74aae7582ffb")
+		(uuid "625cfbc9-7f21-46ab-9feb-cc9e2ee4dacb")
 	)
 	(fp_line
 		(start -3.55 2.3)
@@ -153,7 +154,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4af36b05-8986-48f7-b66e-efd8afb7d3ca")
+		(uuid "eb5a8465-512f-4d00-a45b-67dba5959386")
 	)
 	(fp_line
 		(start 3.55 -2.3)
@@ -163,7 +164,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "754fc819-e41f-4bc0-8df2-bc3355b3a200")
+		(uuid "08c4e13f-4f63-4422-be78-c3ab8f87df85")
 	)
 	(fp_line
 		(start 3.55 2.3)
@@ -173,12 +174,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "220f6b17-afef-44e5-82e4-22017fef591a")
+		(uuid "3176bfa7-d6e2-47ac-8b3c-a516a4372306")
 	)
 	(fp_text user "${REFERENCE}"
 		(at -0.173 0 0)
 		(layer "F.Fab")
-		(uuid "711c6861-d8c8-44f5-99b3-4dc28dbe2ad6")
+		(uuid "1e914a6c-8b93-4788-ae63-08569c26b4c1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -190,16 +191,16 @@
 		(at -2.055 0)
 		(size 3.5 5.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "95d7dab4-98c6-4df2-b580-4e7a58bddb1a")
+		(uuid "ce6657d2-a0fe-481b-9af0-360c69bdb7b5")
 	)
 	(pad "2" smd rect
 		(at 2.055 0)
 		(size 3.5 5.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "ef5ad615-0c95-4a6d-9b23-6fb5e714ef4d")
+		(uuid "adb65868-c19a-4bff-994b-e67bb30dc5fc")
 	)
 	(embedded_fonts no)
-	(model "WSHP2818R0200FEA.stp"
+	(model "${KIPRJMOD}/../3d-models/WSHP2818R0200FEA.stp"
 		(offset
 			(xyz 0 -2.299999918 0.1500000037)
 		)

@@ -304,7 +304,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project-footprints:SOP254P2413X978-12N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1646,7 +1646,7 @@
 				)
 			)
 		)
-		(property "Footprint" "21-0041-A_8L"
+		(property "Footprint" "project-footprints:21-0041-A_8L"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1675,16 +1675,6 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1938,7 +1928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TLP152_4P55X3P7_TOS"
+		(property "Footprint" "project-footprints:TLP152_4P55X3P7_TOS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1967,16 +1957,6 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2840,7 +2820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DGN8_1P89X1P57"
+		(property "Footprint" "project-footprints:DGN8_1P89X1P57"
 			(at -17.78 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)

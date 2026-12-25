@@ -1327,7 +1327,7 @@
 							)
 						)
 					)
-					(number "S1"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7987,7 +7987,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMB"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 40.64 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +8351,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 213.36 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8978,7 +8978,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 148.59 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9469,7 +9469,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 71.12 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10364,7 +10364,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 186.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11124,7 +11124,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 146.05 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11239,7 +11239,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 71.12 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11583,7 +11583,7 @@
 		(pin "B4"
 			(uuid "a1c32532-8d35-449c-b67d-c131bccc5284")
 		)
-		(pin "S1"
+		(pin "SH"
 			(uuid "141c847c-1760-4447-a7ba-0caa7dc9f608")
 		)
 		(pin "A1"
@@ -12032,7 +12032,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 71.12 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -12778,7 +12778,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 224.79 33.02 0)
 			(hide yes)
 			(show_name no)

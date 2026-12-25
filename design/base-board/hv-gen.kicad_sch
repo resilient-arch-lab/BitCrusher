@@ -834,6 +834,7 @@
 			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1945,7 +1946,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "project-footprints:SOP254P2413X978-12N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2848,7 +2849,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TLP152_4P55X3P7_TOS"
+			(property "Footprint" "project-footprints:TLP152_4P55X3P7_TOS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2877,16 +2878,6 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5623,7 +5614,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 163.83 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7137,7 +7128,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 166.37 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7609,7 +7600,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 161.29 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7713,7 +7704,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V Zener diode"
+		(property "Description" "Zener diode"
 			(at 194.31 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8159,7 +8150,7 @@
 				)
 			)
 		)
-		(property "Description" "HoJLR2512-3W-500mR-1"
+		(property "Description" "Resistor"
 			(at 121.92 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -8260,7 +8251,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 156.21 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9189,7 +9180,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 158.75 54.61 0)
 			(hide yes)
 			(show_name no)

@@ -174,7 +174,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -903,7 +903,7 @@
 				)
 			)
 		)
-		(property "Description" "5.5x2.5mm"
+		(property "Description" "DC Barrel Jack"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1398,7 +1398,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C1002FP500"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1546,7 +1546,7 @@
 				)
 			)
 		)
-		(property "Description" "HoT2512D-3W-0R"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2084,7 +2084,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2419,7 +2419,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3639,7 +3639,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C4999FP500"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3933,7 +3933,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4122,7 +4122,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4299,7 +4299,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4618,7 +4618,7 @@
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U9-ADJ)")
+			(net "Net-(U9-VDDB)")
 			(pintype "passive")
 			(uuid "6b5f34a9-4172-4372-9de3-c92f786e4442")
 		)
@@ -4685,7 +4685,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5033,7 +5033,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT0603MC1000FP500"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5358,7 +5358,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5718,7 +5718,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C1002FP500"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7202,7 +7202,7 @@
 				)
 			)
 		)
-		(property "Description" "0402WGF9091TCE -55℃~+155℃ 50V 62.5mW 9.09kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7378,7 +7378,7 @@
 				)
 			)
 		)
-		(property "Description" "CL21B224KBFNNNE 220nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8639,7 +8639,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V Zener diode"
+		(property "Description" "Zener diode"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8888,7 +8888,7 @@
 			)
 		)
 	)
-	(footprint "project-footprints:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+	(footprint "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 		(layer "F.Cu")
 		(uuid "4d57cbfb-4e8d-4a14-98fb-ea7166211c90")
 		(at 128.20118 125.155)
@@ -8900,8 +8900,8 @@
 			(uuid "91f253a5-3cc8-4073-8fc9-3f148a46e67a")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8911,8 +8911,8 @@
 			(uuid "538241ee-3851-4c21-acd5-e4cf1a2eacf8")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8947,7 +8947,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4f48235-5e3c-4572-9d29-959af5de0a7b")
+			(uuid "7ecdc6ab-a0ad-45b9-aaf1-eb88d4df9b3d")
 			(effects
 				(font
 					(size 1 1)
@@ -8960,7 +8960,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e2874bd-6f74-4ca6-a2fa-73ae5fe57eb2")
+			(uuid "016457b8-a112-4a8c-93f9-b45cad11ddf2")
 			(effects
 				(font
 					(size 1 1)
@@ -8973,7 +8973,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c732ee90-6d1e-4802-adb3-4cf6c9b1e263")
+			(uuid "3dc5ecad-91d9-48ce-ab91-17d286fe912d")
 			(effects
 				(font
 					(size 1 1)
@@ -8986,7 +8986,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8c88b95-cbf5-40c0-9c79-965e6624a1b9")
+			(uuid "a037d6bc-7e4a-4ccd-8f0e-d842e10a0f6e")
 			(effects
 				(font
 					(size 1 1)
@@ -8999,7 +8999,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb404206-cffb-499d-864c-dd225f2cb9d6")
+			(uuid "d37dbdeb-5c7d-4f55-9da0-9b025ee67540")
 			(effects
 				(font
 					(size 1 1)
@@ -9012,7 +9012,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c651005c-b41f-436e-be58-ad0ec82fc3dc")
+			(uuid "35e43dd1-b047-4ea0-81e2-74c320ea024c")
 			(effects
 				(font
 					(size 1 1)
@@ -9025,7 +9025,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1e35c16-8889-45bd-9fd4-b7fb8241e889")
+			(uuid "2bb53f82-adc8-465f-90a9-80c709db8202")
 			(effects
 				(font
 					(size 1 1)
@@ -9173,8 +9173,8 @@
 			(uuid "aa641dea-7c77-429b-94c5-a1e94f6416dc")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -9369,7 +9369,7 @@
 			(uuid "b5a25fad-48c1-4daa-af25-e7e49b160e5e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9378,17 +9378,6 @@
 			)
 			(rotate
 				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/3d-models/ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1.step"
-			(offset
-				(xyz 0 0 0.8)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 90)
 			)
 		)
 	)
@@ -10269,7 +10258,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10446,7 +10435,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "CT3151V1-2"
 			(at 0 4.68 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10838,7 +10827,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11525,7 +11514,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11725,7 +11714,7 @@
 				)
 			)
 		)
-		(property "Description" "RC2512FK-0710KL 1W 200V +-1% +-100ppm/℃"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12050,7 +12039,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12211,7 +12200,7 @@
 			)
 		)
 	)
-	(footprint "project-footprints:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+	(footprint "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 		(layer "F.Cu")
 		(uuid "6cf99f50-d2b0-48d2-96db-44ab1c4d4728")
 		(at 93.525 125.35)
@@ -12223,8 +12212,8 @@
 			(uuid "e69d69b3-3a1b-4f29-8754-ce296fee5d99")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12234,8 +12223,8 @@
 			(uuid "a9a81c2d-6bfe-488d-bb99-1d9b8882ba5f")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12270,7 +12259,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b02cff60-1ab1-4d5d-ac9e-7d73caf10191")
+			(uuid "5ffa77c4-3ca9-43be-9b61-61312857a8ca")
 			(effects
 				(font
 					(size 1 1)
@@ -12283,7 +12272,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4b8bbc36-33a7-40a8-8fa8-e5fec7ebeea3")
+			(uuid "41c8eacd-f290-449a-b28b-42bdf7b5c114")
 			(effects
 				(font
 					(size 1 1)
@@ -12296,7 +12285,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5aa88582-1a3d-40bb-8d9b-ab0ef3a728ab")
+			(uuid "05d302fe-6730-4467-9ef6-e35eb0f1e26a")
 			(effects
 				(font
 					(size 1 1)
@@ -12309,7 +12298,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0914ae99-89c4-4f35-8e58-25e2b80252b1")
+			(uuid "cf77558f-5db6-437a-a3ac-ebc19e431a68")
 			(effects
 				(font
 					(size 1 1)
@@ -12322,7 +12311,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aad2d581-6234-4269-8489-baa1bf901edc")
+			(uuid "38afce16-44a1-4740-8b7b-4192bea994d2")
 			(effects
 				(font
 					(size 1 1)
@@ -12335,7 +12324,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d89d1e4-1871-4218-a36d-38e8a28d7478")
+			(uuid "8cb24e7c-cc69-445a-b6cd-aa8c083384a3")
 			(effects
 				(font
 					(size 1 1)
@@ -12348,7 +12337,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6107dec3-29b6-4cee-ac66-75bf3ba27c54")
+			(uuid "69c76eb2-f728-404c-b7d9-373fa6a83df0")
 			(effects
 				(font
 					(size 1 1)
@@ -12496,8 +12485,8 @@
 			(uuid "92f5eb67-dca7-455c-803d-354e4182b365")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -12692,7 +12681,7 @@
 			(uuid "5b3ebf77-0139-4ba0-aa24-a35cf75e9bb8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12701,17 +12690,6 @@
 			)
 			(rotate
 				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/3d-models/ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1.step"
-			(offset
-				(xyz 0 0 0.8)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 90)
 			)
 		)
 	)
@@ -12756,7 +12734,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12958,7 +12936,7 @@
 				)
 			)
 		)
-		(property "Description" "1.7V@1A 1A 1kV 35ns"
+		(property "Description" "Schottky diode"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13477,7 +13455,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13653,7 +13631,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13881,7 +13859,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14450,7 +14428,7 @@
 			(size 1.125 1.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.222222)
-			(net "Net-(U9-OUT)")
+			(net "Net-(U9-ADJ)")
 			(pintype "passive")
 			(uuid "ddce72a8-7878-4766-991f-39d25a2e37f3")
 		)
@@ -14799,7 +14777,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14976,7 +14954,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15697,7 +15675,7 @@
 				)
 			)
 		)
-		(property "Description" "RC2512FK-0710KL 1W 200V +-1% +-100ppm/℃"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15843,7 +15821,7 @@
 				)
 			)
 		)
-		(property "Description" "RC2512FK-0710KL 1W 200V +-1% +-100ppm/℃"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16167,7 +16145,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMB"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16721,7 +16699,7 @@
 				)
 			)
 		)
-		(property "Description" "SL0630-150M"
+		(property "Description" "Inductor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18794,7 +18772,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19322,7 +19300,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C3300FP500"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19471,7 +19449,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0.01 0.01 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19776,7 +19754,7 @@
 				)
 			)
 		)
-		(property "Description" "GRM21B7U1A104JA01"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20259,7 +20237,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20433,7 +20411,7 @@
 				)
 			)
 		)
-		(property "Description" "ECF1KM151G20OTPO"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20574,7 +20552,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21552,7 +21530,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B226KOJNNNE 16V 22uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22796,7 +22774,7 @@
 				)
 			)
 		)
-		(property "Description" "0402WGF9091TCE -55℃~+155℃ 50V 62.5mW 9.09kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22970,7 +22948,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C1002FP500"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23456,7 +23434,7 @@
 				)
 			)
 		)
-		(property "Description" "RC2512FK-0710KL 1W 200V +-1% +-100ppm/℃"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23791,7 +23769,7 @@
 				)
 			)
 		)
-		(property "Description" "HoT2512D-3W-0R"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23955,7 +23933,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/max22700d-max22702e.pdf"
+		(property "Datasheet" "MAX22702EASA+"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24012,7 +23990,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "8" "7")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
 			)
 		)
 		(attr smd)
@@ -24604,7 +24582,7 @@
 			(at 2.7278 1.905)
 			(size 1.4556 0.5408)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/High Voltage Switching/VDD_DRV")
+			(net "Net-(U9-VDDB)")
 			(pinfunction "VDDB_5")
 			(pintype "power_in")
 			(uuid "c89e5b8b-7df9-4522-9cad-2d5a003bebde")
@@ -24613,7 +24591,7 @@
 			(at 2.7278 0.635)
 			(size 1.4556 0.5408)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U9-OUT)")
+			(net "GND_DRV")
 			(pinfunction "OUT_6")
 			(pintype "output")
 			(uuid "a0823562-c025-44c7-8677-1526c4207226")
@@ -24631,7 +24609,7 @@
 			(at 2.7278 -1.905)
 			(size 1.4556 0.5408)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "GND_DRV")
+			(net "/High Voltage Switching/VDD_DRV")
 			(pinfunction "VSSB_8")
 			(pintype "power_in")
 			(uuid "b5f7597d-2bc6-4595-9f82-5db112d6ea20")
@@ -25395,7 +25373,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "S1" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
 					"A6" "B6"
 				)
 			)
@@ -25941,47 +25919,47 @@
 			(pintype "passive")
 			(uuid "ab32da68-3ccc-4303-a222-eee76bc43071")
 		)
-		(pad "S1" thru_hole oval
+		(pad "SH" thru_hole oval
 			(at -1.43 -2.4255 180)
 			(size 1.9 0.9)
 			(drill oval 1.5 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD_S1")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "a90717e0-1a92-454e-9b09-ca2a82bca020")
 		)
-		(pad "S1" thru_hole oval
+		(pad "SH" thru_hole oval
 			(at -1.43 2.375 180)
 			(size 1.9 0.9)
 			(drill oval 1.5 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD_S1")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "e2f43253-a784-4183-bab2-7cf7e1311b7d")
 		)
-		(pad "S1" thru_hole oval
+		(pad "SH" thru_hole oval
 			(at 1.43 -2.4255 180)
 			(size 1.9 0.9)
 			(drill oval 1.5 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD_S1")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "ee5c3cfa-d5c8-4ed5-a13e-5a0de269ca45")
 		)
-		(pad "S1" thru_hole oval
+		(pad "SH" thru_hole oval
 			(at 1.43 2.375 180)
 			(size 1.9 0.9)
 			(drill oval 1.5 0.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD_S1")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "55f3de80-9238-4e5c-9e9d-06968e2f4cdc")
 		)
@@ -26039,7 +26017,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27614,7 +27592,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C1002FP500"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27762,7 +27740,7 @@
 				)
 			)
 		)
-		(property "Description" "SL0630-100M 10uH 5.5A 5A ±20% SMD,7.1x6.6mm Inductors (SMD) ROHS"
+		(property "Description" "Inductor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28144,7 +28122,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28331,7 +28309,7 @@
 				)
 			)
 		)
-		(property "Description" "RC2512FK-0710KL 1W 200V +-1% +-100ppm/℃"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28477,7 +28455,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C3300FP500"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28978,7 +28956,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -29180,7 +29158,7 @@
 				)
 			)
 		)
-		(property "Description" "HoJLR2512-3W-500mR-1"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29484,7 +29462,7 @@
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U9-ADJ)")
+			(net "Net-(U9-VDDB)")
 			(pintype "passive")
 			(uuid "a1c018c1-1d52-4c02-abbd-34e0cba2d1fd")
 		)
@@ -29795,7 +29773,7 @@
 			(size 1.125 1.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.222222)
-			(net "Net-(U9-OUT)")
+			(net "Net-(U9-ADJ)")
 			(pintype "passive")
 			(uuid "9821f12b-2653-4c0b-8222-da96fb0e9b26")
 		)
@@ -29862,7 +29840,7 @@
 				)
 			)
 		)
-		(property "Description" "-65℃~+150℃ 14.3A 1uA 26V 31.9V 42.1V 600W@10/1000us TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS"
+		(property "Description" "Schottky diode"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30142,7 +30120,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30319,7 +30297,7 @@
 				)
 			)
 		)
-		(property "Description" "CL21B224KBFNNNE 220nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30998,7 +30976,7 @@
 				)
 			)
 		)
-		(property "Description" "MCT06030C4999FP500"
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31458,36 +31436,38 @@
 			)
 		)
 	)
-	(footprint "project-footprints:GAN080650EBEZ"
+	(footprint "Transistor_Power:GaN_Systems_GaNPX-4_7x8.4mm"
 		(layer "F.Cu")
 		(uuid "dd9b154a-a0ce-4087-ad40-aa3871893289")
 		(at 196.85 82.4625 -90)
-		(descr "GAN080-650EBEZ-4")
-		(tags "Integrated Circuit")
+		(descr "GaN Systems GaNPX GS66508B Package, https://gansystems.com/wp-content/uploads/2020/04/GS66508B-DS-Rev-200402.pdf")
+		(tags "ganpx gs66508b")
 		(property "Reference" "Q3"
-			(at 5.0375 4.35 0)
+			(at 0 -5.2 90)
 			(layer "F.SilkS")
 			(uuid "02ba444a-6abb-442e-b4e5-cdd473399d6a")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "GAN080-650EBE"
-			(at 6.5375 0.1 180)
-			(layer "F.SilkS")
+			(at 0 5.5 270)
+			(unlocked yes)
+			(layer "F.Fab")
 			(uuid "5c4f7163-7523-4a61-b1a0-c9f2fbe16afc")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/GAN080-650EBE.pdf"
-			(at 0 0 90)
+		(property "Datasheet" "https://gansystems.com/wp-content/uploads/2020/04/GS66508B-DS-Rev-200402.pdf"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6becb6e-1647-48b8-8063-b15d74c0a07d")
@@ -31499,7 +31479,8 @@
 			)
 		)
 		(property "Description" "Bottom-side cooled 650 V E-mode GaN transistor, 30A Id, GaN_PX"
-			(at 0 0 90)
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd3e13a3-5146-4313-84c6-e3f1bf5b79f0")
@@ -31515,7 +31496,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76424802-a057-4ffc-ad5d-efa16294e3af")
+			(uuid "9c62c90f-cc73-4809-87fe-ca16c1910339")
 			(effects
 				(font
 					(size 1 1)
@@ -31528,7 +31509,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c37ace7-1c2e-4e49-b316-7fe8f31a699a")
+			(uuid "6b0d866b-5075-4792-a4a1-8e7b711b58ac")
 			(effects
 				(font
 					(size 1 1)
@@ -31546,254 +31527,316 @@
 				(pins "3" "4" "1" "2")
 			)
 		)
-		(zone_connect 2)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3 5)
-			(end -3 5)
+			(start -2.95 4.39)
+			(end 2.95 4.39)
 			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2dec801d-6ff0-45b0-89b7-a20fbe097580")
-		)
-		(fp_line
-			(start -3 4.9)
-			(end -3 4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5002dec4-8c12-48f3-8707-1d6ce6299f7d")
-		)
-		(fp_line
-			(start 4 3)
-			(end 4 -3)
-			(stroke
-				(width 0.2)
-				(type solid)
+				(width 0.12)
+				(type default)
 			)
 			(layer "F.SilkS")
 			(uuid "04853f48-1f4e-4da2-ac8a-748da41caee2")
 		)
 		(fp_line
-			(start -4 -3)
-			(end -4 3)
+			(start 3.685 0.375)
+			(end 3.685 -4.39)
 			(stroke
-				(width 0.2)
-				(type solid)
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "1364b2ba-bcad-4bff-b197-156f42e07e79")
+		)
+		(fp_line
+			(start -3.685 -4.39)
+			(end -3.685 0.375)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "2dec801d-6ff0-45b0-89b7-a20fbe097580")
+		)
+		(fp_line
+			(start 3.685 -4.39)
+			(end -3.685 -4.39)
+			(stroke
+				(width 0.12)
+				(type default)
 			)
 			(layer "F.SilkS")
 			(uuid "4ecbbf41-bf89-40c3-85b7-450eeaca6a6b")
 		)
-		(fp_arc
-			(start -3 5)
-			(mid -3.05 4.95)
-			(end -3 4.9)
+		(fp_rect
+			(start -3.75 -4.45)
+			(end 3.75 4.45)
 			(stroke
-				(width 0.1)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "F.SilkS")
-			(uuid "6ebe63d4-84b0-47ba-aeb4-c6fdd17b9692")
-		)
-		(fp_arc
-			(start -3 4.9)
-			(mid -2.95 4.95)
-			(end -3 5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a027a54e-b921-41fb-bcd4-83f8e6205db6")
-		)
-		(fp_line
-			(start -5 5.525)
-			(end -5 -5.525)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1364b2ba-bcad-4bff-b197-156f42e07e79")
+			(uuid "2a8bdc19-02f4-41cd-92ec-eacf751a473e")
 		)
 		(fp_line
-			(start 5 5.525)
-			(end -5 5.525)
+			(start -3.5 4.2)
+			(end 3.5 4.2)
 			(stroke
 				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "ec927820-fdd7-459a-b926-e49f0587a336")
-		)
-		(fp_line
-			(start -5 -5.525)
-			(end 5 -5.525)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8c751f70-4d51-4bf7-b7e4-8d4dfea664e8")
-		)
-		(fp_line
-			(start 5 -5.525)
-			(end 5 5.525)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "2ccb99c3-fed2-4648-8bdc-4be6ab59d5eb")
-		)
-		(fp_line
-			(start -4 4)
-			(end 4 4)
-			(stroke
-				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "1ad93cfe-027d-4971-a83e-a8e3634ee02e")
+			(uuid "2e9d877b-7e2b-4c8f-a090-827b5140ab72")
 		)
 		(fp_line
-			(start 4 4)
-			(end 4 -4)
+			(start 3.5 4.2)
+			(end 3.5 -3.2)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "F.Fab")
 			(uuid "760fcd56-d8bd-47e0-98e8-77c3ff0bb4f9")
 		)
 		(fp_line
-			(start -4 -4)
-			(end -4 4)
+			(start -3.5 -4.2)
+			(end -3.5 4.2)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "F.Fab")
 			(uuid "6ed3d2c2-d769-4f44-8177-0394bf6a62cd")
 		)
 		(fp_line
-			(start 4 -4)
-			(end -4 -4)
+			(start 2.5 -4.2)
+			(end 3.5 -3.2)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "2e9d877b-7e2b-4c8f-a090-827b5140ab72")
+			(uuid "1ad93cfe-027d-4971-a83e-a8e3634ee02e")
+		)
+		(fp_line
+			(start 2.5 -4.2)
+			(end -3.5 -4.2)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "5002dec4-8c12-48f3-8707-1d6ce6299f7d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
-			(unlocked yes)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "d237693d-de6f-460c-8c6a-4209d83fa12c")
 			(effects
 				(font
-					(size 1 0.8)
-					(thickness 0.1)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(pad "1" smd rect
-			(at -3 3.925)
-			(size 1.2 1.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "HV+")
-			(pinfunction "D_1")
-			(pintype "passive")
+		(pad "" smd roundrect
+			(at -2.575 0.3875 270)
+			(size 1.3 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "10123203-091b-47b0-9528-8509af9b2db2")
+		)
+		(pad "" smd roundrect
+			(at -2.575 1.8125 270)
+			(size 1.3 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
 			(uuid "6ee3d003-ad85-426d-8ccc-4f8165e610c8")
 		)
-		(pad "1" smd rect
-			(at -1 3.925)
-			(size 1.2 1.35)
+		(pad "" smd roundrect
+			(at -1.075 0.3875 270)
+			(size 1.3 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "12931f7c-c431-49d3-8d2c-b169060eb318")
+		)
+		(pad "" smd roundrect
+			(at -1.075 1.8125 270)
+			(size 1.3 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "44c86759-983a-4ca4-b868-e5da486744d8")
+		)
+		(pad "" smd roundrect
+			(at 0.5875 0.3875 270)
+			(size 1.625 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "61e39bd1-c158-44ee-bcdd-3882f0cfca3e")
+		)
+		(pad "" smd roundrect
+			(at 0.5875 1.8125 270)
+			(size 1.625 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "a0e26fab-d1d8-4570-a7cc-8d4dca695fa6")
+		)
+		(pad "" smd roundrect
+			(at 0.5875 3.275 270)
+			(size 1.625 1.3)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "f1018017-6e44-4f2a-8595-3b2fb8c74365")
+		)
+		(pad "" smd roundrect
+			(at 2.4125 0.3875 270)
+			(size 1.625 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "58611107-3b7c-4ab3-9677-9faeacc74f92")
+		)
+		(pad "" smd roundrect
+			(at 2.4125 1.8125 270)
+			(size 1.625 1.225)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "e570a4fa-f165-4968-9de8-1c721279eb89")
+		)
+		(pad "" smd roundrect
+			(at 2.4125 3.275 270)
+			(size 1.625 1.3)
+			(layers "F.Paste")
+			(roundrect_rratio 0.2)
+			(chamfer_ratio 0.2)
+			(chamfer)
+			(uuid "ce68684c-6b92-4bf0-9044-50097c2f9143")
+		)
+		(pad "1" smd roundrect
+			(at 0 -3.63 270)
+			(size 6 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
 			(net "HV+")
 			(pinfunction "D_1")
 			(pintype "passive")
 			(uuid "05b6197a-37e6-4312-901f-7f87c1962622")
 		)
-		(pad "1" smd rect
-			(at 1 3.925)
-			(size 1.2 1.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "HV+")
-			(pinfunction "D_1")
-			(pintype "passive")
-			(uuid "58611107-3b7c-4ab3-9677-9faeacc74f92")
-		)
-		(pad "1" smd rect
-			(at 3 3.925)
-			(size 1.2 1.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "HV+")
-			(pinfunction "D_1")
-			(pintype "passive")
-			(uuid "10123203-091b-47b0-9528-8509af9b2db2")
-		)
-		(pad "2" smd rect
-			(at 1 -3.925)
-			(size 1.2 1.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+		(pad "2" smd custom
+			(at 0 1.1 270)
+			(size 3.05 3.05)
+			(layers "F.Cu" "F.Mask")
 			(net "/High Voltage Switching/HVSW+")
 			(pinfunction "S_2")
 			(pintype "passive")
-			(uuid "edb60576-4e27-4f0e-bf29-fc6d28223a06")
-		)
-		(pad "2" smd rect
-			(at 3 -3.925)
-			(size 1.2 1.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/High Voltage Switching/HVSW+")
-			(pinfunction "S_2")
-			(pintype "passive")
+			(options
+				(clearance outline)
+				(anchor circle)
+			)
+			(primitives
+				(gr_poly
+					(pts
+						(arc
+							(start -3.425 1.275)
+							(mid -3.351777 1.451777)
+							(end -3.175 1.525)
+						)
+						(xy 3.425 1.525)
+						(arc
+							(start 3.425 -1.275)
+							(mid 3.351777 -1.451777)
+							(end 3.175 -1.525)
+						)
+						(arc
+							(start -3.175 -1.525)
+							(mid -3.351777 -1.451777)
+							(end -3.425 -1.275)
+						)
+					)
+					(width 0.0001)
+					(fill yes)
+				)
+			)
 			(uuid "40a747a0-4095-4f9d-bc91-d6f0c6c0b273")
 		)
-		(pad "3" smd rect
-			(at -3 -3.925)
-			(size 1.2 1.35)
+		(pad "2" smd custom
+			(at 1.5 3.38 270)
+			(size 1.5 1.5)
+			(layers "F.Cu" "F.Mask")
+			(net "/High Voltage Switching/HVSW+")
+			(pinfunction "S_2")
+			(pintype "passive")
+			(options
+				(clearance outline)
+				(anchor circle)
+			)
+			(primitives
+				(gr_poly
+					(pts
+						(arc
+							(start 1.675 0.745)
+							(mid 1.851777 0.671777)
+							(end 1.925 0.495)
+						)
+						(xy 1.925 -1.93) (xy -2.175 -1.93)
+						(arc
+							(start -2.175 -0.755)
+							(mid -1.998223 -0.681777)
+							(end -1.925 -0.505)
+						)
+						(arc
+							(start -1.925 0.495)
+							(mid -1.851777 0.671777)
+							(end -1.675 0.745)
+						)
+					)
+					(width 0.0001)
+					(fill yes)
+				)
+			)
+			(uuid "edb60576-4e27-4f0e-bf29-fc6d28223a06")
+		)
+		(pad "3" smd roundrect
+			(at -2.93 3.63 270)
+			(size 1 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
 			(net "Net-(D11-A)")
 			(pinfunction "G_3")
 			(pintype "input")
 			(uuid "7996bece-f3c3-4da3-8078-a4b0a9a26081")
 		)
-		(pad "4" smd rect
-			(at -1 -3.925)
-			(size 1.2 1.35)
+		(pad "4" smd roundrect
+			(at -1.43 3.63 270)
+			(size 1 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
 			(net "GND_DRV")
 			(pinfunction "SS_4")
 			(pintype "passive")
 			(uuid "f70ff4b9-6a29-411f-a994-8461193e1a18")
 		)
-		(pad "9" smd rect
-			(at 0 -0.9)
-			(size 3.55 7.35)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "e570a4fa-f165-4968-9de8-1c721279eb89")
-		)
 		(embedded_fonts no)
-		(model "GAN080-650EBEZ.stp"
-			(offset
-				(xyz 0 0.04999999999 0.8099999902)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 90 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/3d-models/SOT8074-1.step"
+		(model "${KICAD10_3DMODEL_DIR}/Transistor_Power.3dshapes/GaN_Systems_GaNPX-4_7x8.4mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31801,7 +31844,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 90 -0 -180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -31846,7 +31889,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33085,7 +33128,7 @@
 				)
 			)
 		)
-		(property "Description" "GRM21B7U1A104JA01"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33707,7 +33750,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0.01 0.01 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34014,7 +34057,7 @@
 				)
 			)
 		)
-		(property "Description" "1206B475K500NT 4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34844,7 +34887,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36960,7 +37003,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector SMA"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37697,7 +37740,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "CT3151V1-0"
 			(at 0 4.68 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37917,7 +37960,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38093,7 +38136,7 @@
 				)
 			)
 		)
-		(property "Description" "150V"
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38270,7 +38313,7 @@
 				)
 			)
 		)
-		(property "Description" "CL05B104KO5NNNC 100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42152,6 +42195,54 @@
 				)
 			)
 		)
+	)
+	(segment
+		(start 197.0125 71.475)
+		(end 198.0375 72.5)
+		(width 1)
+		(layer "F.Cu")
+		(net "")
+		(uuid "145e8f56-2da8-47d1-af99-3f3ca32f9035")
+	)
+	(segment
+		(start 194.32707 71.8475)
+		(end 194.69957 71.475)
+		(width 1)
+		(layer "F.Cu")
+		(net "")
+		(uuid "43c06ed4-d988-48d8-ac03-74fa41198938")
+	)
+	(segment
+		(start 193.2778 71.8475)
+		(end 194.32707 71.8475)
+		(width 1)
+		(layer "F.Cu")
+		(net "")
+		(uuid "5870e834-1764-41ab-b676-f0998f384554")
+	)
+	(segment
+		(start 198.0375 72.5)
+		(end 198.0375 75)
+		(width 1.3)
+		(layer "F.Cu")
+		(net "")
+		(uuid "6958fe53-140c-4d06-ab95-43c6ca5f52ad")
+	)
+	(segment
+		(start 198.0375 72.5)
+		(end 198 72.5)
+		(width 0.7)
+		(layer "F.Cu")
+		(net "")
+		(uuid "827a1cd3-59af-49f5-8571-6f7fddf3cbd9")
+	)
+	(segment
+		(start 194.69957 71.475)
+		(end 197.0125 71.475)
+		(width 1)
+		(layer "F.Cu")
+		(net "")
+		(uuid "83b24dd5-6091-4b1a-8598-67dc3e6aa0e5")
 	)
 	(segment
 		(start 69.750001 122.25)
@@ -51368,54 +51459,6 @@
 		(layer "F.Cu")
 		(net "Probe-")
 		(uuid "b9963179-3593-4b20-9b9b-243c3662f4f8")
-	)
-	(segment
-		(start 197.0125 71.475)
-		(end 198.0375 72.5)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "145e8f56-2da8-47d1-af99-3f3ca32f9035")
-	)
-	(segment
-		(start 194.32707 71.8475)
-		(end 194.69957 71.475)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "43c06ed4-d988-48d8-ac03-74fa41198938")
-	)
-	(segment
-		(start 193.2778 71.8475)
-		(end 194.32707 71.8475)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "5870e834-1764-41ab-b676-f0998f384554")
-	)
-	(segment
-		(start 198.0375 72.5)
-		(end 198.0375 75)
-		(width 1.3)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "6958fe53-140c-4d06-ab95-43c6ca5f52ad")
-	)
-	(segment
-		(start 198.0375 72.5)
-		(end 198 72.5)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "827a1cd3-59af-49f5-8571-6f7fddf3cbd9")
-	)
-	(segment
-		(start 194.69957 71.475)
-		(end 197.0125 71.475)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(U9-OUT)")
-		(uuid "83b24dd5-6091-4b1a-8598-67dc3e6aa0e5")
 	)
 	(segment
 		(start 202.6 72.5)

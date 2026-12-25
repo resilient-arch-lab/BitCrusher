@@ -156,7 +156,7 @@
 		(uuid "482b7dd8-b8c1-465d-a22e-a517a024623d")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/CT3151V1-2.STEP"
+	(model "${KIPRJMOD}/../3d-models/CT3151V1-2.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

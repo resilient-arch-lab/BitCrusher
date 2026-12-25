@@ -1,14 +1,14 @@
 (footprint "Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Texas Instruments HSOP 9, 1.27mm pitch, 3.9x4.9mm body, exposed pad, thermal vias, DDA0008J (http://www.ti.com/lit/ds/symlink/tps5430.pdf)")
 	(tags "HSOP 1.27")
 	(property "Reference" "REF**"
 		(at 0 -3.5 0)
 		(layer "F.SilkS")
-		(uuid "2d234daa-487c-405f-9bdc-40f2fc8c67f2")
+		(uuid "cfe45ae6-45a5-431a-9794-ff82717ee62a")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 		(at 0 3.5 0)
 		(layer "F.Fab")
-		(uuid "a117e566-801b-44a7-a514-ace107430fb6")
+		(uuid "76aab7a4-b652-4ef4-b678-31ed98fa0d86")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ecc41d36-6872-4a10-880d-bbffa2650625")
+		(uuid "5bf8f454-45a3-43b3-9815-3d26c94f9385")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3bc3ffa1-5b30-4ca9-af95-51906a61faff")
+		(uuid "80e888e4-36d1-43d3-b65c-5cfe438740b5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.075 -2.575)
 		(end 2.075 -2.575)
@@ -62,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e85a4a10-e8d7-4abd-8468-efc3a3658fa1")
+		(uuid "153206df-5f1e-4d2c-be44-6f0484859248")
 	)
 	(fp_line
 		(start -2.075 2.575)
@@ -72,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9c264be8-5d1d-4112-814b-ca7a837620b3")
+		(uuid "ba380b07-59bf-4299-8c15-12f28961e68d")
 	)
 	(fp_poly
 		(pts
@@ -84,7 +85,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "4fa6c244-aa3e-4547-a1fa-c8504a64f62f")
+		(uuid "368a1d27-6324-4aab-96b7-81765d2e09a1")
 	)
 	(fp_line
 		(start -3.75 -2.75)
@@ -94,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "68d248a0-3a8f-4cf0-aef1-22b7a3b0f316")
+		(uuid "07a142f6-33ff-43f9-86ca-5796f8d38f88")
 	)
 	(fp_line
 		(start -3.75 -2.75)
@@ -104,7 +105,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "abe6dfd4-71e4-41be-b250-66ba1109785e")
+		(uuid "c76cb929-604a-4a49-8ead-890030ac688f")
 	)
 	(fp_line
 		(start -3.75 2.75)
@@ -114,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "1cbdc71d-0b08-4df7-bbd2-a135f21cfb0a")
+		(uuid "f57a1249-99d4-4412-acb6-ccae053c800e")
 	)
 	(fp_line
 		(start 3.75 -2.75)
@@ -124,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "1397a6b5-4b54-4e6e-9a5f-f4b92a6250c3")
+		(uuid "c073997b-2f20-4608-b01b-b348c0fdcb77")
 	)
 	(fp_line
 		(start -1.95 -1.45)
@@ -134,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "1b64a6ba-940a-425f-9fed-b8df8f6cff6e")
+		(uuid "7dbd45cd-aa49-4524-b89e-49c616f2f002")
 	)
 	(fp_line
 		(start -1.95 2.45)
@@ -144,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "85b08ab8-a019-4d48-a677-a74f9c3015b6")
+		(uuid "00ce522e-f480-48ec-bb84-b3582dc70dcc")
 	)
 	(fp_line
 		(start -0.95 -2.45)
@@ -154,7 +155,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "0c8e3616-2b64-4380-94bb-bb3562770d1f")
+		(uuid "41cfd1fa-4fae-42f2-8f54-d85aeafed837")
 	)
 	(fp_line
 		(start 1.95 -2.45)
@@ -164,7 +165,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9a81826f-fc2f-4a39-862c-998c5bd446d6")
+		(uuid "be0bbdc4-0ebd-43f9-b12b-1498dd2328c0")
 	)
 	(fp_line
 		(start 1.95 2.45)
@@ -174,12 +175,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "80928cbb-e0ac-4511-bd39-e9a95c6fdb26")
+		(uuid "2a57c173-9804-421e-8138-5c5bada16db9")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "086ce208-22c6-4ca1-8f96-5562d905acb0")
+		(uuid "eba666ba-fafd-4b89-9ec5-8588039e598e")
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -191,61 +192,61 @@
 		(at 0 0)
 		(size 2.6 3.1)
 		(layers "F.Mask")
-		(uuid "ea884461-6d59-492a-8a7f-802ed00348b9")
+		(uuid "87608472-cf30-4fc8-ae2c-81a5588e9e50")
 	)
 	(pad "" smd rect
 		(at 0 0)
 		(size 2.6 3.1)
 		(layers "F.Paste")
-		(uuid "82dc6f84-0be4-4027-934e-75a3d53d7b9f")
+		(uuid "35e19e09-bf12-408f-a952-fb2366c15e5f")
 	)
 	(pad "1" smd rect
 		(at -2.7 -1.905)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "20079642-40c8-41fa-b68e-9bbb061c2fd5")
+		(uuid "8d56a058-fea4-4aca-abad-9a9842600465")
 	)
 	(pad "2" smd rect
 		(at -2.7 -0.635)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "e0ccde7d-d941-47ba-b067-db35bfaae858")
+		(uuid "0b869788-69b0-444e-aca9-392f9b33da09")
 	)
 	(pad "3" smd rect
 		(at -2.7 0.635)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c25b8479-19e5-4d4a-b300-e960ef8c60f6")
+		(uuid "af74bb10-b78f-4217-9a59-ad631794dec7")
 	)
 	(pad "4" smd rect
 		(at -2.7 1.905)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "9e7e5544-ba4b-40ae-9fca-c05eb7735a17")
+		(uuid "6f6df681-9345-432e-b539-64ab8e79057f")
 	)
 	(pad "5" smd rect
 		(at 2.7 1.905)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "69917da2-6d81-418f-920a-de83f2386f9d")
+		(uuid "cc9c5548-7634-4bda-9b7e-4fc5a6b0ce7f")
 	)
 	(pad "6" smd rect
 		(at 2.7 0.635)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "b477445d-3ed2-4d20-8c1d-01207c8dfc63")
+		(uuid "7c3b2547-e5cc-449b-a06e-d62216b28271")
 	)
 	(pad "7" smd rect
 		(at 2.7 -0.635)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a8ac801e-3606-4a63-bf1e-0b7ca6b7c597")
+		(uuid "62206f08-14b8-4e9c-9959-41976431dcc5")
 	)
 	(pad "8" smd rect
 		(at 2.7 -1.905)
 		(size 1.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6f6a287f-8a40-4636-a681-30b5e31f506c")
+		(uuid "dea7ff55-8bb5-436f-9fcb-80a2acea28ec")
 	)
 	(pad "9" thru_hole circle
 		(at -0.65 -1.95)
@@ -253,7 +254,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "fc94264c-441e-4d66-8476-6b674ad0be0d")
+		(uuid "5e8e8827-153b-40b5-8820-01c37024a3c4")
 	)
 	(pad "9" thru_hole circle
 		(at -0.65 -0.65)
@@ -261,7 +262,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "5393d5ad-b27b-4110-b4b9-e9b88136a70b")
+		(uuid "062086ba-70ec-49b5-b9b2-2670c627cdc3")
 	)
 	(pad "9" thru_hole circle
 		(at -0.65 0.65)
@@ -269,7 +270,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "e72ee3f6-e8e7-42d2-87da-983b6edb406b")
+		(uuid "41b81e3d-1dd8-4909-ac4d-a4aa84dfa9d0")
 	)
 	(pad "9" thru_hole circle
 		(at -0.65 1.95)
@@ -277,19 +278,19 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "b244eb08-6772-4137-a5a0-8fa0082513d2")
+		(uuid "e4c9f39a-3ea4-4a5f-9828-8e2e573d18b6")
 	)
 	(pad "9" smd rect
 		(at 0 0)
 		(size 2.95 4.9)
 		(layers "F.Cu")
-		(uuid "5eeb7c77-07c0-4d2f-bb49-98761a4193bc")
+		(uuid "35c4f3a4-7429-4e82-8082-c69db70dfaf6")
 	)
 	(pad "9" smd rect
 		(at 0 0)
 		(size 2.95 4.9)
 		(layers "B.Cu")
-		(uuid "18660136-af20-4422-a9b7-0f136edadf11")
+		(uuid "8f463975-8ffc-4869-836b-4f7a848ade78")
 	)
 	(pad "9" thru_hole circle
 		(at 0.65 -1.95)
@@ -297,7 +298,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "99080207-b735-4f0b-b542-fcb4b98ad033")
+		(uuid "c35627db-bacd-48c2-b912-24af35de7d32")
 	)
 	(pad "9" thru_hole circle
 		(at 0.65 -0.65)
@@ -305,7 +306,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "b3e672b7-7644-4c59-8549-bceffc48396a")
+		(uuid "20d3e586-f113-4b82-95b6-0f41fce8245b")
 	)
 	(pad "9" thru_hole circle
 		(at 0.65 0.65)
@@ -313,7 +314,7 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "98bec0b1-20bd-4f25-9f3b-b198c91a5b53")
+		(uuid "f018b585-59fe-4c3d-973a-b48a0369fce1")
 	)
 	(pad "9" thru_hole circle
 		(at 0.65 1.95)
@@ -321,10 +322,11 @@
 		(drill 0.3)
 		(layers "*.Cu")
 		(remove_unused_layers no)
-		(uuid "421a1292-06ad-46b6-9f86-bfba1233a7d8")
+		(uuid "8540c391-d9e2-4caf-acd2-4e4f40785ce6")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+		(hide yes)
 		(offset
 			(xyz 0 0 0)
 		)
@@ -335,7 +337,7 @@
 			(xyz 0 0 0)
 		)
 	)
-	(model "${KIPRJMOD}/3d-models/ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1.step"
+	(model "${KIPRJMOD}/../3d-models/ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1.step"
 		(offset
 			(xyz 0 0 0.8)
 		)
