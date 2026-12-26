@@ -5,11 +5,10 @@
 	(uuid "1217940e-0c19-481d-96cc-97886dab6f19")
 	(paper "A4")
 	(title_block
-		(title "BitCrusher: Affordable, Open Source EMFI Platform")
-		(rev "0.2")
+		(title "BitCrusher, Base Board")
+		(rev "0.3")
 		(company "University of New Hampshire, Resilient Architecture Lab")
-		(comment 1 "Advisor: Dean Sullivan")
-		(comment 2 "Author: George Crane")
+		(comment 1 "Author: George Crane")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x03_Pin"
@@ -1476,172 +1475,6 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_TVS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_TVS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_TVS_0_1"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_TVS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5237,12 +5070,6 @@
 		(uuid "42c39273-0331-4a8a-9b41-5990068a87d4")
 	)
 	(junction
-		(at 64.77 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "58eab229-f7ec-4612-aa6a-9ddd34779210")
-	)
-	(junction
 		(at 48.26 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5297,12 +5124,6 @@
 		(uuid "b874aa56-ab17-4cb4-94d7-0ac7531ca298")
 	)
 	(junction
-		(at 64.77 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c40a1328-40e2-4ca6-bdc7-ae206ad3a088")
-	)
-	(junction
 		(at 148.59 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5319,18 +5140,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db169522-08ed-4bb6-b9e2-f25d1ccee94a")
-	)
-	(junction
-		(at 64.77 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e47a08a1-8005-49ae-bd74-251d68197ff2")
-	)
-	(junction
-		(at 64.77 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e48f5439-8cc4-4324-b8cf-98fc30f8293d")
 	)
 	(junction
 		(at 148.59 38.1)
@@ -5670,26 +5479,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 33.02) (xy 71.12 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "268ad83e-ddb0-4def-9349-6d678f3ebf16")
-	)
-	(wire
-		(pts
-			(xy 64.77 58.42) (xy 71.12 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2798d449-77fb-4d3b-8d64-233303e16e9d")
-	)
-	(wire
-		(pts
 			(xy 148.59 27.94) (xy 135.89 27.94)
 		)
 		(stroke
@@ -5717,16 +5506,6 @@
 			(type default)
 		)
 		(uuid "2e492db8-4d17-439d-9798-138917c03aa8")
-	)
-	(wire
-		(pts
-			(xy 71.12 58.42) (xy 71.12 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e590950-d0c7-4c06-a864-f2eed7077f79")
 	)
 	(wire
 		(pts
@@ -5830,16 +5609,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 50.8) (xy 66.04 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "430a1170-f1c3-4e54-9e6a-56678b440eba")
-	)
-	(wire
-		(pts
 			(xy 219.71 102.87) (xy 214.63 102.87)
 		)
 		(stroke
@@ -5920,16 +5689,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 44.45) (xy 64.77 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50ac0e0d-da84-4aee-816a-6f46a4b19da6")
-	)
-	(wire
-		(pts
 			(xy 213.36 27.94) (xy 224.79 27.94)
 		)
 		(stroke
@@ -5980,16 +5739,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 50.8) (xy 64.77 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58acb021-a867-4cfa-b184-dd410fc5642d")
-	)
-	(wire
-		(pts
 			(xy 46.99 99.06) (xy 53.34 99.06)
 		)
 		(stroke
@@ -6027,26 +5776,6 @@
 			(type default)
 		)
 		(uuid "5d2b6871-4fd9-46f3-9d40-dafed701a9d4")
-	)
-	(wire
-		(pts
-			(xy 60.96 25.4) (xy 66.04 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f478491-e05d-4259-810a-238ba3a0b1f3")
-	)
-	(wire
-		(pts
-			(xy 71.12 33.02) (xy 71.12 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "637d6f18-497c-4288-a118-b18c96935d03")
 	)
 	(wire
 		(pts
@@ -6157,16 +5886,6 @@
 			(type default)
 		)
 		(uuid "74098e09-3afa-4c38-bd89-43ea2ad8a2d9")
-	)
-	(wire
-		(pts
-			(xy 60.96 36.83) (xy 64.77 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "762110be-5647-4abb-a318-8db9742190ba")
 	)
 	(wire
 		(pts
@@ -6370,16 +6089,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 44.45) (xy 64.77 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "938018d9-c0df-4fce-8bc2-5713aace5315")
-	)
-	(wire
-		(pts
 			(xy 60.96 96.52) (xy 63.5 96.52)
 		)
 		(stroke
@@ -6387,16 +6096,6 @@
 			(type default)
 		)
 		(uuid "9427e7c3-ac25-4acf-ae20-50b1de74c98a")
-	)
-	(wire
-		(pts
-			(xy 60.96 58.42) (xy 64.77 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "949a4eba-cb13-4e7c-ac61-844dc3798e22")
 	)
 	(wire
 		(pts
@@ -6520,16 +6219,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 36.83) (xy 66.04 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8714435-6dfc-44bc-8cae-5319c5f0a420")
-	)
-	(wire
-		(pts
 			(xy 64.77 76.2) (xy 64.77 74.93)
 		)
 		(stroke
@@ -6617,16 +6306,6 @@
 			(type default)
 		)
 		(uuid "c228a56f-59c2-4481-ac66-e0da9ca2a148")
-	)
-	(wire
-		(pts
-			(xy 71.12 41.91) (xy 71.12 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2a3a7dd-c4a3-4d1e-b703-0b085dd5c671")
 	)
 	(wire
 		(pts
@@ -7136,30 +6815,6 @@
 			)
 		)
 	)
-	(global_label "Probe-"
-		(shape passive)
-		(at 60.96 33.02 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "36a56a20-45c1-4597-b52f-7838cd2df87c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.0709 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Debug2"
 		(shape bidirectional)
 		(at 219.71 102.87 0)
@@ -7303,54 +6958,6 @@
 			)
 		)
 	)
-	(global_label "PulseVS+"
-		(shape input)
-		(at 60.96 36.83 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7213e9ac-11a6-4c21-8161-22ad0994a049")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.9034 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "Probe+"
-		(shape passive)
-		(at 60.96 25.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7b306047-29dc-4532-a905-cc10c76c280a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.0709 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "BOOTSEL"
 		(shape input)
 		(at 168.91 54.61 180)
@@ -7364,30 +6971,6 @@
 		(uuid "7edf872e-bb58-4d48-b509-7258f1ec162f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 157.6396 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PulseCS+"
-		(shape input)
-		(at 60.96 50.8 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8b29a923-c4d2-44c0-adeb-8ed4531e7fcb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.722 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7420,30 +7003,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PulseCS-"
-		(shape input)
-		(at 60.96 58.42 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9b18c588-3ed2-43df-9405-2fbe490aff64")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.722 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -7781,30 +7340,6 @@
 			)
 		)
 	)
-	(global_label "PulseVS-"
-		(shape input)
-		(at 60.96 44.45 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ef6f66c6-a355-4a77-b4bf-89b0cf4c249c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.9034 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "TX_IN"
 		(shape input)
 		(at 111.76 101.6 0)
@@ -7923,7 +7458,7 @@
 			(uuid "2d8cc82d-7d4f-4fb1-8a31-c9021868880e")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR04")
 					(unit 1)
@@ -8027,7 +7562,7 @@
 			(uuid "c7080bae-354a-4682-a3ba-06571a794be8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J3")
 					(unit 1)
@@ -8176,7 +7711,7 @@
 			(uuid "1d9ceae1-18c1-4138-ac15-8cc3eec7c88c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "U2")
 					(unit 1)
@@ -8287,7 +7822,7 @@
 			(uuid "2918a3a2-9793-4c9e-a281-fe76068516b9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J9")
 					(unit 1)
@@ -8391,7 +7926,7 @@
 			(uuid "93a2d757-2c81-4d32-835c-f115129c125b")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C11")
 					(unit 1)
@@ -8470,7 +8005,7 @@
 			(uuid "09796f15-fd0e-4212-b788-69e61e9196ad")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR018")
 					(unit 1)
@@ -8549,7 +8084,7 @@
 			(uuid "9ac8e526-d652-4bf5-bab6-60ce346d02f4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR015")
 					(unit 1)
@@ -8653,7 +8188,7 @@
 			(uuid "2d22465e-66f3-4b58-b12d-966388b11664")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C4")
 					(unit 1)
@@ -8756,7 +8291,7 @@
 			(uuid "9f27be7d-3fa6-4b0f-b393-28f811e1be0f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C2")
 					(unit 1)
@@ -8834,7 +8369,7 @@
 			(uuid "62c672d7-7e02-480d-87fd-1fba453fc03e")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR019")
 					(unit 1)
@@ -8914,7 +8449,7 @@
 			(uuid "bb4ef426-f2e0-4bec-be4a-3e6dd9d02bef")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR06")
 					(unit 1)
@@ -9018,7 +8553,7 @@
 			(uuid "a80311a4-7f4d-41b8-a90b-33d81027c8e7")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C7")
 					(unit 1)
@@ -9121,112 +8656,9 @@
 			(uuid "370030fa-03de-46ec-a859-56b9f5cffa77")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 64.77 54.61 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cc9919b-76c3-4f40-a1dc-d9895f64cd62")
-		(property "Reference" "D2"
-			(at 62.23 53.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP3130-01ETG"
-			(at 62.23 55.8799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 64.77 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-arrays-sp3031-datasheet?assetguid=2f63a461-bb1a-458d-97ab-119532f3b1f4"
-			(at 64.77 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 64.77 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 64.77 54.61 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 64.77 54.61 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "12d3b0d1-3378-4a76-9705-e78eeb30da04")
-		)
-		(pin "1"
-			(uuid "a2dc0dda-18c6-45bd-acc4-7fe9e53d6b95")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -9304,7 +8736,7 @@
 			(uuid "9d1ec9f3-f494-44ea-82a6-2ad1e2229c28")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR08")
 					(unit 1)
@@ -9405,113 +8837,9 @@
 			(uuid "414b8211-a88a-400a-984d-4c2dbe8f8698")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 71.12 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "445020e9-ec3a-438e-a425-6de724e11773")
-		(property "Reference" "J8"
-			(at 74.93 49.8231 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BWSMA-KE-Z001"
-			(at 74.93 52.3631 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project-footprints:SMA_BAT_Wireless_BWSMA-KE-Z001"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "122ecb64-9809-4c91-8636-66c4be68bfa3")
-		)
-		(pin "1"
-			(uuid "fe65b55b-b2f7-488e-bec5-23a48fa71a1d")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -9617,7 +8945,7 @@
 			(uuid "c29fe6e2-6936-4385-89ed-55e6057eaed3")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J5")
 					(unit 1)
@@ -9696,7 +9024,7 @@
 			(uuid "d78c31c6-fee2-4d49-bba0-af85fd453320")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR011")
 					(unit 1)
@@ -9807,7 +9135,7 @@
 			(uuid "edba9ded-dc5c-4965-b941-8857a66ca078")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J2")
 					(unit 1)
@@ -9911,7 +9239,7 @@
 			(uuid "34820515-4753-4b72-bf82-05ffa4655c14")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C5")
 					(unit 1)
@@ -9990,7 +9318,7 @@
 			(uuid "5987a229-c1d8-4b3a-8b22-1ba1f69f051b")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR03")
 					(unit 1)
@@ -10113,7 +9441,7 @@
 			(uuid "fc2e25df-ce37-4c41-acf1-0b0dd4dd6712")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "R1")
 					(unit 1)
@@ -10221,7 +9549,7 @@
 			(uuid "6616165a-7993-454f-9ccd-f49ea467fa68")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J4")
 					(unit 1)
@@ -10300,7 +9628,7 @@
 			(uuid "cba09844-3990-478a-9b01-e9fdd184f7f0")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR016")
 					(unit 1)
@@ -10415,7 +9743,7 @@
 			(uuid "ea1d1500-aa5a-41d9-ae56-5d96b19aaa29")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C10")
 					(unit 1)
@@ -10493,7 +9821,7 @@
 			(uuid "6eeafc2c-4ebb-47d8-8da5-b4924c61d08c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR017")
 					(unit 1)
@@ -10572,7 +9900,7 @@
 			(uuid "f2cd1caf-91d6-457b-adab-e39d9196d09c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR020")
 					(unit 1)
@@ -10651,7 +9979,7 @@
 			(uuid "217e26ab-daed-42d6-9b3f-f29c1fa7c4d8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR02")
 					(unit 1)
@@ -10769,7 +10097,7 @@
 			(uuid "b52d59d0-a306-46d2-b70e-d7cc644de6d1")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "U1")
 					(unit 1)
@@ -11060,7 +10388,7 @@
 			(uuid "1246f0c0-b499-4655-a2f4-25af17129597")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "U3")
 					(unit 1)
@@ -11175,113 +10503,9 @@
 			(uuid "bd38ed46-f304-4a0f-aa10-55381476727a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 71.12 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99b88106-d11b-49d9-a579-6ccbef4cc8bf")
-		(property "Reference" "J7"
-			(at 74.93 35.8531 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BWSMA-KE-Z001"
-			(at 74.93 38.3931 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project-footprints:SMA_BAT_Wireless_BWSMA-KE-Z001"
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6b0d7fa1-639d-4fdd-9908-90060f33e9b3")
-		)
-		(pin "1"
-			(uuid "c7d4defd-04d6-4626-8793-d5237090b58b")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -11383,7 +10607,7 @@
 			(uuid "377c1443-9d30-4c20-b28e-afe3f03509c4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C8")
 					(unit 1)
@@ -11462,7 +10686,7 @@
 			(uuid "e9f700b5-c179-4c95-9cbd-4f02463258ed")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR012")
 					(unit 1)
@@ -11602,7 +10826,7 @@
 			(uuid "28dfea2b-933e-4912-b704-5f35a631e9d6")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "J1")
 					(unit 1)
@@ -11682,7 +10906,7 @@
 			(uuid "8988cb3a-7cd3-4f82-b955-9e3efd6ac6e4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR014")
 					(unit 1)
@@ -11761,7 +10985,7 @@
 			(uuid "727e2660-77e5-461d-a263-1fabbb5f3e2c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR01")
 					(unit 1)
@@ -11865,216 +11089,9 @@
 			(uuid "85f2a8a7-f1cd-4825-84ae-5f3ddec99270")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 64.77 40.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c043f57c-ce4d-4518-ae8b-a0dfd7b5504a")
-		(property "Reference" "D1"
-			(at 62.23 39.3699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP3130-01ETG"
-			(at 62.23 41.9099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 64.77 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-arrays-sp3031-datasheet?assetguid=2f63a461-bb1a-458d-97ab-119532f3b1f4"
-			(at 64.77 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 64.77 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 64.77 40.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 64.77 40.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a9dac330-931a-4829-ac05-1e5743710bfb")
-		)
-		(pin "1"
-			(uuid "5dd7cdde-809b-4d6c-adab-608d6913d448")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 71.12 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c4bb8fc6-d2d0-4739-97b5-b8fa0cdd339c")
-		(property "Reference" "J6"
-			(at 74.93 24.4231 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BWSMA-KWE-Z001"
-			(at 74.93 26.9631 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project-footprints:SMA_BAT_Wireless_BWSMA-KWE-Z001"
-			(at 71.12 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 71.12 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_3V3OUT" ""
-			(at 71.12 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VCC" ""
-			(at 71.12 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6fbfd778-9540-49c4-9fb0-604d8fe22544")
-		)
-		(pin "1"
-			(uuid "cd504991-fcaa-4e23-8e9c-b27be4a040a0")
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -12175,7 +11192,7 @@
 			(uuid "370030fa-03de-46ec-a859-56b9f5cffa76")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "R3")
 					(unit 1)
@@ -12253,7 +11270,7 @@
 			(uuid "d6927d92-b7fb-4b16-8df8-558ca22490ec")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR05")
 					(unit 1)
@@ -12356,7 +11373,7 @@
 			(uuid "951dc750-b8bc-4334-b961-40b75a26bbf9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C3")
 					(unit 1)
@@ -12435,7 +11452,7 @@
 			(uuid "889e80d9-67a3-4f35-9d33-a46e271a1a87")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR010")
 					(unit 1)
@@ -12558,7 +11575,7 @@
 			(uuid "20f2c307-2cfc-4eaf-b7b0-2d4e6f08c347")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "R2")
 					(unit 1)
@@ -12635,7 +11652,7 @@
 			(uuid "25428034-0ed6-44c4-a433-d9e80d6aa8e6")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR07")
 					(unit 1)
@@ -12714,7 +11731,7 @@
 			(uuid "2e62085f-4f2e-452c-8a8e-df74d3c86830")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR013")
 					(unit 1)
@@ -12818,7 +11835,7 @@
 			(uuid "76ff08d7-715c-4069-935c-808571fbcfac")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C12")
 					(unit 1)
@@ -12921,7 +11938,7 @@
 			(uuid "86b2fb50-e22c-4c7f-81d6-6f81c7d8e563")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "C1")
 					(unit 1)
@@ -13000,7 +12017,7 @@
 			(uuid "7d9305d0-fca4-476d-84b8-3fb4f3db3c62")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR09")
 					(unit 1)

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 4.9,
+          "width": 2.95
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -66,7 +66,7 @@
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -266,7 +266,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.2"
+      "sch_revision": "0.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -516,7 +516,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BitCrusher.kicad_pro",
+    "filename": "base-board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -761,8 +761,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BitCrusher.kicad_sch",
-        "name": "BitCrusher",
+        "filename": "base-board.kicad_sch",
+        "name": "base-board",
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
@@ -772,7 +772,7 @@
   "sheets": [
     [
       "e1be550d-9ce6-42b1-a89a-c00b9d7586dd",
-      "BitCrusher"
+      "base-board"
     ],
     [
       "29f45a98-1f25-4a6e-8231-3aa3a650ea17",
@@ -785,10 +785,6 @@
     [
       "1666a107-a514-488b-8729-5533040b5f76",
       "High Voltage Generation"
-    ],
-    [
-      "a0344160-5a1e-4ade-9868-d857907b9d6d",
-      "High Voltage Switching"
     ]
   ],
   "text_variables": {},

@@ -5,10 +5,10 @@
 	(uuid "a90c0059-78d9-4197-bf67-291fd382fe91")
 	(paper "A4")
 	(title_block
-		(title "BitCrusher: Affordable, Open Source EMFI Platform")
-		(rev "0.2")
+		(title "BitCrusher, Base Board")
+		(rev "0.3")
 		(company "University of New Hampshire, Resilient Architecture Lab")
-		(comment 1 "Advisor: Dean Sullivan")
+		(comment 1 "Author: George Crane")
 		(comment 2 "Author: George Crane")
 	)
 	(lib_symbols
@@ -5351,7 +5351,7 @@
 			(uuid "3877dac9-be78-40bd-990a-e7d31b4d00e0")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C23")
 					(unit 1)
@@ -5475,7 +5475,7 @@
 			(uuid "19d212d3-e25e-430c-b70e-a58eedc313d5")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "D4")
 					(unit 1)
@@ -5553,7 +5553,7 @@
 			(uuid "06f85d02-13e4-47e0-a650-e23b0fe357b8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR035")
 					(unit 1)
@@ -5654,7 +5654,7 @@
 			(uuid "885440f9-e317-45db-b42c-601b3cff1835")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R13")
 					(unit 1)
@@ -5769,7 +5769,7 @@
 			(uuid "ab126f53-06b7-40fb-9f6a-10531fee4eec")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank4")
 					(unit 1)
@@ -5873,7 +5873,7 @@
 			(uuid "e86abd36-b7fc-4b18-b179-1b5e7bc64fdc")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C21")
 					(unit 1)
@@ -5952,7 +5952,7 @@
 			(uuid "f12607ef-bab3-4c2e-81b1-fb82a035996f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "J12")
 					(unit 1)
@@ -6067,7 +6067,7 @@
 			(uuid "2933852f-78fb-4861-9e61-6d8f6672e2e1")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank3")
 					(unit 1)
@@ -6191,7 +6191,7 @@
 			(uuid "c8b6dce7-48a4-4242-863c-d43ed5e1137a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "D5")
 					(unit 1)
@@ -6306,7 +6306,7 @@
 			(uuid "e96a9b10-3d89-4966-a229-400dc1fcdc1f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R17")
 					(unit 1)
@@ -6410,7 +6410,7 @@
 			(uuid "9eae834d-ba0a-457e-8724-f55fceffce3b")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C25")
 					(unit 1)
@@ -6488,7 +6488,7 @@
 			(uuid "1880e3f1-1275-4e32-b23c-5c8313b471fa")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR039")
 					(unit 1)
@@ -6568,7 +6568,7 @@
 			(uuid "8899aa96-906e-4e77-a813-b489fb458810")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R8")
 					(unit 1)
@@ -6646,7 +6646,7 @@
 			(uuid "0c32655e-c5f2-4e19-bc63-ba733f38d7a0")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR037")
 					(unit 1)
@@ -6724,7 +6724,7 @@
 			(uuid "fd348df8-4e3e-4c6c-8c97-dbff2e23888c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR041")
 					(unit 1)
@@ -6848,7 +6848,7 @@
 			(uuid "238718fe-59c6-47de-b987-bbf5a6313a39")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "D6")
 					(unit 1)
@@ -6963,7 +6963,7 @@
 			(uuid "eae5f9b8-c057-413c-9291-76ae142bf36a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank1")
 					(unit 1)
@@ -7067,7 +7067,7 @@
 			(uuid "3877dac9-be78-40bd-990a-e7d31b4d00e1")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C24")
 					(unit 1)
@@ -7168,7 +7168,7 @@
 			(uuid "63627bc3-a3c2-4142-bf11-165f5c1b33ba")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R15")
 					(unit 1)
@@ -7247,7 +7247,7 @@
 			(uuid "9f3b20cb-a691-40eb-b22e-ff95aabef354")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "J11")
 					(unit 1)
@@ -7278,7 +7278,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT4403LT1"
+		(property "Value" "MMBTA56"
 			(at 111.76 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7289,7 +7289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7354,7 +7354,7 @@
 			(uuid "74e25054-34d7-44d8-b0e0-f1db1c7142fa")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "Q1")
 					(unit 1)
@@ -7461,7 +7461,7 @@
 			(uuid "66d1ba30-df91-4aa9-8ea1-a5c9434b5e8f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "Q2")
 					(unit 1)
@@ -7539,7 +7539,7 @@
 			(uuid "e8c3ffb3-a6c4-4371-a9e7-38bc593e97b9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR040")
 					(unit 1)
@@ -7640,7 +7640,7 @@
 			(uuid "aa7ca612-eb15-49b7-a1f3-b5931cad25f5")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R12")
 					(unit 1)
@@ -7722,7 +7722,7 @@
 			(uuid "15ad7e85-40eb-4752-bb0a-2bf53688a425")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "D7")
 					(unit 1)
@@ -7826,7 +7826,7 @@
 			(uuid "7c2b68b1-1bb1-4124-ae3a-a5307648cb59")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C22")
 					(unit 1)
@@ -7930,7 +7930,7 @@
 			(uuid "79cea6d7-1097-46bb-88a9-29729c8d0dcf")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R14")
 					(unit 1)
@@ -8008,7 +8008,7 @@
 			(uuid "883896cd-0eb9-46c6-8575-05499a822455")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR036")
 					(unit 1)
@@ -8086,7 +8086,7 @@
 			(uuid "ba0f914e-8d7c-450d-96c1-6e2d24238623")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR038")
 					(unit 1)
@@ -8190,7 +8190,7 @@
 			(uuid "fb695368-8bb3-42b1-86b7-f2081b56daf5")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "RCS1")
 					(unit 1)
@@ -8291,7 +8291,7 @@
 			(uuid "cdd546e7-5129-4080-a8c4-259715843637")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R10")
 					(unit 1)
@@ -8406,7 +8406,7 @@
 			(uuid "904ea483-73b3-4320-8552-9a3d0f0e16f9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank2")
 					(unit 1)
@@ -8484,7 +8484,7 @@
 			(uuid "9c914d7d-74cc-47ac-83d5-4e2b31dee7b4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR034")
 					(unit 1)
@@ -8609,7 +8609,7 @@
 			(uuid "d673394e-8ec9-4676-9a4d-87d382601483")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "T1")
 					(unit 1)
@@ -8711,7 +8711,7 @@
 			(uuid "f0af7260-d4bc-4d66-af1d-d44757c11ca4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R9")
 					(unit 1)
@@ -8813,7 +8813,7 @@
 			(uuid "9280bb48-4ae7-43c5-89f6-54448d0325b1")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R_CSF1")
 					(unit 1)
@@ -8891,7 +8891,7 @@
 			(uuid "cd2d5571-ad35-4af0-a380-2c795813164e")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "#PWR033")
 					(unit 1)
@@ -9004,7 +9004,7 @@
 			(uuid "1309373b-3cbd-4fee-9a6d-472a8752c472")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "U8")
 					(unit 1)
@@ -9119,7 +9119,7 @@
 			(uuid "b3079006-bc95-4873-a200-aef9df927870")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank5")
 					(unit 1)
@@ -9220,7 +9220,7 @@
 			(uuid "7a25416d-6c84-427f-a0a7-159e8f19e031")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "R11")
 					(unit 1)
@@ -9324,7 +9324,7 @@
 			(uuid "bc03723c-d109-4b5b-9466-a6d7894c5274")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "C_CSF1")
 					(unit 1)

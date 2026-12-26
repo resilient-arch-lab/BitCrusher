@@ -61,7 +61,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "BitCrusher.kicad_prl",
+    "filename": "base-board.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
