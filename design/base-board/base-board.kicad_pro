@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 4.9,
-          "width": 2.95
+          "drill": 1.6,
+          "height": 3.2,
+          "width": 3.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -766,7 +766,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#PWR24,#PWR27,#PWR42-43,C31,D10,J6,J11-12,R16,R18,TP1-2",
+    "used_designators": "#FLG1-2,#GND1-12,#PWR1-45,C1-25,C31,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-5,D10,H1-4,J1-12,L1-3,NT1,Q1-2,R1-20,RCS1,RFBB1-2,RFBT1-2,RPG1-2,R_CSF1,T1,TP1-2,U1-8",
     "variants": []
   },
   "sheets": [
