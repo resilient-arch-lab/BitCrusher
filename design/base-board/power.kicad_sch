@@ -4982,7 +4982,7 @@
 		)
 		(uuid "fe050f15-705e-42b4-9574-075281ebabd5")
 	)
-	(label "7.7V_PG"
+	(label "6V_PG"
 		(at 50.8 129.54 0)
 		(effects
 			(font
@@ -5144,7 +5144,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "68u"
 			(at 130.81 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,7 +7260,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "68u"
 			(at 116.84 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7719,7 +7719,7 @@
 				)
 			)
 		)
-		(property "Value" "+7.7V"
+		(property "Value" "+6V"
 			(at 219.71 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8279,7 +8279,7 @@
 				)
 			)
 		)
-		(property "Value" "15u"
+		(property "Value" "16u"
 			(at 80.01 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9037,7 +9037,7 @@
 				)
 			)
 		)
-		(property "Value" "+7.7V"
+		(property "Value" "+6V"
 			(at 140.97 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10813,7 +10813,7 @@
 				)
 			)
 		)
-		(property "Value" "12.1u"
+		(property "Value" "12u"
 			(at 80.01 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10959,7 +10959,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "68u"
 			(at 144.78 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11700,7 +11700,7 @@
 				)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "20k"
 			(at 89.662 127 0)
 			(show_name no)
 			(do_not_autoplace no)
