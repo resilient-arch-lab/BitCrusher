@@ -266,7 +266,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.2"
+      "sch_revision": "0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -516,7 +516,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BitCrusher.kicad_pro",
+    "filename": "probe-board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -761,30 +761,22 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BitCrusher.kicad_sch",
-        "name": "BitCrusher",
+        "filename": "probe-board.kicad_sch",
+        "name": "probe-board",
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "C31,D10,J11-12,TP1-2",
+    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-25,#PWR27-28,#PWR33,#PWR57,C1-17,C19,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-4,D10,H1-4,J1-3,J7,J11-12,L1-2,Q1,R1-18,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
     "variants": []
   },
   "sheets": [
     [
       "e1be550d-9ce6-42b1-a89a-c00b9d7586dd",
-      "BitCrusher"
+      "probe-board"
     ],
     [
       "29f45a98-1f25-4a6e-8231-3aa3a650ea17",
-      "Control & Interface"
-    ],
-    [
-      "e3389efa-d643-4121-9f24-b7f22e7fe0ec",
-      "Primary Power Distribution"
-    ],
-    [
-      "1666a107-a514-488b-8729-5533040b5f76",
-      "High Voltage Generation"
+      "Interface"
     ],
     [
       "a0344160-5a1e-4ade-9868-d857907b9d6d",

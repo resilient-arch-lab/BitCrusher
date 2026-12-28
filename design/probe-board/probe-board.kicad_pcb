@@ -1396,7 +1396,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -90)
+				(xyz -90 0 -90)
 			)
 		)
 	)
@@ -2397,7 +2397,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/9d90ebd2-8bc4-4605-93c2-d94dccce91b1")
 		(sheetname "/")
-		(sheetfile "BitCrusher.kicad_sch")
+		(sheetfile "probe-board.kicad_sch")
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -10698,7 +10698,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -16762,7 +16762,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -20290,7 +20290,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/a1a69fcd-9079-4db4-b427-f25b9963e2ef")
 		(sheetname "/")
-		(sheetfile "BitCrusher.kicad_sch")
+		(sheetfile "probe-board.kicad_sch")
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25273,7 +25273,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/060f51c0-7bbe-4af8-91c1-48efc8c8bd04")
 		(sheetname "/")
-		(sheetfile "BitCrusher.kicad_sch")
+		(sheetfile "probe-board.kicad_sch")
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -26175,7 +26175,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -33973,7 +33973,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/c60b47a2-109b-42b1-a4e7-ae56e410d252")
 		(sheetname "/")
-		(sheetfile "BitCrusher.kicad_sch")
+		(sheetfile "probe-board.kicad_sch")
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -37642,7 +37642,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -37994,7 +37994,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -38179,7 +38179,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -90 0 0)
 			)
 		)
 	)

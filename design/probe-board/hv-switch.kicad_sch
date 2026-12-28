@@ -5,11 +5,10 @@
 	(uuid "c9a27eb0-7b81-45db-b3d5-0baf74552a7e")
 	(paper "A4")
 	(title_block
-		(title "BitCrusher: Affordable, Open Source EMFI Platform")
-		(rev "0.2")
+		(title "BitCrusher, Probe Board")
+		(rev "0.1")
 		(company "University of New Hampshire, Resilient Architecture Lab")
-		(comment 1 "Advisor: Dean Sullivan")
-		(comment 2 "Author: George Crane")
+		(comment 1 "Author: George Crane")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -3004,16 +3003,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 53.34) (xy 175.26 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88410596-284b-4218-a1b0-59ddc95beb7e")
-	)
-	(wire
-		(pts
 			(xy 114.3 138.43) (xy 114.3 139.7)
 		)
 		(stroke
@@ -3838,30 +3827,6 @@
 			)
 		)
 	)
-	(global_label "HV+"
-		(shape input)
-		(at 170.18 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cd888270-dbbc-4299-a764-8e23a93fd4d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.2033 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "PulseCS+"
 		(shape output)
 		(at 147.32 129.54 0)
@@ -3897,7 +3862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00dfb27a-f8df-4f97-9b82-9aeaf3ead64c")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR016"
 			(at 119.38 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3955,9 +3920,9 @@
 			(uuid "a501bb8f-c6fe-4e8c-8fe4-ac9a0f5f643a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR049")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -3975,7 +3940,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0225d8ea-6e18-42cb-b0db-b920218c6a13")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR019"
 			(at 166.37 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4033,9 +3998,9 @@
 			(uuid "67016f1f-b930-4d38-b6c4-ad1e819b9bc6")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR052")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -4135,7 +4100,7 @@
 			(uuid "88ae2e53-2412-4798-8bb9-a5c48fd9d637")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
 					(reference "RP_CS1")
 					(unit 1)
@@ -4154,7 +4119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a24dc91-c32e-4a05-9152-a0746d816161")
-		(property "Reference" "U10"
+		(property "Reference" "U3"
 			(at 131.064 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,9 +4185,9 @@
 			(uuid "4f9c4a08-c176-431b-a3d7-e1cc477f6add")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "U10")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -4240,7 +4205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cff0b30-ca63-4885-8564-a071c652c447")
-		(property "Reference" "R35"
+		(property "Reference" "R18"
 			(at 226.06 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4300,9 +4265,9 @@
 			(uuid "e53f91c8-70c3-4d34-a09e-27080b5425ca")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R35")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4404,7 +4369,7 @@
 			(uuid "456fc077-731c-49b4-9137-f7d46d41d37f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
 					(reference "R_ADJ1")
 					(unit 1)
@@ -4424,7 +4389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11851b18-9835-4045-83ab-a28fb2e09ded")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR010"
 			(at 30.48 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4482,9 +4447,9 @@
 			(uuid "82dbe7e4-99f6-4319-b9d4-98f7655647f6")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR043")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -4502,7 +4467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12541f7a-2233-493f-8bf1-b065a5108bb7")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR024"
 			(at 229.87 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4560,9 +4525,9 @@
 			(uuid "a61104d8-823c-4233-b9c6-84fb4ad2913a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR056")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4579,7 +4544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1264803e-4306-4102-ab2b-c55a4508ee44")
-		(property "Reference" "R31"
+		(property "Reference" "R14"
 			(at 185.42 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4639,9 +4604,9 @@
 			(uuid "303c9b28-15de-47b3-b7c6-163bc6e01b97")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R31")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4659,7 +4624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "170a227e-ed4d-48c5-9d19-9dcd8c2fc6b1")
-		(property "Reference" "C34"
+		(property "Reference" "C14"
 			(at 142.24 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,9 +4719,9 @@
 			(uuid "5fe6acad-c5c0-4667-a06a-1102f8662af5")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C34")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -4774,7 +4739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18cffc4b-2903-4685-a760-806106b50a94")
-		(property "Reference" "R23"
+		(property "Reference" "R6"
 			(at 116.84 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,9 +4801,9 @@
 			(uuid "e83d6126-57f7-47c1-bdb5-c59f1766cd14")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R23")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4855,7 +4820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ae3740c-4d3d-4cfe-bd9e-ab69e491417c")
-		(property "Reference" "R25"
+		(property "Reference" "R8"
 			(at 137.16 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4937,9 +4902,9 @@
 			(uuid "dc073de5-a62a-47de-8907-415f9f0b9a60")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R25")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -4957,7 +4922,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1caa04e4-80f1-4371-8862-2795f20434b7")
-		(property "Reference" "C28"
+		(property "Reference" "C8"
 			(at 45.72 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5041,9 +5006,9 @@
 			(uuid "1b40f214-f3b7-4bf8-8c29-c7091416567c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C28")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5060,7 +5025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e21268f-8fa5-40eb-9a37-5772288b8192")
-		(property "Reference" "R28"
+		(property "Reference" "R11"
 			(at 173.99 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5120,9 +5085,9 @@
 			(uuid "71358a8f-7127-41bc-b622-9daa2438d42b")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R28")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5140,7 +5105,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f702815-5222-4584-8732-12ff08c1edde")
-		(property "Reference" "D10"
+		(property "Reference" "D3"
 			(at 99.06 28.2574 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5246,9 +5211,9 @@
 			(uuid "f2bcea23-0a6f-4b0c-a43f-1d2b94aae4a7")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "D10")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5266,7 +5231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "258b33b0-f19e-4274-8b8b-16015d36b48a")
-		(property "Reference" "R20"
+		(property "Reference" "R3"
 			(at 100.33 125.7301 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,9 +5293,9 @@
 			(uuid "78179ec4-e19a-4350-bc7b-b5b4adf6e6d8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R20")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5348,7 +5313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2818c3d5-4676-4ff8-b777-de155df56ec3")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR013"
 			(at 96.52 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5359,7 +5324,7 @@
 				)
 			)
 		)
-		(property "Value" "+7.7V"
+		(property "Value" "+7V7"
 			(at 96.52 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5406,9 +5371,9 @@
 			(uuid "a53d21b8-43e2-49d7-b301-e7f5890af327")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR046")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -5508,7 +5473,7 @@
 			(uuid "ba7a826a-00a0-4c25-8c29-61d2c01db30d")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
 					(reference "R_ADJ2")
 					(unit 1)
@@ -5528,7 +5493,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c146d5c-2839-46ea-a7f2-9f133d8f41e3")
-		(property "Reference" "C30"
+		(property "Reference" "C10"
 			(at 109.22 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5588,9 +5553,9 @@
 			(uuid "66a29adf-bf78-43e3-82a1-63b8d50063de")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C30")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -5608,7 +5573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f1b45fb-0c68-4820-8591-425427d3bb1f")
-		(property "Reference" "C33"
+		(property "Reference" "C13"
 			(at 129.54 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5692,9 +5657,9 @@
 			(uuid "5fe6acad-c5c0-4667-a06a-1102f8662af6")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C33")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5712,7 +5677,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "427b001d-d628-40fe-819b-f8b8813b820b")
-		(property "Reference" "D8"
+		(property "Reference" "D1"
 			(at 30.48 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,9 +5783,9 @@
 			(uuid "43df0440-3122-4853-8530-b107bf92680b")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "D8")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -5920,7 +5885,7 @@
 			(uuid "b03970d5-6753-4e9c-b615-03dcf3de498d")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
 					(reference "RP_LIM1")
 					(unit 1)
@@ -5940,7 +5905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44fda3d8-0489-4d7f-a990-f703424abb2c")
-		(property "Reference" "Q3"
+		(property "Reference" "Q1"
 			(at 177.8 68.0719 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6033,9 +5998,9 @@
 			(uuid "b35b31f2-361c-43ac-a23e-f7d56b097bd9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -6053,7 +6018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a0ea8da-6d97-49a9-9ee5-44499fcdb72d")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR018"
 			(at 144.78 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6111,9 +6076,9 @@
 			(uuid "dc27698c-7fd9-4e12-be05-afcddee61105")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR051")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6131,7 +6096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d237476-81ba-49db-8edf-9c6c34d929dc")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR014"
 			(at 114.3 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6189,9 +6154,9 @@
 			(uuid "fbab4f50-5160-48a7-b365-88abc7935993")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR047")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -6209,7 +6174,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55446f09-062f-4a39-8054-b776635de9ab")
-		(property "Reference" "U9"
+		(property "Reference" "U2"
 			(at 74.93 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6241,7 +6206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "MAX22702EASA+"
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX22700D-MAX22702E.pdf"
 			(at 54.61 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6311,9 +6276,9 @@
 			(uuid "c342bf76-e5e6-4242-90af-5c0ad51945e4")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "U9")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -6331,7 +6296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55f5f77f-59f5-48c5-9dbb-a898470ffc67")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR023"
 			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6389,9 +6354,9 @@
 			(uuid "99a4e752-6c49-435c-b9bb-000c978b2afc")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR055")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -6409,7 +6374,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57ee7df0-cd22-4f89-ae84-b87de05569d1")
-		(property "Reference" "R22"
+		(property "Reference" "R5"
 			(at 116.84 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6471,9 +6436,9 @@
 			(uuid "67251bb3-c096-49c8-92a9-9b271bdc1b07")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R22")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6491,7 +6456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c0a6def-0de1-4a41-9b1a-678e34a18d2f")
-		(property "Reference" "R26"
+		(property "Reference" "R9"
 			(at 140.97 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,9 +6516,9 @@
 			(uuid "68c7140b-0f1a-4e0b-8680-5cf3eeb42b31")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R26")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6570,7 +6535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d2a1ca5-36f0-44ee-96b5-b61818e472b3")
-		(property "Reference" "D11"
+		(property "Reference" "D4"
 			(at 152.0825 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6653,9 +6618,9 @@
 			(uuid "02db5097-af15-4f92-837f-50ce1513adc0")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "D11")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -6673,7 +6638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70da5ec5-0ae7-4412-adea-be82173018a4")
-		(property "Reference" "R32"
+		(property "Reference" "R15"
 			(at 191.77 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,9 +6700,9 @@
 			(uuid "7e09e6c7-e92a-47bc-b602-676956dc91cc")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R32")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -6755,7 +6720,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d7dbe94-0e3d-4aa3-9f9e-73f45e75559b")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR011"
 			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6813,9 +6778,9 @@
 			(uuid "089eaf5f-e84a-42ca-938c-564b0d1e40e8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR044")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6832,7 +6797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84cd1361-10d0-446d-bcaf-5bbcd3fa76bf")
-		(property "Reference" "R24"
+		(property "Reference" "R7"
 			(at 137.16 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6914,9 +6879,9 @@
 			(uuid "dc073de5-a62a-47de-8907-415f9f0b9a61")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R24")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6934,7 +6899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86275077-bbb0-4039-8cac-e2f0eefaa1e5")
-		(property "Reference" "R21"
+		(property "Reference" "R4"
 			(at 106.68 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6996,9 +6961,9 @@
 			(uuid "74e56207-2e5a-41a0-b808-f02f0d8ec7e9")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R21")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7016,7 +6981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "891e7792-a44c-4015-b194-d9687e562184")
-		(property "Reference" "C27"
+		(property "Reference" "C7"
 			(at 34.29 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7100,9 +7065,9 @@
 			(uuid "087501c0-9822-4ea6-b44d-7c4be635dddf")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C27")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -7120,7 +7085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9287b4ac-3949-40a8-86cc-1c093b27ceea")
-		(property "Reference" "C32"
+		(property "Reference" "C12"
 			(at 120.65 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7180,9 +7145,9 @@
 			(uuid "f0c4e3a8-980c-450e-aeb8-f4cf84807f8d")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C32")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -7199,7 +7164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "943a392a-fc94-46f0-8f99-66f50af697bb")
-		(property "Reference" "R29"
+		(property "Reference" "R12"
 			(at 177.8 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7259,9 +7224,9 @@
 			(uuid "d008b144-c9b3-4377-846a-78df70a75e3e")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R29")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7279,7 +7244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a5bf673-89a5-4482-b9c8-34461971aecd")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR021"
 			(at 199.39 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7337,9 +7302,9 @@
 			(uuid "ae29f844-212e-4bda-b0ba-068158daffb7")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR053")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7357,7 +7322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a054f1f6-9fb8-4c43-88d4-85d86bda79bf")
-		(property "Reference" "C31"
+		(property "Reference" "C11"
 			(at 116.84 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7441,9 +7406,9 @@
 			(uuid "5fe6acad-c5c0-4667-a06a-1102f8662af7")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C31")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -7461,7 +7426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa7a4f5b-0f38-4791-a26c-b94919f053bd")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR015"
 			(at 115.57 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7519,9 +7484,9 @@
 			(uuid "3fdcc7af-cc32-4561-bde8-14b7598420ab")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR048")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7539,7 +7504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcbdfbd7-2912-4784-a66b-2e11162e6ba5")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR09"
 			(at 21.59 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7597,9 +7562,9 @@
 			(uuid "0ffe1189-d88a-434b-a803-59c242617eaa")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR042")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7617,7 +7582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be3037b9-9999-48d8-8c15-6eeea7be155a")
-		(property "Reference" "R18"
+		(property "Reference" "R1"
 			(at 30.48 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,9 +7666,9 @@
 			(uuid "85fb0882-0133-4ba0-80a4-e9aef11f6297")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R18")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -7720,7 +7685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be4277e9-e3fa-489e-8aad-b7298dbaf5a9")
-		(property "Reference" "U11"
+		(property "Reference" "U4"
 			(at 216.154 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,9 +7751,9 @@
 			(uuid "629698e7-b784-4cd7-a404-370f7585ea0d")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "U11")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -7806,7 +7771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c39e221e-3b8c-4bad-a77f-d1221b47248a")
-		(property "Reference" "R33"
+		(property "Reference" "R16"
 			(at 201.93 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,9 +7833,9 @@
 			(uuid "448a90ab-bfb4-4330-a6cf-21d18a712d09")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R33")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -7888,7 +7853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4e55e15-94a1-41e0-88f6-4d252f43b070")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR017"
 			(at 127 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7946,9 +7911,9 @@
 			(uuid "4802fada-cd1d-4ee9-99c8-279c0d8fccbf")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR050")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7966,7 +7931,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c59253a1-37a2-4b0e-8884-b922fbab6f5c")
-		(property "Reference" "R34"
+		(property "Reference" "R17"
 			(at 201.93 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,9 +7993,9 @@
 			(uuid "3bd5b8ff-6c92-423b-b1fd-c0f7a9d11906")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R34")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -8047,7 +8012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7c8cb39-6f52-47f3-83e4-1ab7fd7cee41")
-		(property "Reference" "R30"
+		(property "Reference" "R13"
 			(at 181.61 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,9 +8072,9 @@
 			(uuid "70ffea10-c5e6-439b-8d2b-ffc9d5843b0a")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R30")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -8127,7 +8092,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c985935c-200c-47e0-8e0e-c9b14b909365")
-		(property "Reference" "D9"
+		(property "Reference" "D2"
 			(at 53.34 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8233,9 +8198,9 @@
 			(uuid "43df0440-3122-4853-8530-b107bf92680c")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "D9")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -8253,7 +8218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9446df6-e22c-441e-a2d0-0eef07387d90")
-		(property "Reference" "R19"
+		(property "Reference" "R2"
 			(at 53.34 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8337,9 +8302,9 @@
 			(uuid "85fb0882-0133-4ba0-80a4-e9aef11f6298")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R19")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8357,7 +8322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d98cff84-f309-47cd-8b93-3e4738b509a5")
-		(property "Reference" "C29"
+		(property "Reference" "C9"
 			(at 104.14 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,9 +8406,9 @@
 			(uuid "5fe6acad-c5c0-4667-a06a-1102f8662af8")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C29")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -8461,7 +8426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcec4455-1441-48e5-91b2-88e79fd0efad")
-		(property "Reference" "C26"
+		(property "Reference" "C6"
 			(at 22.86 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8545,9 +8510,87 @@
 			(uuid "8af71c76-1fdb-4b30-a9f9-9e75b2e23466")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C26")
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 175.26 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd906bbc-d3ce-488c-ac94-775b89143594")
+		(property "Reference" "#PWR020"
+			(at 175.26 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HV+"
+			(at 175.26 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 175.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fc2c1cd-7a76-482c-be23-53819cc56dcf")
+		)
+		(instances
+			(project "probe-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -8565,7 +8608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5e8bae6-b85a-42d6-a978-51ef164cfdea")
-		(property "Reference" "C35"
+		(property "Reference" "C15"
 			(at 194.31 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8625,9 +8668,9 @@
 			(uuid "80cbce69-30fd-447a-b106-93267eeeb8bd")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C35")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -8644,7 +8687,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88c4610-58e1-443e-ac37-a7532287c0b7")
-		(property "Reference" "R27"
+		(property "Reference" "R10"
 			(at 170.18 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8704,9 +8747,9 @@
 			(uuid "b5aa4b3b-c923-4ae1-a2a9-2beb5a789b6f")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "R27")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -8724,7 +8767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea4de39e-0ef0-4f07-aec7-6933b4a46a83")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR012"
 			(at 53.34 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8782,9 +8825,9 @@
 			(uuid "d903051f-588f-4b53-970b-9e1cf7bbf573")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR045")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8802,7 +8845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb3c052f-3e27-4c1e-8e63-5223741a974e")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR022"
 			(at 200.66 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8860,9 +8903,9 @@
 			(uuid "cf25d668-c143-40e8-bc72-41a0bf843468")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "#PWR054")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8880,7 +8923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec8ca0e5-e7dc-4b31-8942-569d9591fb77")
-		(property "Reference" "C36"
+		(property "Reference" "C16"
 			(at 205.74 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8940,9 +8983,9 @@
 			(uuid "6df0facb-bb63-4963-8228-7490fea70aeb")
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/a0344160-5a1e-4ade-9868-d857907b9d6d"
-					(reference "C36")
+					(reference "C16")
 					(unit 1)
 				)
 			)

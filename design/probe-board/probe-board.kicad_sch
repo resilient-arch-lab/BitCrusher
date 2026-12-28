@@ -5,11 +5,10 @@
 	(uuid "e1be550d-9ce6-42b1-a89a-c00b9d7586dd")
 	(paper "A4")
 	(title_block
-		(title "BitCrusher: Affordable, Open Source EMFI Platform")
-		(rev "0.2")
+		(title "BitCrusher, Probe Board")
+		(rev "0.1")
 		(company "University of New Hampshire, Resilient Architecture Lab")
-		(comment 1 "Advisor: Dean Sullivan")
-		(comment 2 "Author: George Crane")
+		(comment 1 "Author: George Crane")
 	)
 	(lib_symbols
 		(symbol "Mechanical:MountingHole"
@@ -211,7 +210,7 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(reference "H2")
 					(unit 1)
@@ -309,7 +308,7 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(reference "H1")
 					(unit 1)
@@ -407,7 +406,7 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(reference "H4")
 					(unit 1)
@@ -505,57 +504,10 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(reference "H3")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 100.965 29.21)
-		(size 34.29 53.34)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "1666a107-a514-488b-8729-5533040b5f76")
-		(property "Sheetname" "High Voltage Generation"
-			(at 101.092 28.321 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "hv-gen.kicad_sch"
-			(at 101.092 82.804 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
-					(page "4")
 				)
 			)
 		)
@@ -576,7 +528,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "29f45a98-1f25-4a6e-8231-3aa3a650ea17")
-		(property "Sheetname" "Control & Interface"
+		(property "Sheetname" "Interface"
 			(at 30.48 28.4984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -589,7 +541,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "control.kicad_sch"
+		(property "Sheetfile" "interface.kicad_sch"
 			(at 30.48 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -601,7 +553,7 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(page "2")
 				)
@@ -649,57 +601,9 @@
 			)
 		)
 		(instances
-			(project "BitCrusher"
+			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 30.48 95.885)
-		(size 58.42 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "e3389efa-d643-4121-9f24-b7f22e7fe0ec")
-		(property "Sheetname" "Primary Power Distribution"
-			(at 30.48 95.1734 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power.kicad_sch"
-			(at 30.48 126.9496 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "BitCrusher"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
-					(page "3")
 				)
 			)
 		)
