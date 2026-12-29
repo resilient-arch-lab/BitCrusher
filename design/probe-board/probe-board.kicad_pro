@@ -633,12 +633,6 @@
         },
         {
           "group_by": false,
-          "label": "Field6",
-          "name": "Field6",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "JLCPCB#",
           "name": "JLCPCB#",
           "show": true
@@ -681,12 +675,6 @@
         },
         {
           "group_by": false,
-          "label": "Field5",
-          "name": "Field5",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Description",
           "name": "Description",
           "show": false
@@ -708,6 +696,12 @@
           "label": "KLC_S4.2_3V3OUT",
           "name": "KLC_S4.2_3V3OUT",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -766,7 +760,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-25,#PWR27-28,#PWR33,#PWR57,C1-17,C19,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-4,D10,H1-4,J1-3,J7,J11-12,L1-2,Q1,R1-18,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
+    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-28,#PWR33,#PWR57,C1-17,C19,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-4,D10,H1-4,J1-7,J11-12,L1-2,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
     "variants": []
   },
   "sheets": [

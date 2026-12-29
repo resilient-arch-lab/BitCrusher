@@ -539,6 +539,192 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1830,16 +2016,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO: Add SMA trigger connection"
-		(exclude_from_sim no)
-		(at 52.832 59.436 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "03cc85f4-cad8-4765-946a-8b54239c9b5f")
-	)
 	(junction
 		(at 119.38 52.07)
 		(diameter 0)
@@ -2024,6 +2200,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 87.63) (xy 69.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b09a092-bbf6-43ac-9e47-69d3eb79d27e")
+	)
+	(wire
+		(pts
 			(xy 167.64 34.29) (xy 167.64 36.83)
 		)
 		(stroke
@@ -2081,6 +2267,16 @@
 			(type default)
 		)
 		(uuid "3762bc4f-33d6-4be8-90ca-e992e37a8be1")
+	)
+	(wire
+		(pts
+			(xy 69.85 87.63) (xy 69.85 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "427ae44c-f15d-4e2c-872c-beaddeadec82")
 	)
 	(wire
 		(pts
@@ -2606,7 +2802,7 @@
 			)
 		)
 	)
-	(global_label "TrigIn"
+	(global_label "TrigInComm"
 		(shape output)
 		(at 63.5 29.21 180)
 		(fields_autoplaced yes)
@@ -2618,7 +2814,31 @@
 		)
 		(uuid "65cd7163-3434-448d-9725-74485a2fb68a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.2534 29.21 0)
+			(at 49.4478 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Probe-"
+		(shape passive)
+		(at 64.77 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90f70a45-95c5-42a3-ae43-4959b4fa66fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.8809 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,6 +2863,54 @@
 		(uuid "960fd8f3-df44-42ff-9fd2-7f0c6e3aafe2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 52.8344 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "TrigInCoax"
+		(shape output)
+		(at 64.77 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d0228a19-075a-4906-9d60-f168a08670e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.9273 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Probe+"
+		(shape passive)
+		(at 64.77 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3a13d5b-0f6a-488c-a7ff-ac0907768390")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.8809 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2842,6 +3110,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 153.67 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "caf77bf1-f62f-4031-8dc7-7ecfeadb318d")
 		)
@@ -3020,6 +3299,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 167.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1a99f00e-cd21-4409-8147-1984bae1b05e")
 		)
@@ -3056,7 +3346,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "15k"
 			(at 172.212 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3077,7 +3367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178024966393856"
+		(property "Datasheet" ""
 			(at 167.64 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3111,6 +3401,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 167.64 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 167.64 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3324,6 +3625,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13512d4c-9708-49a9-869c-5d31534c0c17")
 		)
@@ -3407,6 +3719,17 @@
 				)
 			)
 		)
+		(property "MPN" "CT3151V1-2"
+			(at 31.75 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3eb6d2c2-21bf-4166-8b63-bae73b82fd11")
 		)
@@ -3478,6 +3801,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
 			(at 25.4 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CT3151V1-0"
+			(at 25.4 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3640,6 +3974,17 @@
 				)
 			)
 		)
+		(property "MPN" "LMR33630ADDAR"
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "a89c3730-0237-4ea7-a364-2899bd852030")
 		)
@@ -3732,6 +4077,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x07, script generated"
 			(at 74.93 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B7B-XH-AM"
+			(at 74.93 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3903,6 +4259,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 113.03 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8084b072-1c36-4a61-896f-8bf611b28c30")
 		)
@@ -3940,7 +4307,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "68u"
+		(property "Value" "33u"
 			(at 205.74 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +4329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588919274954240000"
+		(property "Datasheet" ""
 			(at 201.93 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4018,6 +4385,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 201.93 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 201.93 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4116,6 +4494,99 @@
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 69.85 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63127bfc-4ba7-406f-88e8-4167343a3a17")
+		(property "Reference" "J5"
+			(at 73.66 77.7631 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 73.66 80.3031 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project-footprints:SMA_BAT_Wireless_BWSMA-KWE-Z001"
+			(at 69.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 69.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWSMA-KWE-Z001"
+			(at 69.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64685fe1-bbda-4b3f-8600-680fa7630422")
+		)
+		(pin "2"
+			(uuid "c926a70d-f82d-443f-b9fc-fcdb6478c9fd")
+		)
+		(instances
+			(project "probe-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -4251,6 +4722,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 128.27 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2f810f0a-877f-461e-baa6-4bfe77b384fd")
 		)
@@ -4261,6 +4743,99 @@
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "RPG1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 69.85 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68d88bda-d8f9-40e1-b1e3-90ef1d97e96f")
+		(property "Reference" "J4"
+			(at 73.66 57.4431 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 73.66 59.9831 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "132289"
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bba85061-f11d-45a6-a0e3-32ccce73be13")
+		)
+		(pin "2"
+			(uuid "617d66b0-c3c2-4283-99c7-b5e8631a7e8c")
+		)
+		(instances
+			(project "probe-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4287,7 +4862,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "43u"
 			(at 162.56 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4872,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_TechFuse_SL0630"
+		(property "Footprint" "Inductor_SMD:L_APV_ANR8040"
 			(at 162.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4308,7 +4883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579710064787181568"
+		(property "Datasheet" ""
 			(at 162.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4319,7 +4894,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" ""
 			(at 162.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4386,6 +4961,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 162.56 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ANR8040T430M"
 			(at 162.56 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -4511,7 +5097,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "68u"
+		(property "Value" "33u"
 			(at 195.58 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4533,7 +5119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588919274954240000"
+		(property "Datasheet" ""
 			(at 191.77 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4589,6 +5175,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 191.77 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 191.77 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4636,7 +5233,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "68u"
+		(property "Value" "33u"
 			(at 215.9 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,7 +5255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588919274954240000"
+		(property "Datasheet" ""
 			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4714,6 +5311,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 212.09 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4893,6 +5501,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 110.49 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 110.49 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -5182,6 +5801,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 149.86 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d96c8f82-bfc4-42fd-8825-55cdcbb3e0a0")
 		)
@@ -5438,6 +6068,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 110.49 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6c365902-2ead-4586-a86c-7cc825dfae7a")
 		)
@@ -5617,6 +6258,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 110.49 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "882f6cb8-a1dd-44ec-b461-0c7975474e39")
 		)
@@ -5627,6 +6279,84 @@
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
 					(reference "CHF1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e60e0a1e-601c-4343-a0e2-7bca58f58988")
+		(property "Reference" "#PWR025"
+			(at 69.85 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14ff3e47-146c-42c5-b53e-b34adf9d75d1")
+		)
+		(instances
+			(project "probe-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)

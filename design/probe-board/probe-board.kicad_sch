@@ -209,6 +209,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 31.75 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
@@ -297,6 +308,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 31.75 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 31.75 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -405,6 +427,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
@@ -493,6 +526,17 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
+			(at 31.75 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)
