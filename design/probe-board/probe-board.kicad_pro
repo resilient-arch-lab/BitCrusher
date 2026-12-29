@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 4.9,
+          "width": 2.95
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -219,6 +219,7 @@
         0.5,
         0.7,
         1.0,
+        1.3,
         2.0
       ],
       "tuning_pattern_settings": {
@@ -536,7 +537,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.8,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -760,7 +761,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-28,#PWR33,#PWR57,C1-17,C19,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-6,D10,H1-4,J1-7,J11-12,L1-2,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
+    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-28,#PWR33,#PWR57,C1-21,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-6,D10,H1-4,J1-7,J11-12,L1-2,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
     "variants": []
   },
   "sheets": [
