@@ -2934,7 +2934,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c990d86-7576-46d7-b82e-af7685daa13d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -2994,7 +2994,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR03")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3449,7 +3449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a798a34-3b43-4048-9ee1-654ac4614dc5")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 77.47 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3509,7 +3509,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -4033,7 +4033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fe31bdb-1457-4c13-9ed4-b5038c5c3af1")
-		(property "Reference" "J3"
+		(property "Reference" "J5"
 			(at 74.93 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +4121,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J3")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -4433,7 +4433,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "620d9790-c7e1-41dc-8e17-2f8f2c732f3e")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR06"
 			(at 80.01 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4493,7 +4493,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR05")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4511,7 +4511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63127bfc-4ba7-406f-88e8-4167343a3a17")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 73.66 77.7631 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4586,7 +4586,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4760,7 +4760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68d88bda-d8f9-40e1-b1e3-90ef1d97e96f")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 73.66 57.4431 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4835,7 +4835,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -5359,7 +5359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5657189-edf3-4e8d-9c5a-0c67de664ab7")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 118.11 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5419,7 +5419,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR07")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -5549,7 +5549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b363bf75-46b5-40ac-9011-89d7c9423363")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5609,7 +5609,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5839,7 +5839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6b5aa98-f597-4de3-8410-63e0df56da00")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 212.09 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5899,7 +5899,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -6296,7 +6296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e60e0a1e-601c-4343-a0e2-7bca58f58988")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR03"
 			(at 69.85 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6356,7 +6356,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR025")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
