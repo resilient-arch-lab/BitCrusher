@@ -557,6 +557,52 @@
 		)
 	)
 	(sheet
+		(at 92.71 29.21)
+		(size 34.29 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1222eaf5-872d-41dd-9e1c-e4d2bdbacace")
+		(property "Sheetname" "Power"
+			(at 92.71 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 92.71 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "probe-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 30.48 29.21)
 		(size 58.42 53.34)
 		(exclude_from_sim no)
@@ -605,7 +651,7 @@
 		)
 	)
 	(sheet
-		(at 147.32 29.21)
+		(at 130.81 29.21)
 		(size 34.29 53.34)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -621,7 +667,7 @@
 		)
 		(uuid "a0344160-5a1e-4ade-9868-d857907b9d6d")
 		(property "Sheetname" "High Voltage Switching"
-			(at 147.32 28.4984 0)
+			(at 130.81 28.4984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -634,7 +680,7 @@
 			)
 		)
 		(property "Sheetfile" "hv-switch.kicad_sch"
-			(at 147.32 83.1346 0)
+			(at 130.81 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -647,7 +693,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
-					(page "5")
+					(page "3")
 				)
 			)
 		)

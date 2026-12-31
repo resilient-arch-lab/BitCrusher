@@ -1,6 +1,26 @@
 {
   "board": {
-    "3dviewports": [],
+    "3dviewports": [
+      {
+        "name": "Display (top)",
+        "ww": 1.0,
+        "wx": -18.329421997070313,
+        "wy": 11.348109245300293,
+        "wz": -16.0,
+        "xw": 0.0,
+        "xx": 1.0,
+        "xy": 0.0,
+        "xz": 0.0,
+        "yw": 0.0,
+        "yx": 0.0,
+        "yy": 1.0,
+        "yz": 0.0,
+        "zw": 0.0,
+        "zx": 0.0,
+        "zy": 0.0,
+        "zz": 1.0
+      }
+    ],
     "design_settings": {
       "defaults": {
         "apply_defaults_to_fp_barcodes": false,
@@ -39,9 +59,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 4.9,
-          "width": 2.95
+          "drill": 0.95,
+          "height": 1.95,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -780,6 +800,10 @@
     [
       "a0344160-5a1e-4ade-9868-d857907b9d6d",
       "High Voltage Switching"
+    ],
+    [
+      "1222eaf5-872d-41dd-9e1c-e4d2bdbacace",
+      "Power"
     ]
   ],
   "text_variables": {},
