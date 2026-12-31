@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.5,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -765,7 +765,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-28,#PWR33,#PWR57,C1-21,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-6,D10,H1-4,J1-7,J11-12,L1-2,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
+    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-33,#PWR57,C1-22,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-6,D10,H1-4,HS1,J1-7,J11-12,L1-3,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
     "variants": []
   },
   "sheets": [
