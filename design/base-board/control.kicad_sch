@@ -8038,6 +8038,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 40.64 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 40.64 25.4 0)
 			(hide yes)
@@ -8157,6 +8168,17 @@
 			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 93.98 109.22 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -8293,6 +8315,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 35.56 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 35.56 181.61 0)
 			(hide yes)
@@ -8393,6 +8426,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 213.36 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 213.36 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8743,6 +8787,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 101.6 88.9 0)
 			(hide yes)
@@ -8836,6 +8891,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 64.77 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 64.77 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9108,6 +9174,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 148.59 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 148.59 33.02 0)
 			(hide yes)
@@ -9202,6 +9279,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 113.03 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9383,6 +9471,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 173.99 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9577,6 +9676,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 59.69 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 59.69 182.88 0)
 			(hide yes)
@@ -9682,6 +9792,39 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 234.95 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 234.95 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 234.95 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "19701b78-2445-4cb4-9c4e-d3f489a9f4d5")
 		)
@@ -9754,6 +9897,39 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x07, script generated"
+			(at 101.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 101.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 101.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
 			(at 101.6 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9942,6 +10118,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 35.56 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 35.56 163.83 0)
 			(hide yes)
@@ -10042,6 +10229,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 135.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 135.89 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10232,18 +10430,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
-			(at 57.15 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
+		(property "MPN" ""
 			(at 57.15 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -10350,6 +10537,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 59.69 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 59.69 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10546,7 +10744,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MPN" ""
 			(at 186.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10899,6 +11097,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 68.58 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 68.58 106.68 0)
 			(hide yes)
@@ -11085,6 +11294,17 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 80KB RAM, 72 MHz, 2.0-3.6V, 51 GPIO, LQFP64"
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 196.85 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11385,7 +11605,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MPN" ""
 			(at 146.05 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11490,6 +11710,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 161.29 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 161.29 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11670,6 +11901,17 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(at 31.75 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 31.75 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11982,6 +12224,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 173.99 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 173.99 33.02 0)
 			(hide yes)
@@ -12085,6 +12338,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 102.87 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 102.87 134.62 90)
 			(hide yes)
@@ -12178,6 +12442,39 @@
 		)
 		(property "Description" "Resistor"
 			(at 246.38 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 246.38 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 246.38 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 246.38 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12425,6 +12722,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 71.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 71.12 80.01 0)
 			(hide yes)
@@ -12605,18 +12913,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
-			(at 57.15 99.06 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
+		(property "MPN" ""
 			(at 57.15 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -12887,6 +13184,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 224.79 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 224.79 33.02 0)
 			(hide yes)
@@ -12980,6 +13288,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 58.42 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 58.42 80.01 0)
 			(hide yes)
 			(show_name no)

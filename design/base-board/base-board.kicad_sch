@@ -188,6 +188,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 31.75 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 31.75 170.18 0)
 			(hide yes)
@@ -276,6 +287,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 31.75 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 31.75 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -384,6 +406,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 31.75 180.34 0)
 			(hide yes)
@@ -472,6 +505,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 31.75 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)

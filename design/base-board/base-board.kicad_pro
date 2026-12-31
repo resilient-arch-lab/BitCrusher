@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.6,
-          "height": 3.2,
-          "width": 3.2
+          "drill": 0.0,
+          "height": 2.0,
+          "width": 3.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.2,
+        "min_clearance": 0.16,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -523,7 +523,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.16,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -633,12 +633,6 @@
         },
         {
           "group_by": false,
-          "label": "Field6",
-          "name": "Field6",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "JLCPCB#",
           "name": "JLCPCB#",
           "show": true
@@ -681,12 +675,6 @@
         },
         {
           "group_by": false,
-          "label": "Field5",
-          "name": "Field5",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Description",
           "name": "Description",
           "show": false
@@ -695,6 +683,12 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
           "show": false
         },
         {
@@ -766,7 +760,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-12,#PWR1-45,C1-25,C31,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-5,D10,H1-4,J1-12,L1-3,NT1,Q1-2,R1-20,RCS1,RFBB1-2,RFBT1-2,RPG1-2,R_CSF1,T1,TP1-2,U1-8",
+    "used_designators": "#FLG1-2,#GND1-13,#PWR1-48,C1-27,C31,CBOOT1-2,CBank1-5,CFF1-2,CHF1-2,CIN1-4,COUT1-8,C_CSF1,D1-5,D10,H1-4,J1-12,L1-3,NT1,Q1-2,R1-20,RCS1,RFBB1-2,RFBT1-2,RPG1-2,R_CSF1,T1,TP1-10,U1-9",
     "variants": []
   },
   "sheets": [

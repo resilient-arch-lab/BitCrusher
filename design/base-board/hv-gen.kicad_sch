@@ -153,6 +153,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3738,8 +3861,8 @@
 		(uuid "29193f02-9824-41cc-9080-ff0e160b3bc1")
 	)
 	(rectangle
-		(start 82.55 134.62)
-		(end 146.05 166.37)
+		(start 82.55 137.16)
+		(end 146.05 179.07)
 		(stroke
 			(width 0)
 			(type default)
@@ -3776,7 +3899,7 @@
 	)
 	(text "9MHz low-pass filter"
 		(exclude_from_sim no)
-		(at 101.6 161.798 0)
+		(at 101.6 174.498 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3799,7 +3922,7 @@
 	)
 	(text "2A -> 1V"
 		(exclude_from_sim no)
-		(at 91.694 149.86 0)
+		(at 91.694 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3819,7 +3942,7 @@
 	)
 	(text "Current Sense"
 		(exclude_from_sim no)
-		(at 146.05 134.62 0)
+		(at 146.05 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3890,13 +4013,19 @@
 		(uuid "28104c30-660d-461e-b00b-3c11d55eb53c")
 	)
 	(junction
-		(at 121.92 146.05)
+		(at 121.92 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c8a83a3-adcd-4b2d-927c-1eeee451a7a4")
+	)
+	(junction
+		(at 121.92 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c8d6de9-da7b-4f11-8365-2ed109347f0c")
 	)
 	(junction
-		(at 106.68 146.05)
+		(at 106.68 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3cf3a67d-ee21-42bf-9b72-ea653c82ea25")
@@ -3968,7 +4097,7 @@
 		(uuid "736a4388-c9fd-46b7-85e1-2d6d78169516")
 	)
 	(junction
-		(at 121.92 157.48)
+		(at 121.92 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73b873eb-a3a0-4bba-8703-b705aa7452b4")
@@ -4091,7 +4220,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 157.48) (xy 121.92 157.48)
+			(xy 106.68 170.18) (xy 121.92 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4211,16 +4340,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 111.76) (xy 121.92 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "269b7399-837e-4a4d-ac4c-e08a59cea53d")
-	)
-	(wire
-		(pts
 			(xy 194.31 38.1) (xy 194.31 39.37)
 		)
 		(stroke
@@ -4231,7 +4350,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 158.75) (xy 121.92 157.48)
+			(xy 121.92 171.45) (xy 121.92 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4241,7 +4360,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 156.21) (xy 121.92 157.48)
+			(xy 121.92 168.91) (xy 121.92 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4361,7 +4480,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 146.05) (xy 110.49 146.05)
+			(xy 106.68 158.75) (xy 110.49 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4431,7 +4550,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 146.05) (xy 121.92 146.05)
+			(xy 118.11 158.75) (xy 121.92 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4451,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 92.71) (xy 121.92 101.6)
+			(xy 121.92 92.71) (xy 121.92 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4581,7 +4700,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 146.05) (xy 106.68 146.05)
+			(xy 95.25 158.75) (xy 106.68 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4941,7 +5060,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 156.21) (xy 106.68 157.48)
+			(xy 106.68 168.91) (xy 106.68 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4981,7 +5100,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 146.05) (xy 106.68 148.59)
+			(xy 106.68 158.75) (xy 106.68 161.29)
 		)
 		(stroke
 			(width 0)
@@ -5131,6 +5250,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 111.76) (xy 121.92 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c72c6b-b4b4-450b-9dee-72ccb9eb3573")
+	)
+	(wire
+		(pts
 			(xy 181.61 46.99) (xy 181.61 48.26)
 		)
 		(stroke
@@ -5141,13 +5270,23 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 146.05) (xy 121.92 148.59)
+			(xy 121.92 158.75) (xy 121.92 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f8de815d-e41e-4d5c-bf30-72b3417a5b94")
+	)
+	(wire
+		(pts
+			(xy 121.92 97.79) (xy 121.92 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa3a13f0-4b79-4adc-b21d-4c2a8ca2e7a0")
 	)
 	(wire
 		(pts
@@ -5161,7 +5300,7 @@
 	)
 	(global_label "HVCS"
 		(shape output)
-		(at 95.25 146.05 180)
+		(at 95.25 158.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5171,7 +5310,7 @@
 		)
 		(uuid "13d804b1-66b7-4d99-87fd-b7940870c539")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.3662 146.05 0)
+			(at 87.3662 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5322,6 +5461,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 95.25 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 95.25 72.39 0)
 			(hide yes)
@@ -5436,6 +5586,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 69.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 69.85 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5625,6 +5786,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 163.83 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 163.83 54.61 0)
 			(hide yes)
@@ -5740,6 +5912,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 212.09 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 212.09 80.01 0)
 			(hide yes)
@@ -5834,6 +6017,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 77.47 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 77.47 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5948,6 +6142,39 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 212.09 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 212.09 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 212.09 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f12607ef-bab3-4c2e-81b1-fb82a035996f")
 		)
@@ -6028,6 +6255,17 @@
 			)
 		)
 		(property "JLCPCB#" "C784102"
+			(at 196.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6162,6 +6400,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 104.14 106.68 0)
 			(hide yes)
@@ -6277,6 +6526,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 245.11 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 245.11 80.01 0)
 			(hide yes)
@@ -6381,6 +6641,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 181.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 181.61 43.18 0)
 			(hide yes)
@@ -6420,7 +6691,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 158.75 0)
+		(at 121.92 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6431,7 +6702,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c6dfd8f-0e4f-4224-8cab-eef03a49f0cc")
 		(property "Reference" "#PWR043"
-			(at 121.92 165.1 0)
+			(at 121.92 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6442,7 +6713,7 @@
 			)
 		)
 		(property "Value" "GNDFLY"
-			(at 121.92 163.83 0)
+			(at 121.92 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6452,7 +6723,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 158.75 0)
+			(at 121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6463,7 +6734,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 158.75 0)
+			(at 121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6474,7 +6745,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 158.75 0)
+			(at 121.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,6 +6823,39 @@
 		)
 		(property "Description" "Resistor"
 			(at 44.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 44.45 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 44.45 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 44.45 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6819,6 +7123,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 157.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 157.48 74.93 0)
 			(hide yes)
@@ -6934,6 +7249,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 166.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 166.37 80.01 0)
 			(hide yes)
@@ -6966,6 +7292,196 @@
 			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "CBank1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63b1d72c-0cef-4c64-afae-989916f39cd0")
+		(property "Reference" "TP5"
+			(at 184.15 70.3579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 184.15 72.8979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+			(at 186.69 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ring / hook type test point"
+			(at 181.61 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5005"
+			(at 181.61 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 181.61 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 181.61 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f835488-bc6f-4632-8b0a-26bcfe4a1980")
+		)
+		(instances
+			(project "base-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65a48af4-38b9-4499-95e4-185b88e3c254")
+		(property "Reference" "TP9"
+			(at 117.3479 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 119.8879 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 121.92 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Passive oscilloscope probe test point hole"
+			(at 121.92 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c37f78e-cac7-400d-8e8c-482a18e6594b")
+		)
+		(instances
+			(project "base-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -7028,6 +7544,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 107.95 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7129,6 +7656,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 166.37 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 166.37 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7243,6 +7781,39 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 212.09 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 212.09 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 212.09 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f3b20cb-a691-40eb-b22e-ff95aabef354")
 		)
@@ -7312,6 +7883,17 @@
 			)
 		)
 		(property "Description" "PNP bipolar junction transistor"
+			(at 106.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 106.68 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7419,6 +8001,17 @@
 			)
 		)
 		(property "Description" "N-MOSFET transistor, drain/gate/source"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 119.38 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7611,6 +8204,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 161.29 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 161.29 54.61 0)
 			(hide yes)
@@ -7715,6 +8319,39 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 194.31 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 194.31 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 194.31 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f9ba1a8b-8d1a-4a77-8d51-371efbd7220f")
 		)
@@ -7787,6 +8424,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7891,6 +8539,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 162.56 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 162.56 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8096,7 +8755,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 121.92 152.4 0)
+		(at 121.92 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8107,7 +8766,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd1f5acc-6224-4246-9e01-18525a9565ee")
 		(property "Reference" "RCS1"
-			(at 124.46 151.1299 0)
+			(at 124.46 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8118,7 +8777,7 @@
 			)
 		)
 		(property "Value" "500m, 3W"
-			(at 124.46 153.6699 0)
+			(at 124.46 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,7 +8788,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 120.142 152.4 90)
+			(at 120.142 165.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8140,7 +8799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 152.4 0)
+			(at 121.92 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8151,7 +8810,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 121.92 152.4 0)
+			(at 121.92 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 121.92 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8162,7 +8832,7 @@
 			)
 		)
 		(property "KLC_S4.2_3V3OUT" ""
-			(at 121.92 152.4 0)
+			(at 121.92 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8173,7 +8843,7 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
-			(at 121.92 152.4 0)
+			(at 121.92 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,6 +8922,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 156.21 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 156.21 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8367,6 +9048,17 @@
 			)
 		)
 		(property "JLCPCB#" "C784102"
+			(at 181.61 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 181.61 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8556,6 +9248,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 135.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 135.89 80.01 0)
 			(hide yes)
@@ -8612,6 +9315,118 @@
 			(project "base-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
 					(reference "T1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 85.09 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2ab8571-6bcb-4e8a-a747-becd401f936a")
+		(property "Reference" "TP6"
+			(at 184.15 87.1219 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 184.15 89.6619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+			(at 176.53 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ring / hook type test point"
+			(at 181.61 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5006"
+			(at 181.61 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_3V3OUT" ""
+			(at 181.61 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VCC" ""
+			(at 181.61 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6a7e38f-c7bc-45f0-ba4c-c0e471f4e3ed")
+		)
+		(instances
+			(project "base-board"
+				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/1666a107-a514-488b-8729-5533040b5f76"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -8682,6 +9497,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 93.98 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 93.98 106.68 90)
 			(hide yes)
@@ -8721,7 +9547,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 146.05 90)
+		(at 114.3 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8732,7 +9558,7 @@
 		(fields_autoplaced yes)
 		(uuid "e769b54b-6c83-4f52-8310-7de847c18d1d")
 		(property "Reference" "R_CSF1"
-			(at 114.3 139.7 90)
+			(at 114.3 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8742,7 +9568,7 @@
 			)
 		)
 		(property "Value" "800"
-			(at 114.3 142.24 90)
+			(at 114.3 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8752,7 +9578,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 114.3 147.828 90)
+			(at 114.3 160.528 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8763,7 +9589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 146.05 0)
+			(at 114.3 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8774,7 +9600,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 146.05 0)
+			(at 114.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 114.3 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,7 +9622,7 @@
 			)
 		)
 		(property "KLC_S4.2_3V3OUT" ""
-			(at 114.3 146.05 90)
+			(at 114.3 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8796,7 +9633,7 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
-			(at 114.3 146.05 90)
+			(at 114.3 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8966,6 +9803,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 52.07 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 52.07 101.6 0)
 			(hide yes)
@@ -9090,6 +9938,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 227.33 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 227.33 80.01 0)
 			(hide yes)
@@ -9191,6 +10050,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 158.75 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S4.2_3V3OUT" ""
 			(at 158.75 54.61 0)
 			(hide yes)
@@ -9230,7 +10100,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 106.68 152.4 0)
+		(at 106.68 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9241,7 +10111,7 @@
 		(fields_autoplaced yes)
 		(uuid "f66f8911-6b47-495e-9b92-a7fdba4d4f1c")
 		(property "Reference" "C_CSF1"
-			(at 110.49 151.1299 0)
+			(at 110.49 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9252,7 +10122,7 @@
 			)
 		)
 		(property "Value" "22p"
-			(at 110.49 153.6699 0)
+			(at 110.49 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9263,7 +10133,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 107.6452 156.21 0)
+			(at 107.6452 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9274,7 +10144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 152.4 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9285,7 +10155,18 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 106.68 152.4 0)
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9296,7 +10177,7 @@
 			)
 		)
 		(property "KLC_S4.2_3V3OUT" ""
-			(at 106.68 152.4 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9307,7 +10188,7 @@
 			)
 		)
 		(property "KLC_S4.2_VCC" ""
-			(at 106.68 152.4 0)
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
