@@ -1254,16 +1254,6 @@
 		)
 		(uuid "697ac26d-7164-49bf-8661-a1112c89b6d8")
 	)
-	(text "TODO: replace this with cheaper SMA connector"
-		(exclude_from_sim no)
-		(at 124.968 35.814 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8576d2b3-703c-4ef8-bd95-2ab91088188c")
-	)
 	(text "High Voltage Input"
 		(exclude_from_sim no)
 		(at 17.78 20.32 0)
@@ -1274,6 +1264,12 @@
 			(justify left bottom)
 		)
 		(uuid "98b90d67-390c-4246-9ad5-54a65a1ef86c")
+	)
+	(junction
+		(at 82.55 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebec216d-0db8-4718-b955-556b331181c2")
 	)
 	(wire
 		(pts
@@ -1287,7 +1283,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 27.94) (xy 74.93 38.1)
+			(xy 74.93 25.4) (xy 74.93 38.1)
 		)
 		(stroke
 			(width 0)
@@ -1327,7 +1323,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 35.56) (xy 88.9 36.83)
+			(xy 88.9 25.4) (xy 88.9 26.67)
 		)
 		(stroke
 			(width 0)
@@ -1337,7 +1333,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 35.56) (xy 82.55 35.56)
+			(xy 88.9 25.4) (xy 82.55 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1354,6 +1350,16 @@
 			(type default)
 		)
 		(uuid "65fa5e0f-12a7-43a7-a070-7ce06ba6daff")
+	)
+	(wire
+		(pts
+			(xy 74.93 25.4) (xy 82.55 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6afed8e7-e5a0-4e43-a9f7-0e63730a39e2")
 	)
 	(wire
 		(pts
@@ -1397,7 +1403,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 35.56) (xy 82.55 38.1)
+			(xy 82.55 25.4) (xy 82.55 38.1)
 		)
 		(stroke
 			(width 0)
@@ -1551,84 +1557,6 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 74.93 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c990d86-7576-46d7-b82e-af7685daa13d")
-		(property "Reference" "#PWR04"
-			(at 74.93 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 74.93 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 74.93 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ec4def3-b753-49e8-85bf-847c4dba4f32")
-		)
-		(instances
-			(project "probe-board"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
 		(at 77.47 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -1639,7 +1567,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a798a34-3b43-4048-9ee1-654ac4614dc5")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 77.47 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -1650,7 +1578,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+6V"
 			(at 77.47 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1699,7 +1627,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -1899,7 +1827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fe31bdb-1457-4c13-9ed4-b5038c5c3af1")
-		(property "Reference" "J5"
+		(property "Reference" "J3"
 			(at 74.93 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1987,7 +1915,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -2005,7 +1933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "620d9790-c7e1-41dc-8e17-2f8f2c732f3e")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR04"
 			(at 80.01 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2065,7 +1993,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR06")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -2083,7 +2011,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63127bfc-4ba7-406f-88e8-4167343a3a17")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 125.73 43.4731 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2158,7 +2086,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -2176,7 +2104,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68d88bda-d8f9-40e1-b1e3-90ef1d97e96f")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 125.73 23.1531 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2231,7 +2159,7 @@
 				)
 			)
 		)
-		(property "MPN" "132289"
+		(property "MPN" "BWSMA-KE-P001"
 			(at 121.92 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -2251,7 +2179,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2337,7 +2265,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 36.83 0)
+		(at 88.9 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2347,8 +2275,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b363bf75-46b5-40ac-9011-89d7c9423363")
-		(property "Reference" "#PWR07"
-			(at 88.9 43.18 0)
+		(property "Reference" "#PWR05"
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2359,7 +2287,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 41.91 0)
+			(at 88.9 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2369,7 +2297,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 36.83 0)
+			(at 88.9 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 36.83 0)
+			(at 88.9 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2319,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 36.83 0)
+			(at 88.9 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2407,7 +2335,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR07")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2503,7 +2431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e60e0a1e-601c-4343-a0e2-7bca58f58988")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR06"
 			(at 121.92 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2563,7 +2491,7 @@
 		(instances
 			(project "probe-board"
 				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR03")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)

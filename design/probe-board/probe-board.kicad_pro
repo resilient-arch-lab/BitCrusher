@@ -59,9 +59,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.95,
-          "height": 1.95,
-          "width": 1.7
+          "drill": 1.0,
+          "height": 2.0,
+          "width": 2.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -166,7 +166,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.2,
+        "min_clearance": 0.16,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -548,7 +548,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.16,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -785,7 +785,7 @@
         "uuid": "e1be550d-9ce6-42b1-a89a-c00b9d7586dd"
       }
     ],
-    "used_designators": "#FLG1-2,#GND1-4,#GND8-11,#PWR1-33,#PWR57,C1-22,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-6,D10,H1-4,HS1,J1-7,J11-12,L1-3,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-2,U1-6",
+    "used_designators": "#FLG1-2,#GND1-4,#GND8-13,#PWR1-38,#PWR46-47,#PWR57,C1-27,C31,CBOOT1-2,CFF1-2,CHF1-2,CIN1-4,COUT2,COUT4,COUT6,COUT8,D1-7,D10,H1-4,HS1,J1-7,J11-12,L1-3,Q1,R1-20,RFBB1-2,RFBT1-2,RPG1-2,RP_CS1,RP_LIM1,R_ADJ1-2,TP1-3,U1-7,U9",
     "variants": []
   },
   "sheets": [
