@@ -4782,6 +4782,16 @@
 		)
 		(uuid "720010fc-e1cd-4635-acde-236d4ddeae1b")
 	)
+	(label "22V_PG"
+		(at 50.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9814083-2cf7-4cf3-aba3-b587fb46b744")
+	)
 	(global_label "+24V"
 		(shape input)
 		(at 39.37 41.91 0)

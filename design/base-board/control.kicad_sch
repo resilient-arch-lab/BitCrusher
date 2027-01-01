@@ -5535,6 +5535,12 @@
 		(uuid "db169522-08ed-4bb6-b9e2-f25d1ccee94a")
 	)
 	(junction
+		(at 82.55 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dbe82d1c-dd01-45af-abb2-5e180927dd11")
+	)
+	(junction
 		(at 148.59 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5789,6 +5795,16 @@
 			(type default)
 		)
 		(uuid "063f5045-9c28-4c1a-bfa0-3b75294c9800")
+	)
+	(wire
+		(pts
+			(xy 82.55 175.26) (xy 82.55 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0643340f-46ee-41a5-9882-d0826ebfeaf9")
 	)
 	(wire
 		(pts
@@ -6182,6 +6198,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 175.26) (xy 96.52 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c89efe-ced9-41c2-a9da-3a9cb19db7b5")
+	)
+	(wire
+		(pts
 			(xy 142.24 49.53) (xy 146.05 49.53)
 		)
 		(stroke
@@ -6472,7 +6498,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 168.91) (xy 82.55 167.64)
+			(xy 82.55 177.8) (xy 82.55 175.26)
 		)
 		(stroke
 			(width 0)
@@ -8565,7 +8591,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.55 168.91 0)
+		(at 82.55 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8576,7 +8602,7 @@
 		(fields_autoplaced yes)
 		(uuid "1ebc9247-1fcb-474d-bee1-8c284b55b10c")
 		(property "Reference" "#PWR012"
-			(at 82.55 175.26 0)
+			(at 82.55 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8587,7 +8613,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 173.99 0)
+			(at 82.55 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8597,7 +8623,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 168.91 0)
+			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8608,7 +8634,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 168.91 0)
+			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +8645,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 168.91 0)
+			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11158,85 +11184,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 96.52 175.26 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "95dad794-7521-47c6-a297-9ef1d1d32bc7")
-		(property "Reference" "#PWR016"
-			(at 100.33 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 92.71 175.2599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 96.52 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70f5b2df-62b4-4bd7-ad4d-ea04f5b46e6a")
-		)
-		(instances
-			(project "base-board"
-				(path "/e1be550d-9ce6-42b1-a89a-c00b9d7586dd/29f45a98-1f25-4a6e-8231-3aa3a650ea17"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MCU_ST_STM32F3:STM32F303RETx")
 		(at 196.85 90.17 0)
 		(unit 1)
@@ -12600,7 +12547,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+6V"
 			(at 92.71 172.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
